@@ -13,7 +13,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="description" content="Encontro ao vivo online de 3 horas: entenda por que você sente o que sente e saia com seu mapa emocional e o protocolo pronto para aplicar em 48h. Ingresso único R$97.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="https://fonts.gstatic.com/s/commissioner/v24/tDbw2o2WnlgI0FNDgduEk4jAhwgumbU1SVfU5BD8OuRL8OstC6KOhgvBYWSFJ-Mgdrgiju6fF8m0akXa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/crimsonpro/v28/q5uDsoa5M_tv7IihmnkabARboYE.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap"></noscript>
+<link rel="preload" as="image" href="assets/stock/vsl-thumb-740.webp" imagesrcset="assets/stock/vsl-thumb-370.webp 370w, assets/stock/vsl-thumb-740.webp 740w" imagesizes="calc(100vw - 40px)" media="(max-width:560px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/stock/vsl-thumb-1280.webp" media="(min-width:561px)" fetchpriority="high">
 <style>
 :root{
   /* superfícies — ink profundo + papel quente */
@@ -365,7 +370,7 @@ footer a{color:var(--amber-bright);text-decoration:none}
 .footer-disclaimer{margin:0;max-width:640px;font-size:12.5px;line-height:1.6;color:var(--muted-inv)}
 
 /* ---------- V2: progresso de leitura ---------- */
-#progresso{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#d29626,#f0c268);z-index:60}
+#progresso{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#d29626,#f0c268);z-index:60}
 
 /* ---------- Mobile CTA bar ---------- */
 .mobcta{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(10,19,33,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line-ink)}
@@ -436,8 +441,9 @@ figure.photo.reveal.in img{clip-path:inset(0 0 0 0);transform:none}
 .modal-x:active{transform:scale(.94)}
 .modal-x:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 .modal-badge{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--amber-deep);background:var(--amber-soft);border:1px solid var(--amber-line);border-radius:999px;padding:7px 14px}
-.modal-badge i{width:7px;height:7px;border-radius:50%;background:var(--amber);flex:none;animation:pulse-dot 1.8s var(--ease-out) infinite}
-@keyframes pulse-dot{0%,100%{box-shadow:0 0 0 0 rgba(227,170,62,.35)}50%{box-shadow:0 0 0 6px rgba(227,170,62,0)}}
+.modal-badge i{position:relative;width:7px;height:7px;border-radius:50%;background:var(--amber);flex:none}
+.modal-badge i::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(227,170,62,.35);animation:pulse-dot 1.8s var(--ease-out) infinite}
+@keyframes pulse-dot{0%{transform:scale(.6);opacity:.6}100%{transform:scale(2.2);opacity:0}}
 .modal h3{font-family:'Crimson Pro','Commissioner',serif;font-weight:600;font-size:30px;line-height:1.2;margin:16px 0 0;color:var(--text)}
 .modal-sub{font-size:15px;color:var(--muted);margin:10px 0 0}
 .fld{margin-top:16px}
@@ -505,10 +511,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="eyebrow boot fade" style="--d:0ms"><span class="dot" aria-hidden="true"></span>Aulão ao vivo — Dominando Suas Emoções</p>
     <h1 class="boot" style="--d:60ms">Pare de ser <span class="hi">refém do que você sente</span>:</h1>
     <p class="headline-sub boot" style="--d:170ms">Entenda por que você sente o que sente e saia com seu mapa emocional pronto em 3h</p>
-    <div class="vsl boot-clip" style="--d:300ms" data-od-id="hero-vsl">
+    <div class="vsl" data-od-id="hero-vsl">
       <div class="vsl-frame">
         <button class="vsl-facade" type="button" aria-label="Assistir à apresentação do aulão">
-          <img src="assets/stock/vsl-thumb.jpg" alt="Apresentação do aulão Refém das Emoções" width="1280" height="720" loading="lazy" decoding="async">
+          <picture>
+            <source media="(max-width:560px)" srcset="assets/stock/vsl-thumb-370.webp 370w, assets/stock/vsl-thumb-740.webp 740w" sizes="calc(100vw - 40px)">
+            <img src="assets/stock/vsl-thumb-1280.webp" alt="Apresentação do aulão Refém das Emoções" width="1280" height="720" fetchpriority="high" decoding="sync">
+          </picture>
           <span class="vsl-play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
         </button>
       </div>
@@ -591,7 +600,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="nao-e reveal"><strong>Não é para você se:</strong> procura terapia individual, diagnóstico médico ou fórmula mágica de 30 dias.</p>
       </div>
       <figure class="photo reveal">
-        <img src="assets/para-quem.jpg" alt="Retrato enviado pelo usuário para ilustrar para quem o aulão é indicado" width="1014" height="1551" loading="lazy" decoding="async">
+        <img src="assets/para-quem-1014.webp" srcset="assets/para-quem-507.webp 507w, assets/para-quem-1014.webp 1014w" sizes="(max-width:899px) calc(100vw - 40px), 500px" alt="Retrato enviado pelo usuário para ilustrar para quem o aulão é indicado" width="1014" height="1551" loading="lazy" decoding="async">
       </figure>
     </div>
   </div>
@@ -656,7 +665,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="cta reveal" href="#ingresso" data-scroll="ingresso" data-modal="1">GARANTIR MEU INGRESSO<svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
       </div>
       <figure class="photo reveal">
-        <img src="assets/stock/materiais.jpg" alt="Mão escrevendo com caneta em um caderno, preenchendo o mapa à mão durante o aulão" width="1000" height="667" loading="lazy" decoding="async">
+        <img src="assets/stock/materiais-1000.webp" srcset="assets/stock/materiais-500.webp 500w, assets/stock/materiais-1000.webp 1000w" sizes="(max-width:899px) calc(100vw - 40px), 500px" alt="Mão escrevendo com caneta em um caderno, preenchendo o mapa à mão durante o aulão" width="1000" height="667" loading="lazy" decoding="async">
         <figcaption>Mapa preenchido à mão, ao vivo — não é anotação, é implementação.</figcaption>
       </figure>
     </div>
@@ -734,7 +743,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="reveal">Você faz junto enquanto ainda estamos juntos, em vez de sair com mais uma lista para depois.</p>
       </div>
       <figure class="photo reveal">
-        <img src="assets/stock/ao-vivo.jpg" alt="Pessoa acompanhando uma aula ao vivo pelo notebook, confortavelmente em casa" width="1000" height="667" loading="lazy" decoding="async">
+        <img src="assets/stock/ao-vivo-1000.webp" srcset="assets/stock/ao-vivo-500.webp 500w, assets/stock/ao-vivo-1000.webp 1000w" sizes="(max-width:899px) calc(100vw - 40px), 500px" alt="Pessoa acompanhando uma aula ao vivo pelo notebook, confortavelmente em casa" width="1000" height="667" loading="lazy" decoding="async">
         <figcaption>Você acompanha de onde estiver — e faz junto, em tempo real.</figcaption>
       </figure>
     </div>
@@ -818,7 +827,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <span class="kicker reveal">Quem conduz</span>
     <h2 class="reveal">Quem vai conduzir</h2>
     <div class="conduz reveal">
-      <img class="foto-sergio" src="assets/sergio.jpg" alt="Foto de Sergio, condutor do aulão Refém das Emoções" width="148" height="148" loading="lazy" decoding="async">
+      <img class="foto-sergio" src="assets/sergio-296.webp" alt="Foto de Sergio, condutor do aulão Refém das Emoções" width="148" height="148" loading="lazy" decoding="async">
       <div>
         <p>Atuo como <strong>Hipnoterapeuta há mais de 5 anos</strong>, usando a Hipnose como ferramenta terapêutica. Trabalho com Hipnose Regressiva, Regressão de vidas passadas e as técnicas mais avançadas da Hipnoterapia — comprometido em ajudar você a se livrar das suas dores e angústias, para que você tenha a vida que merece.</p>
         <p>A Hipnoterapia trata desde questões emocionais até problemas comportamentais: ansiedade, fobias, luto e separações, depressão, maus hábitos e vícios, perda de peso, hábitos de vida saudáveis e muito mais.</p>
@@ -1134,9 +1143,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 (function(){
   var bar=document.getElementById('progresso');
   if(!bar)return;
-  function p(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?(h.scrollTop/m)*100:0)+'%';}
-  document.addEventListener('scroll',p,{passive:true});
-  p();
+  var max=0,ticking=false;
+  function measure(){var h=document.documentElement;max=h.scrollHeight-h.clientHeight;}
+  function update(){
+    ticking=false;
+    var y=window.scrollY||document.documentElement.scrollTop;
+    bar.style.transform='scaleX('+(max>0?Math.min(y/max,1):0)+')';
+  }
+  document.addEventListener('scroll',function(){
+    if(!ticking){ticking=true;requestAnimationFrame(update);}
+  },{passive:true});
+  window.addEventListener('resize',measure,{passive:true});
+  if(window.ResizeObserver){new ResizeObserver(measure).observe(document.body);}
+  measure();update();
 })();
 </script>
 
