@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa dos 5 Traumas — Guia de autorreflexão · Hipnose Fortaleza</title>
+<meta name="description" content="Guia de autorreflexão sobre experiências da infância, com cinco fichas, escala informal de impacto atual, práticas de cuidado e referências. Não é diagnóstico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--primary:#244B63;--dark:#183747;--soft:#E8F0F4;--secondary:#486F7A;--ssoft:#EDF4F4;--accent:#B58B55;--text:#26343B;--text2:#5F6C73;--surface:#fff;--sbg:#F5F7F8;--border:#D9E1E5;--warn:#FBF4E9}
+body{margin:0;font-family:'Source Sans 3',Arial,Aptos,sans-serif;color:var(--text);background:#10171b;padding:24px 12px}
+.folha{background:var(--surface);width:210mm;min-height:297mm;margin:0 auto 28px;padding:18mm 22mm 17mm;position:relative;overflow:hidden;border-radius:3px;box-shadow:0 10px 30px rgba(0,0,0,.45);display:flex;flex-direction:column}
+.faixa{position:absolute;left:0;top:0;bottom:0;width:8mm;background:var(--dark)}
+.faixa:after{content:"";position:absolute;left:8mm;top:0;bottom:0;width:1.5mm;background:var(--accent)}
+.capa{padding-left:25mm;background:linear-gradient(180deg,#fff 0%,#f7f9f9 100%)}
+.marca{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:10pt;letter-spacing:2px;color:var(--primary);text-transform:uppercase;margin:0 0 5mm}
+.marca small{display:block;font-weight:600;font-size:8.5pt;letter-spacing:1.3px;color:var(--text2);margin-top:1mm}
+.tipo{display:inline-block;font-family:Manrope,Arial,sans-serif;font-size:8.5pt;font-weight:700;letter-spacing:1.8px;color:var(--dark);background:var(--soft);border:1px solid var(--border);border-radius:2mm;padding:2mm 4mm;margin:0 0 4mm}
+.capa h1{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:29pt;line-height:1.08;color:var(--dark);margin:0 0 3mm}
+.capa .sub{font-size:13pt;line-height:1.4;margin:0 0 5mm;max-width:125mm;color:var(--text)}
+.hero-img{display:block;width:100%;height:59mm;object-fit:cover;object-position:center 55%;border-radius:3mm;border:1px solid var(--border);margin:2mm 0}
+.img-credit{font-size:8pt;line-height:1.3;color:var(--text2);margin:0 0 4mm}
+.kicker{font-family:Manrope,Arial,sans-serif;font-size:9pt;font-weight:700;letter-spacing:1.6px;color:var(--secondary);margin:0;text-transform:uppercase}
+.kicker strong{color:var(--primary)}
+h1.titulo{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:22pt;color:var(--dark);margin:2mm 0;line-height:1.15}
+.sub{font-size:11pt;color:var(--text2);margin:0 0 4mm;line-height:1.4}
+.barra{height:.8mm;background:var(--primary);border-radius:1px;margin:2mm 0 4mm;position:relative}
+.barra:after{content:"";position:absolute;left:0;top:0;width:18mm;height:100%;background:var(--accent)}
+h2.secao{font-family:Manrope,Arial,sans-serif;font-size:12pt;color:var(--primary);margin:4mm 0 2mm}
+p,li{font-size:10.5pt;line-height:1.45}
+p{margin:0 0 2mm}
+strong{color:var(--dark)}
+.entenda{background:var(--soft);border-left:2mm solid var(--primary);border-radius:0 2mm 2mm 0;padding:3mm 4mm;margin:2.5mm 0}
+.entenda .lab,.pratica .lab,.atencao .lab{font-family:Manrope,Arial,sans-serif;font-size:8.5pt;font-weight:800;letter-spacing:1.5px;margin:0 0 1.5mm}
+.entenda .lab{color:var(--primary)}
+.pratica{background:var(--ssoft);border:1px solid #d3e2e2;border-radius:2mm;padding:3.5mm 4mm;margin:2.5mm 0}
+.pratica .lab{color:var(--secondary)}
+.atencao{background:var(--warn);border-left:2mm solid var(--accent);border-radius:0 2mm 2mm 0;padding:3mm 4mm;margin:2.5mm 0}
+.atencao .lab{color:#8a6420}
+.callout{background:var(--sbg);border:1px solid var(--border);border-radius:2mm;padding:3mm 4mm;margin:2.5mm 0}
+.callout p:last-child{margin-bottom:0}
+ol.etapas{list-style:none;margin:1.5mm 0;padding:0;counter-reset:e}
+ol.etapas li{counter-increment:e;display:block;position:relative;padding-left:9mm;margin:0 0 1.7mm}
+ol.etapas li:before{content:counter(e);position:absolute;left:0;top:0;width:6mm;height:6mm;border-radius:1.5mm;background:var(--primary);color:#fff;font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:9pt;display:flex;align-items:center;justify-content:center}
+.tabela{width:100%;border-collapse:collapse;font-size:9.5pt;margin:2mm 0 3mm}
+.tabela th{font-family:Manrope,Arial,sans-serif;background:var(--soft);color:var(--dark);font-size:8.5pt;text-align:left;padding:2mm;border-bottom:1px solid var(--border)}
+.tabela td{padding:1.7mm 2mm;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.3}
+.tabela.compacta th:first-child,.tabela.compacta td:first-child{width:15mm;text-align:center;font-family:Manrope;font-weight:700;color:var(--primary)}
+.tabela.compacta th[scope="row"]{background:transparent;text-align:left}
+.scale-row{display:flex;gap:1.5mm;align-items:center;margin:1.5mm 0}
+.scale-row .nome{flex:0 0 31mm;font-size:9.5pt;font-weight:700;color:var(--primary)}
+.score{display:flex;gap:1mm;flex:1}
+.score span{flex:1;text-align:center;border:1px solid var(--border);border-radius:1.5mm;padding:1.2mm 0;font-size:9pt;background:#fff}
+.mini{font-size:8.7pt;color:var(--text2);line-height:1.3}
+.checkrow{display:flex;gap:2mm;align-items:flex-start;padding:1.2mm 0;border-bottom:1px solid #edf1f3;font-size:9.8pt;line-height:1.35}
+.box{flex:0 0 4mm;height:4mm;border:1.3px solid var(--primary);border-radius:1mm;margin-top:.4mm;background:#fff}
+.bloco{background:#fff;border:1px solid var(--border);border-radius:2mm;padding:3mm 4mm;margin:2.5mm 0}
+.rotulo{display:block;font-family:Manrope,Arial,sans-serif;font-size:8.8pt;font-weight:700;color:var(--primary);margin:2mm 0 1mm;line-height:1.3}
+.rotulo:first-child{margin-top:0}
+.linha{border-bottom:1px solid var(--border);min-height:8mm;margin:0 0 1mm}
+.item{display:flex;gap:2mm;align-items:flex-start;padding:1.2mm 0;border-bottom:1px solid #edf1f3;font-size:9.7pt;line-height:1.3}
+.check{flex:0 0 4mm;height:4mm;border:1.3px solid var(--primary);border-radius:1mm;margin-top:.4mm;background:#fff}
+.mapa-grid{width:100%;border-collapse:collapse;margin:2mm 0 3mm;font-size:9pt}
+.mapa-grid th{font-family:Manrope;background:var(--soft);color:var(--dark);padding:2mm;text-align:left;font-size:8pt}
+.mapa-grid td{padding:2mm;border-bottom:1px solid var(--border);height:8mm}
+.mapa-grid td:not(:first-child),.mapa-grid th:not(:first-child){text-align:center;width:18mm}
+.mapa-grid td:first-child{font-weight:600}
+.img-interno{width:100%;height:40mm;object-fit:cover;object-position:center 52%;border-radius:2mm;border:1px solid var(--border);margin:2mm 0}
+.rodape{margin-top:auto;padding-top:4mm;display:flex;justify-content:space-between;align-items:center;font-size:8pt;color:var(--text2);border-top:1px solid var(--border)}
+.rodape .pag{font-family:Manrope,Arial,sans-serif;font-weight:700;color:var(--primary)}
+.refs{font-size:8.3pt;line-height:1.3;margin:0 0 2.5mm;padding-left:5mm;overflow-wrap:anywhere}
+.refs li{font-size:8.3pt;line-height:1.3;margin-bottom:1.5mm}
+a{color:var(--primary);text-decoration:underline;text-underline-offset:1px}
+.btns{text-align:center;margin:0 auto 24px;max-width:210mm}
+.btns button{font-family:inherit;font-size:16px;padding:10px 22px;border-radius:8px;border:2px solid #fff;background:#fff;cursor:pointer}
+.dica{max-width:210mm;margin:0 auto 20px;color:#a8bec8;font-size:13px;text-align:center;font-family:system-ui,Arial,sans-serif}
+@media(max-width:800px){body{padding:12px 0}.folha{width:100%;min-height:0;margin:0 auto 14px;padding:11mm 8mm 9mm;border-radius:0}.capa{padding-left:15mm}.faixa{width:5mm}.faixa:after{left:5mm;width:1mm}.hero-img{height:48mm}.tabela{font-size:8.5pt}.tabela th,.tabela td{padding:1.5mm}}
+@media print{body{background:#fff;padding:0}.folha{width:210mm;height:297mm;min-height:297mm;margin:0;border-radius:0;box-shadow:none;page-break-after:always;break-after:page;overflow:hidden}.folha:last-of-type{page-break-after:auto;break-after:auto}.btns,.dica{display:none}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="btns"><button onclick="window.print()">Imprimir / salvar em PDF</button></div>
+<p class="dica">Guia ampliado · 13 folhas A4 (capa + 12 páginas) · Preencha à mão, sem pressa. No diálogo de impressão, escolha A4 e ative gráficos de fundo.</p>
+
+<main>
+<section class="folha capa">
+<div class="faixa"></div>
+<p class="marca">Hipnose Fortaleza<small>Sérgio Lima | Hipnoterapeuta</small></p>
+<p class="tipo">Guia de autorreflexão</p>
+<h1>Mapa dos 5 traumas</h1>
+<p class="sub">Um percurso cuidadoso para observar experiências da infância e o impacto que elas podem ter hoje — sem diagnóstico e sem pressa.</p>
+<img class="hero-img" src="assets/mapa-traumas/mapa-autoconhecimento.svg" alt="Mapa ilustrado de um percurso de autoconhecimento com cinco etapas: observar, nomear, compreender, acolher e escolher">
+<p class="img-credit">Ilustração original criada para este material: uma trilha de reflexão com cinco etapas, sem função diagnóstica.</p>
+<div class="entenda"><p class="lab">Antes de começar</p><p style="margin:0">Este material é um recurso educativo de reflexão. As cinco áreas são temas organizadores do guia — não uma classificação clínica nem um teste validado.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">Capa</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>01</strong> &nbsp;|&nbsp; Introdução</p>
+<h1 class="titulo">O que este mapa pode mostrar</h1><div class="barra"></div>
+<p class="sub">Uma ferramenta para organizar perguntas, não para definir quem você é.</p>
+<p>Experiências adversas na infância podem incluir falta de cuidado, abuso, violência presenciada, perdas, discriminação e outras situações difíceis. Pessoas diferentes podem viver situações parecidas de modos distintos; os efeitos também são influenciados por contexto, relações de apoio, recursos disponíveis e acontecimentos posteriores.</p>
+<p>Este material organiza a reflexão em cinco temas presentes no guia: <strong>negligência, abuso, violência presenciada, perda e ser diferente</strong>. Eles podem se sobrepor, não representam todas as experiências possíveis e não são uma lista universal de “cinco traumas”.</p>
+<div class="entenda"><p class="lab">Importante sobre o resultado</p><p style="margin:0">A pontuação proposta aqui é <strong>informal e criada para este exercício</strong>. Não é um instrumento psicológico validado, não diagnostica trauma ou qualquer transtorno, não confirma a causa de uma dificuldade e não prevê o que acontecerá com você. Estudos sobre ACEs encontram associações em grupos, mas uma soma individual não conta toda a história.</p></div>
+<h2 class="secao">Como usar as cinco áreas</h2>
+<div class="callout"><p><strong>Observe, não se rotule.</strong> Marcar uma frase indica apenas que ela merece sua curiosidade. Esses padrões podem ter várias explicações e, sozinhos, não provam que uma experiência específica aconteceu.</p>
+<p><strong>Não force lembranças.</strong> Registre somente o que surgir espontaneamente. Se algo estiver incerto, deixe em branco ou escreva “não sei”. Imagens, sonhos ou associações durante a atividade não são comprovação histórica.</p>
+<p><strong>Você decide o limite.</strong> Pode pular qualquer pergunta, fechar o material e voltar depois — ou não voltar. Segurança e escolha vêm antes de completar todas as páginas.</p></div>
+<div class="atencao"><p class="lab">Este material não substitui cuidado profissional</p><p style="margin:0">Se as lembranças ou reações estiverem causando sofrimento intenso, persistente ou interferindo na sua vida, converse com um profissional de saúde mental habilitado. Um escore não determina se você “precisa” ou não de ajuda.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">01</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>02</strong> &nbsp;|&nbsp; Como preencher</p>
+<h1 class="titulo">Um método consistente e gentil</h1><div class="barra"></div>
+<ol class="etapas">
+<li>Escolha um momento em que tenha privacidade e algum tempo para se recompor depois. Se possível, deixe água e o contato de alguém de confiança por perto.</li>
+<li>Leia uma ficha por vez. Marque só as frases que fazem sentido para você <strong>hoje</strong>; não precisa lembrar de tudo nem explicar por quê.</li>
+<li>Para comparar o impacto atual, pense nos <strong>últimos 30 dias</strong>. Dê uma nota para frequência, intensidade do desconforto e interferência no cotidiano.</li>
+<li>Some os três números de cada ficha, se se sentir confortável. Transfira os resultados para o mapa final. “Não sei” e “prefiro não responder” ficam em branco — não são zero.</li>
+<li>Use o resultado para escolher uma pergunta ou próximo passo seguro, não para nomear um diagnóstico nem tomar decisões importantes sozinho.</li>
+</ol>
+<h2 class="secao">Âncoras para as três notas (0 a 4)</h2>
+<table class="tabela">
+<thead><tr><th>Nota</th><th>Frequência — quantas vezes apareceu?</th><th>Intensidade — quanto desconforto trouxe?</th><th>Interferência — quanto atrapalhou a vida?</th></tr></thead>
+<tbody>
+<tr><td><strong>0</strong></td><td>Não apareceu nos últimos 30 dias.</td><td>Nenhum desconforto percebido.</td><td>Não interferiu.</td></tr>
+<tr><td><strong>1</strong></td><td>Uma vez ou raramente.</td><td>Leve e breve.</td><td>Pequena; segui com a rotina.</td></tr>
+<tr><td><strong>2</strong></td><td>Algumas vezes.</td><td>Moderado, mas manejável.</td><td>Afetou um momento, tarefa ou relação.</td></tr>
+<tr><td><strong>3</strong></td><td>Com frequência, aproximadamente semanal.</td><td>Forte; precisei de pausa ou apoio.</td><td>Atrapalhou sono, rotina, tarefa ou relação.</td></tr>
+<tr><td><strong>4</strong></td><td>Muito frequente, em vários dias ou quase diariamente.</td><td>Muito intenso ou difícil de regular.</td><td>Interferência importante em mais de uma área.</td></tr>
+</tbody></table>
+<div class="pratica"><p class="lab">Como calcular</p><p style="margin:0">Para cada tema: <strong>frequência + intensidade + interferência = 0 a 12</strong>. A soma só ajuda a comparar suas próprias respostas neste exercício. Não existe corte “alto/baixo” clínico. Se não consegue avaliar uma dimensão, deixe-a em branco e não compare totais incompletos.</p></div>
+<div class="atencao"><p class="lab">Pause se necessário</p><p style="margin:0">Se uma nota 3 ou 4 vier acompanhada de sensação de sobrecarga, interrompa a ficha. Não é preciso terminar nem transformar desconforto em pontuação.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">02</span></div>
+</section>
+
+<section class="folha ficha">
+<p class="kicker"><strong>Ficha 1 de 5</strong> &nbsp;|&nbsp; Negligência</p>
+<h1 class="titulo">Cuidado e atenção que faltaram</h1><div class="barra"></div>
+<p class="sub">Foco: necessidades de cuidado, proteção, presença ou acolhimento que você sente que não foram atendidas.</p>
+<div class="entenda"><p class="lab">Contextualização</p><p style="margin:0">“Negligência” é uma palavra ampla. Nesta reflexão, observe sua experiência de falta de resposta ou apoio; não tente decidir sozinho a intenção de outra pessoa nem comparar sua história com a de alguém.</p></div>
+<div class="bloco"><span class="rotulo">Algumas perguntas para observar — marque as que ressoam hoje</span>
+<div class="checkrow"><span class="box"></span>Tenho dificuldade de pedir ajuda, mesmo quando preciso.</div>
+<div class="checkrow"><span class="box"></span>Sinto desconforto ao receber cuidado, elogio ou atenção.</div>
+<div class="checkrow"><span class="box"></span>Costumo priorizar as necessidades de todos e adiar as minhas.</div>
+<div class="checkrow"><span class="box"></span>A falta de resposta ou disponibilidade de alguém importante me afeta bastante.</div></div>
+<div class="bloco">
+<span class="rotulo">O que eu lembro espontaneamente? (opcional; não force)</span><p class="mini">□ Lembro com clareza &nbsp; □ Lembro parcialmente &nbsp; □ Sei por relato de outra pessoa &nbsp; □ Prefiro não registrar</p><div class="linha"></div>
+<span class="rotulo">Que necessidade minha estava presente? O que eu precisava naquele momento?</span><div class="linha"></div>
+<span class="rotulo">Como esse tema aparece na minha vida atual — se aparece?</span><div class="linha"></div>
+<span class="rotulo">O que me ajuda a receber ou oferecer cuidado hoje?</span><div class="linha"></div></div>
+<div class="pratica"><p class="lab">Impacto percebido — reações que relaciono a este tema, últimos 30 dias</p>
+<div class="scale-row"><span class="nome">Frequência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Intensidade</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Interferência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<p class="mini" style="margin:2mm 0 0">Some para referência pessoal: ___ / 12 &nbsp; | &nbsp; Se houver dúvida, deixe em branco. Âncoras na página 02.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">03</span></div>
+</section>
+
+<section class="folha ficha">
+<p class="kicker"><strong>Ficha 2 de 5</strong> &nbsp;|&nbsp; Abuso ou violência</p>
+<h1 class="titulo">Limites, segurança e respeito</h1><div class="barra"></div>
+<p class="sub">Foco: situações de agressão, coerção, humilhação ou violação de limites — sem necessidade de descrever detalhes.</p>
+<div class="entenda"><p class="lab">Contextualização</p><p style="margin:0">Se este tema fizer sentido, observe o que você entende por segurança e limites hoje. Você não precisa determinar uma categoria legal ou clínica para reconhecer que algo causou sofrimento e buscar apoio.</p></div>
+<div class="bloco"><span class="rotulo">Algumas perguntas para observar — não são sinais exclusivos nem provas</span>
+<div class="checkrow"><span class="box"></span>Tenho dificuldade em dizer “não” ou sustentar um limite que considero importante.</div>
+<div class="checkrow"><span class="box"></span>Em situações de conflito, fico muito alerta ou tenho vontade de me afastar rapidamente.</div>
+<div class="checkrow"><span class="box"></span>Às vezes minimizo o que me incomoda para evitar a reação de outra pessoa.</div>
+<div class="checkrow"><span class="box"></span>Tenho dificuldade de identificar em quais relações me sinto respeitado e seguro.</div></div>
+<div class="bloco">
+<span class="rotulo">O que eu lembro espontaneamente? (opcional; não force)</span><p class="mini">□ Lembro com clareza &nbsp; □ Lembro parcialmente &nbsp; □ Sei por relato de outra pessoa &nbsp; □ Prefiro não registrar</p><div class="linha"></div>
+<span class="rotulo">Sem detalhar o acontecimento: que limite ou necessidade minha foi importante?</span><div class="linha"></div>
+<span class="rotulo">Como percebo esse tema nas minhas relações atuais — se percebo?</span><div class="linha"></div>
+<span class="rotulo">Que limite, pessoa ou recurso me ajuda a sentir mais segurança hoje?</span><div class="linha"></div></div>
+<div class="pratica"><p class="lab">Impacto percebido — reações que relaciono a este tema, últimos 30 dias</p>
+<div class="scale-row"><span class="nome">Frequência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Intensidade</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Interferência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<p class="mini" style="margin:2mm 0 0">Some para referência pessoal: ___ / 12 &nbsp; | &nbsp; Âncoras na página 02.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">04</span></div>
+</section>
+
+<section class="folha ficha">
+<p class="kicker"><strong>Ficha 3 de 5</strong> &nbsp;|&nbsp; Violência presenciada</p>
+<h1 class="titulo">O que vi ou ouvi acontecer</h1><div class="barra"></div>
+<p class="sub">Foco: exposição, na infância, a violência ou intimidação entre outras pessoas — inclusive quando você apenas percebia que algo não estava seguro.</p>
+<div class="entenda"><p class="lab">Contextualização</p><p style="margin:0">Nem toda discussão é violência, e você não precisa resolver essa definição sozinho. Reflita sobre a sensação de segurança e o impacto que a situação teve em você, sem reconstruir cenas ou procurar detalhes.</p></div>
+<div class="bloco"><span class="rotulo">Algumas perguntas para observar — marque as que ressoam hoje</span>
+<div class="checkrow"><span class="box"></span>Discussões intensas ou vozes elevadas ainda me deixam em alerta.</div>
+<div class="checkrow"><span class="box"></span>Tento apaziguar conflitos para que ninguém se desentenda.</div>
+<div class="checkrow"><span class="box"></span>Evito conversas necessárias por receio de que a situação escale.</div>
+<div class="checkrow"><span class="box"></span>Alguns sons, ambientes ou conflitos afetam meu bem-estar mais do que eu gostaria.</div></div>
+<div class="bloco">
+<span class="rotulo">O que eu lembro espontaneamente? (opcional; não force)</span><p class="mini">□ Lembro com clareza &nbsp; □ Lembro parcialmente &nbsp; □ Sei por relato de outra pessoa &nbsp; □ Prefiro não registrar</p><div class="linha"></div>
+<span class="rotulo">O que eu precisava sentir ou saber para me sentir mais seguro?</span><div class="linha"></div>
+<span class="rotulo">Que situações atuais fazem esse tema voltar à minha atenção?</span><div class="linha"></div>
+<span class="rotulo">O que me ajuda a voltar ao presente durante um conflito?</span><div class="linha"></div></div>
+<div class="pratica"><p class="lab">Impacto percebido — reações que relaciono a este tema, últimos 30 dias</p>
+<div class="scale-row"><span class="nome">Frequência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Intensidade</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Interferência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<p class="mini" style="margin:2mm 0 0">Some para referência pessoal: ___ / 12 &nbsp; | &nbsp; Âncoras na página 02.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">05</span></div>
+</section>
+
+<section class="folha ficha">
+<p class="kicker"><strong>Ficha 4 de 5</strong> &nbsp;|&nbsp; Perda e separação</p>
+<h1 class="titulo">Ausências e mudanças importantes</h1><div class="barra"></div>
+<p class="sub">Foco: morte, separação, afastamento ou mudanças que alteraram vínculos e sensação de continuidade.</p>
+<div class="entenda"><p class="lab">Contextualização</p><p style="margin:0">O luto e a adaptação não seguem um prazo único. A perda pode ter significados diferentes e não precisa ser classificada como trauma para merecer cuidado. Observe o que faz sentido para sua história.</p></div>
+<div class="bloco"><span class="rotulo">Algumas perguntas para observar — marque as que ressoam hoje</span>
+<div class="checkrow"><span class="box"></span>Separações ou despedidas despertam em mim um receio intenso de perder outras pessoas.</div>
+<div class="checkrow"><span class="box"></span>Tenho dificuldade de fazer planos quando existe a possibilidade de mudança ou afastamento.</div>
+<div class="checkrow"><span class="box"></span>Uma ausência ainda ocupa espaço importante na minha vida atual.</div>
+<div class="checkrow"><span class="box"></span>Às vezes me afasto primeiro para não lidar com a possibilidade de ser deixado.</div></div>
+<div class="bloco">
+<span class="rotulo">O que eu lembro espontaneamente? (opcional; não force)</span><p class="mini">□ Lembro com clareza &nbsp; □ Lembro parcialmente &nbsp; □ Sei por relato de outra pessoa &nbsp; □ Prefiro não registrar</p><div class="linha"></div>
+<span class="rotulo">Que mudança ou ausência teve significado para mim?</span><div class="linha"></div>
+<span class="rotulo">O que essa perda representa para mim hoje — se ainda representa algo?</span><div class="linha"></div>
+<span class="rotulo">Que vínculo, ritual ou recurso me oferece apoio atualmente?</span><div class="linha"></div></div>
+<div class="pratica"><p class="lab">Impacto percebido — reações que relaciono a este tema, últimos 30 dias</p>
+<div class="scale-row"><span class="nome">Frequência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Intensidade</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Interferência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<p class="mini" style="margin:2mm 0 0">Some para referência pessoal: ___ / 12 &nbsp; | &nbsp; Âncoras na página 02.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">06</span></div>
+</section>
+
+<section class="folha ficha">
+<p class="kicker"><strong>Ficha 5 de 5</strong> &nbsp;|&nbsp; Ser diferente ou não pertencer</p>
+<h1 class="titulo">Pertencimento e aceitação</h1><div class="barra"></div>
+<p class="sub">Foco: exclusão, discriminação, bullying ou pressão para esconder aspectos de si para ser aceito.</p>
+<div class="entenda"><p class="lab">Contextualização</p><p style="margin:0">Ser diferente não é uma ferida. O foco aqui é como exclusão, preconceito ou falta de acolhimento podem ter afetado seu sentimento de pertencimento — não sua identidade, corpo, origem, orientação, deficiência ou jeito de ser.</p></div>
+<div class="bloco"><span class="rotulo">Algumas perguntas para observar — marque as que ressoam hoje</span>
+<div class="checkrow"><span class="box"></span>Escondo opiniões, interesses ou aspectos de mim por receio de rejeição.</div>
+<div class="checkrow"><span class="box"></span>Em alguns grupos, espero ser julgado ou deixado de lado.</div>
+<div class="checkrow"><span class="box"></span>Comparo meu jeito, corpo ou trajetória com padrões que outras pessoas impõem.</div>
+<div class="checkrow"><span class="box"></span>Tenho dificuldade de encontrar espaços onde possa me sentir pertencente.</div></div>
+<div class="bloco">
+<span class="rotulo">O que eu lembro espontaneamente? (opcional; não force)</span><p class="mini">□ Lembro com clareza &nbsp; □ Lembro parcialmente &nbsp; □ Sei por relato de outra pessoa &nbsp; □ Prefiro não registrar</p><div class="linha"></div>
+<span class="rotulo">Em que situação senti que precisava esconder ou mudar algo para ser aceito?</span><div class="linha"></div>
+<span class="rotulo">Que parte de mim merece respeito, mesmo quando não é compreendida por todos?</span><div class="linha"></div>
+<span class="rotulo">Que pessoa ou espaço me permite ser mais autêntico e seguro?</span><div class="linha"></div></div>
+<div class="pratica"><p class="lab">Impacto percebido — reações que relaciono a este tema, últimos 30 dias</p>
+<div class="scale-row"><span class="nome">Frequência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Intensidade</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<div class="scale-row"><span class="nome">Interferência</span><div class="score"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+<p class="mini" style="margin:2mm 0 0">Some para referência pessoal: ___ / 12 &nbsp; | &nbsp; Âncoras na página 02.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">07</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>08</strong> &nbsp;|&nbsp; Seu mapa</p>
+<h1 class="titulo">Compare sem transformar em rótulo</h1><div class="barra"></div>
+<p class="sub">Transfira suas notas. Deixe vazias as dimensões que você não conseguiu avaliar.</p>
+<table class="mapa-grid">
+<thead><tr><th>Tema</th><th>F</th><th>I</th><th>V</th><th>Total</th></tr></thead>
+<tbody><tr><td>Negligência</td><td></td><td></td><td></td><td></td></tr><tr><td>Abuso ou violência</td><td></td><td></td><td></td><td></td></tr><tr><td>Violência presenciada</td><td></td><td></td><td></td><td></td></tr><tr><td>Perda e separação</td><td></td><td></td><td></td><td></td></tr><tr><td>Ser diferente ou não pertencer</td><td></td><td></td><td></td><td></td></tr></tbody></table>
+<p class="mini"><strong>F</strong> = frequência &nbsp; <strong>I</strong> = intensidade &nbsp; <strong>V</strong> = interferência. Cada dimensão vai de 0 a 4; total completo, de 0 a 12.</p>
+<div class="bloco"><span class="rotulo">Que tema teve a maior pontuação completa?</span><div class="linha"></div><span class="rotulo">Houve empate ou mais de um tema importante para mim?</span><div class="linha"></div><span class="rotulo">Qual tema parece mais seguro e útil para eu observar primeiro?</span><div class="linha"></div><span class="rotulo">Que capítulo do guia ou carta de cura quero consultar?</span><div class="linha"></div></div>
+<div class="atencao"><p class="lab">Leia o resultado com contexto</p><p style="margin:0">A maior soma não significa “trauma mais grave” nem prova o que causou suas dificuldades. Pode refletir o mês que você viveu, situações atuais ou a maneira como interpretou as perguntas. Empate é possível. Se a ficha mais pontuada parecer intensa demais, escolha uma etapa mais segura ou procure apoio.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">08</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>09</strong> &nbsp;|&nbsp; Integração</p>
+<h1 class="titulo">O que faço com essa informação?</h1><div class="barra"></div>
+<p class="sub">Use o mapa para formular uma pergunta útil, não para tirar conclusões definitivas.</p>
+<div class="pratica"><p class="lab">Revisão em quatro passos</p>
+<ol class="etapas"><li><strong>Nomeie o presente:</strong> o que aconteceu recentemente que trouxe esse tema à minha atenção?</li><li><strong>Separe observação de interpretação:</strong> o que eu sei, o que estou supondo e o que permanece incerto?</li><li><strong>Reconheça recursos:</strong> quem ou o que me ajuda a sentir apoio, escolha, dignidade ou segurança hoje?</li><li><strong>Defina um próximo passo pequeno:</strong> algo concreto, possível e respeitoso com meus limites.</li></ol></div>
+<div class="bloco"><span class="rotulo">O que observei no último mês (sem reconstruir cenas)</span><div class="linha"></div><span class="rotulo">O que senti no corpo ou nas emoções? (opcional)</span><div class="linha"></div><span class="rotulo">O que eu preciso agora — descanso, informação, limite, apoio ou outra coisa?</span><div class="linha"></div><span class="rotulo">Um próximo passo possível, que depende de mim</span><div class="linha"></div><span class="rotulo">Quem posso procurar se eu precisar de companhia ou orientação?</span><div class="linha"></div></div>
+<div class="callout"><p><strong>Ideias de próximos passos:</strong> conversar com alguém confiável; praticar um limite pequeno; anotar uma situação presente e o que ajudou; marcar uma conversa com profissional; ou simplesmente guardar o material e descansar.</p><p>Não é necessário confrontar alguém, buscar documentos, investigar familiares ou tomar uma decisão importante por causa de uma pontuação.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">09</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>10</strong> &nbsp;|&nbsp; Guia prático</p>
+<h1 class="titulo">Práticas de cuidado e orientação</h1><div class="barra"></div>
+<p class="sub">Escolha uma prática simples. Não precisa fazer todas.</p>
+<div class="entenda"><p class="lab">Aterramento 5–4–3–2–1 (opcional)</p><p style="margin:0 0 2mm">Se estiver confortável, mantenha os olhos abertos e leve a atenção para o ambiente atual. Nomeie:</p><p style="margin:0"><strong>5</strong> coisas que vê &nbsp;•&nbsp; <strong>4</strong> que sente pelo toque (ou percebe sem tocar) &nbsp;•&nbsp; <strong>3</strong> que ouve &nbsp;•&nbsp; <strong>2</strong> cheiros &nbsp;•&nbsp; <strong>1</strong> gosto ou sensação neutra.</p></div>
+<div class="atencao"><p class="lab">Adapte ou pare</p><p style="margin:0">O exercício pode não ser confortável para todas as pessoas. Não feche os olhos nem concentre a atenção no corpo se isso piorar o desconforto. Olhe ao redor, diga a data e o lugar em que está, movimente-se com segurança, pule etapas ou procure alguém de confiança. Se não ajudar, interrompa.</p></div>
+<h2 class="secao">Registro curto, sem entrar em detalhes</h2>
+<table class="tabela compacta"><tbody><tr><th scope="row">Agora</th><td>O que está acontecendo no presente?</td><td style="height:11mm"></td></tr><tr><th scope="row">Percebo</th><td>Que emoção ou reação noto, se quiser nomear?</td><td style="height:11mm"></td></tr><tr><th scope="row">Preciso</th><td>Qual necessidade merece atenção neste momento?</td><td style="height:11mm"></td></tr><tr><th scope="row">Escolho</th><td>Qual ação pequena e segura posso tomar?</td><td style="height:11mm"></td></tr></tbody></table>
+<div class="pratica"><p class="lab">Depois de preencher</p><p style="margin:0">Faça uma atividade cotidiana e neutra, beba água se quiser e combine um contato de apoio caso precise. Se as fichas aumentarem o sofrimento ou afetarem seu sono, dê uma pausa e converse com um profissional. Não precisa reler tudo no mesmo dia.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">10</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>11</strong> &nbsp;|&nbsp; Apoio e continuidade</p>
+<h1 class="titulo">Você não precisa organizar tudo sozinho</h1><div class="barra"></div>
+<img class="img-interno" src="assets/mapa-traumas/supportive-conversation.jpg" alt="Uma pessoa segura as mãos de outra em um gesto de apoio">
+<p class="mini">Imagem: “Counseling”, Alan Cleaver, Flickr, licença CC BY 2.0. Crédito completo na última página.</p>
+<p>Este mapa não substitui avaliação, psicoterapia, atendimento médico ou acompanhamento profissional. Se lembranças, medo, tristeza, ansiedade ou outras reações estiverem persistentes, intensas ou prejudicando seu cotidiano, procure um profissional de saúde mental habilitado e com experiência adequada ao que você busca.</p>
+<div class="entenda"><p class="lab">Um convite, sem pressão</p><p style="margin:0">Se quiser conversar sobre um atendimento individual e explorar sua situação com mais tempo, você pode conhecer o trabalho de <strong>Sérgio Lima, hipnoterapeuta</strong>, pelos canais oficiais. Informe-se sobre a abordagem, as qualificações e os limites do serviço e avalie com calma se faz sentido para você. Não é necessário contratar um atendimento para usar este material.</p></div>
+<div class="bloco"><span class="rotulo">Minha rede de apoio (pessoas, serviços ou profissionais)</span><div class="linha"></div><div class="linha"></div><span class="rotulo">O que posso dizer ao pedir apoio?</span><p class="mini">“Estou fazendo uma reflexão e percebi que gostaria de conversar com alguém. Você pode me ouvir ou me ajudar a encontrar apoio?”</p><div class="linha"></div></div>
+<div class="atencao"><p class="lab">Se precisar interromper</p><p style="margin:0">Feche o material, procure uma pessoa confiável e cuide da sua segurança no presente. Se houver risco imediato, procure o serviço de emergência da sua região.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">11</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>12</strong> &nbsp;|&nbsp; Fontes e créditos</p>
+<h1 class="titulo">Referências consultadas</h1><div class="barra"></div>
+<p class="sub">Fontes para contexto, limites de autorreflexão, cuidado e aterramento. Consulta: dezembro de 2026.</p>
+<ol class="refs">
+<li>Centers for Disease Control and Prevention (CDC). <em>Risk and Protective Factors | Adverse Childhood Experiences (ACEs)</em>. <a href="https://www.cdc.gov/aces/risk-factors/index.html">cdc.gov/aces/risk-factors</a>.</li>
+<li>Substance Abuse and Mental Health Services Administration (SAMHSA). <em>Trauma-Informed Approaches and Programs</em>. <a href="https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs">samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs</a>.</li>
+<li>National Child Traumatic Stress Network (NCTSN). <em>Beyond the ACE Score: Perspectives from the NCTSN on Child Trauma and Adversity Screening and Impact</em>. 2021. <a href="https://www.nctsn.org/resources/beyond-the-ace-score-perspectives-from-the-nctsn-on-child-trauma-and-adversity-screening-and-impact">nctsn.org/resources/beyond-the-ace-score</a>.</li>
+<li>Austin AE, Anderson KN, Goodson M, et al. <em>Screening for Adverse Childhood Experiences: A Critical Appraisal</em>. Pediatrics. 2024;154(6):e2024067307. <a href="https://doi.org/10.1542/peds.2024-067307">doi.org/10.1542/peds.2024-067307</a>.</li>
+<li>American Psychological Association (APA). <em>Questions and Answers About Memories of Childhood Abuse</em>. 1995 (material arquivado). <a href="https://www.apa.org/topics/trauma/memories">apa.org/topics/trauma/memories</a>.</li>
+<li>U.S. Department of Veterans Affairs, National Center for PTSD. <em>Coping with Traumatic Stress Reactions</em>. <a href="https://www.ptsd.va.gov/gethelp/coping_stress_reactions.asp">ptsd.va.gov/gethelp/coping_stress_reactions.asp</a>.</li>
+<li>Lincolnshire Partnership NHS Foundation Trust, Young Minds. <em>Exploring mindfulness and the 5-4-3-2-1 grounding activity</em>. 2022. <a href="https://www.lpft.nhs.uk/young-people/lincolnshire/about-us/whats-new/grounding-activity">lpft.nhs.uk/young-people/lincolnshire/about-us/whats-new/grounding-activity</a>.</li>
+</ol>
+<h2 class="secao">Créditos das imagens</h2>
+<p class="mini"><strong>Mapa de autoconhecimento</strong> — ilustração original criada para este material. Não utiliza imagem externa.</p>
+<p class="mini"><strong>“Counseling”</strong> — Alan Cleaver, Flickr. Licença <a href="https://creativecommons.org/licenses/by/2.0/">Creative Commons Attribution 2.0 (CC BY 2.0)</a>. <a href="https://www.flickr.com/photos/11121568@N06/4102645583">Ver imagem original</a>. Encontrada via Openverse.</p>
+<div class="atencao"><p style="margin:0"><strong>Nota editorial:</strong> as cinco áreas e a escala 0–12 deste material não foram validadas como teste ou instrumento de rastreio. Foram organizadas para apoiar uma conversa pessoal e cuidadosa; não substituem ferramentas clínicas ou avaliação profissional.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">12</span></div>
+</section>
+</main>
+</body>
+</html>

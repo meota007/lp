@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartas de Cura — Guia de escrita reflexiva · Hipnose Fortaleza</title>
+<meta name="description" content="Guia opcional de escrita reflexiva com sete cartas, orientações de segurança, práticas de integração e referências. Não recupera memórias nem substitui acompanhamento profissional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--primary:#244B63;--dark:#183747;--soft:#E8F0F4;--secondary:#486F7A;--ssoft:#EDF4F4;--accent:#B58B55;--text:#26343B;--text2:#5F6C73;--surface:#fff;--sbg:#F5F7F8;--border:#D9E1E5;--warn:#FBF4E9}
+body{margin:0;font-family:'Source Sans 3',Arial,Aptos,sans-serif;color:var(--text);background:#10171b;padding:24px 12px}
+.folha{background:var(--surface);width:210mm;min-height:297mm;margin:0 auto 28px;padding:18mm 22mm 17mm;position:relative;overflow:hidden;border-radius:3px;box-shadow:0 10px 30px rgba(0,0,0,.45);display:flex;flex-direction:column}
+.faixa{position:absolute;left:0;top:0;bottom:0;width:8mm;background:var(--dark)}
+.faixa:after{content:"";position:absolute;left:8mm;top:0;bottom:0;width:1.5mm;background:var(--accent)}
+.capa{padding-left:25mm;background:linear-gradient(180deg,#fff 0%,#f7f9f9 100%)}
+.marca{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:10pt;letter-spacing:2px;color:var(--primary);text-transform:uppercase;margin:0 0 5mm}
+.marca small{display:block;font-weight:600;font-size:8.5pt;letter-spacing:1.3px;color:var(--text2);margin-top:1mm}
+.tipo{display:inline-block;font-family:Manrope,Arial,sans-serif;font-size:8.5pt;font-weight:700;letter-spacing:1.8px;color:var(--dark);background:var(--soft);border:1px solid var(--border);border-radius:2mm;padding:2mm 4mm;margin:0 0 4mm}
+.capa h1{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:29pt;line-height:1.08;color:var(--dark);margin:0 0 3mm}
+.capa .sub{font-size:13pt;line-height:1.4;margin:0 0 5mm;max-width:125mm;color:var(--text)}
+.hero-img{display:block;width:100%;height:56mm;object-fit:cover;object-position:center 45%;border-radius:3mm;border:1px solid var(--border);margin:2mm 0}
+.img-credit{font-size:8pt;line-height:1.3;color:var(--text2);margin:0 0 4mm}
+.kicker{font-family:Manrope,Arial,sans-serif;font-size:9pt;font-weight:700;letter-spacing:1.6px;color:var(--secondary);margin:0;text-transform:uppercase}
+.kicker strong{color:var(--primary)}
+h1.titulo{font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:22pt;color:var(--dark);margin:2mm 0;line-height:1.15}
+.sub{font-size:11pt;color:var(--text2);margin:0 0 4mm;line-height:1.4}
+.barra{height:.8mm;background:var(--primary);border-radius:1px;margin:2mm 0 4mm;position:relative}
+.barra:after{content:"";position:absolute;left:0;top:0;width:18mm;height:100%;background:var(--accent)}
+h2.secao{font-family:Manrope,Arial,sans-serif;font-size:12pt;color:var(--primary);margin:4mm 0 2mm}
+p,li{font-size:10.5pt;line-height:1.45}
+p{margin:0 0 2mm}
+strong{color:var(--dark)}
+.entenda{background:var(--soft);border-left:2mm solid var(--primary);border-radius:0 2mm 2mm 0;padding:3mm 4mm;margin:2.5mm 0}
+.entenda .lab,.pratica .lab,.atencao .lab{font-family:Manrope,Arial,sans-serif;font-size:8.5pt;font-weight:800;letter-spacing:1.5px;margin:0 0 1.5mm}
+.entenda .lab{color:var(--primary)}
+.pratica{background:var(--ssoft);border:1px solid #d3e2e2;border-radius:2mm;padding:3.5mm 4mm;margin:2.5mm 0}
+.pratica .lab{color:var(--secondary)}
+.atencao{background:var(--warn);border-left:2mm solid var(--accent);border-radius:0 2mm 2mm 0;padding:3mm 4mm;margin:2.5mm 0}
+.atencao .lab{color:#8a6420}
+.callout{background:var(--sbg);border:1px solid var(--border);border-radius:2mm;padding:3mm 4mm;margin:2.5mm 0}
+.callout p:last-child{margin-bottom:0}
+ol.etapas{list-style:none;margin:1.5mm 0;padding:0;counter-reset:e}
+ol.etapas li{counter-increment:e;display:block;position:relative;padding-left:9mm;margin:0 0 1.7mm}
+ol.etapas li:before{content:counter(e);position:absolute;left:0;top:0;width:6mm;height:6mm;border-radius:1.5mm;background:var(--primary);color:#fff;font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:9pt;display:flex;align-items:center;justify-content:center}
+.bloco{background:#fff;border:1px solid var(--border);border-radius:2mm;padding:3mm 4mm;margin:2.5mm 0}
+.bloco.resp{background:var(--sbg)}
+.rotulo{display:block;font-family:Manrope,Arial,sans-serif;font-size:8.8pt;font-weight:700;color:var(--primary);margin:2mm 0 1mm;line-height:1.3}
+.rotulo:first-child{margin-top:0}
+.linha{border-bottom:1px solid var(--border);min-height:8mm;margin:0 0 1mm}
+.linha.alta{min-height:11mm}
+.mini{font-size:8.7pt;color:var(--text2);line-height:1.3}
+.checkrow{display:flex;gap:2mm;align-items:flex-start;padding:1.2mm 0;border-bottom:1px solid #edf1f3;font-size:9.8pt;line-height:1.35}
+.box{flex:0 0 4mm;height:4mm;border:1.3px solid var(--primary);border-radius:1mm;margin-top:.4mm;background:#fff}
+.meta{display:flex;justify-content:space-between;font-size:9pt;color:var(--text2);margin:0 0 2mm}
+.linha-curta{border-bottom:1px solid var(--border);display:inline-block;min-width:30mm;height:5mm;vertical-align:baseline}
+.pausa{display:flex;gap:3mm;align-items:center;margin:2mm 0;font-size:9pt;color:var(--text2)}
+.pausa .linha-curta{min-width:12mm}
+.foto-interna{width:100%;height:39mm;object-fit:cover;object-position:center 55%;border-radius:2mm;border:1px solid var(--border);margin:2mm 0}
+.rodape{margin-top:auto;padding-top:4mm;display:flex;justify-content:space-between;align-items:center;font-size:8pt;color:var(--text2);border-top:1px solid var(--border)}
+.rodape .pag{font-family:Manrope,Arial,sans-serif;font-weight:700;color:var(--primary)}
+.refs{font-size:8.3pt;line-height:1.3;margin:0 0 2mm;padding-left:5mm;overflow-wrap:anywhere}
+.refs li{font-size:8.3pt;line-height:1.3;margin-bottom:1.4mm}
+a{color:var(--primary);text-decoration:underline;text-underline-offset:1px}
+.btns{text-align:center;margin:0 auto 24px;max-width:210mm}
+.btns button{font-family:inherit;font-size:16px;padding:10px 22px;border-radius:8px;border:2px solid #fff;background:#fff;cursor:pointer}
+.dica{max-width:210mm;margin:0 auto 20px;color:#a8bec8;font-size:13px;text-align:center;font-family:system-ui,Arial,sans-serif}
+@media(max-width:800px){body{padding:12px 0}.folha{width:100%;min-height:0;margin:0 auto 14px;padding:11mm 8mm 9mm;border-radius:0}.capa{padding-left:15mm}.faixa{width:5mm}.faixa:after{left:5mm;width:1mm}.hero-img{height:48mm}.foto-interna{height:34mm}}
+@media print{body{background:#fff;padding:0}.folha{width:210mm;height:297mm;min-height:297mm;margin:0;border-radius:0;box-shadow:none;page-break-after:always;break-after:page;overflow:hidden}.folha:last-of-type{page-break-after:auto;break-after:auto}.btns,.dica{display:none}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="btns"><button onclick="window.print()">Imprimir / salvar em PDF</button></div>
+<p class="dica">Guia ampliado · 13 folhas A4 (capa + 12 páginas) · Escreva à mão, sem pressa. No diálogo de impressão, escolha A4 e ative gráficos de fundo.</p>
+
+<main>
+<section class="folha capa">
+<div class="faixa"></div>
+<p class="marca">Hipnose Fortaleza<small>Sérgio Lima | Hipnoterapeuta</small></p>
+<p class="tipo">Exercício de escrita reflexiva</p>
+<h1>Cartas de cura</h1>
+<p class="sub">Sete cartas para escrever no seu ritmo, acolher o que sente hoje e escolher um próximo passo possível.</p>
+<img class="hero-img" src="assets/mapa-traumas/writing-cartas.jpg" alt="Pessoa escrevendo em um caderno espiral com uma caneta">
+<p class="img-credit">Imagem: “Writing.”, Caitlinator, Flickr, licença CC BY 2.0. Crédito completo na última página.</p>
+<div class="entenda"><p class="lab">Uma proposta, não uma promessa</p><p style="margin:0">Escrever pode ajudar a organizar pensamentos para algumas pessoas; não há garantia de alívio ou de um resultado específico. Você não precisa terminar as cartas para que este material tenha utilidade.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">Capa</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>01</strong> &nbsp;|&nbsp; Introdução</p>
+<h1 class="titulo">O que são estas cartas?</h1><div class="barra"></div>
+<p class="sub">Um convite à reflexão, não uma investigação do passado.</p>
+<p>O guia chama este exercício de “Conversas em diário”: você escreve como adulto para uma versão mais jovem de si e, se quiser, imagina uma resposta. “Criança interior” é usada aqui como uma <strong>metáfora para lembrar de necessidades, sentimentos e experiências de uma fase da vida</strong> — não como diagnóstico ou como prova de que existe uma memória escondida a recuperar.</p>
+<p>As cartas não confirmam acontecimentos, não determinam quem foi responsável e não substituem psicoterapia. A escrita sobre temas difíceis pode ser neutra, útil ou desconfortável para pessoas diferentes; pesquisas sobre benefícios gerais da escrita expressiva têm resultados mistos. Por isso, o exercício é opcional, sem promessa de cura e com pausas possíveis.</p>
+<div class="entenda"><p class="lab">A resposta é imaginada, se você escolher escrevê-la</p><p style="margin:0">O que você escrever na voz da criança é uma possibilidade criativa para reflexão — não uma transcrição literal do que você pensava quando era pequeno, nem evidência histórica. Se não souber o que ela responderia, escreva “não sei” ou deixe a caixa vazia.</p></div>
+<div class="callout"><p><strong>Você mantém o controle.</strong> Pode pular uma pergunta, trocar de carta, escrever para “eu naquela época” em vez de usar a expressão “criança interior”, guardar o material ou parar por completo. Você não precisa compartilhar o que escrever.</p><p>Se alguma lembrança for incerta, diferencie “lembro”, “alguém me contou” e “não sei”. Não tente preencher lacunas nem transformar uma imagem ou sensação em fato confirmado.</p></div>
+<div class="atencao"><p class="lab">Este material não substitui cuidado profissional</p><p style="margin:0">Se a escrita trouxer sofrimento intenso ou persistente, ou se questões da infância estiverem afetando sua vida, procure um profissional de saúde mental habilitado. Uma atividade individual não é tratamento nem avaliação clínica.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">01</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>02</strong> &nbsp;|&nbsp; Preparação</p>
+<h1 class="titulo">Como escrever com cuidado</h1><div class="barra"></div>
+<p class="sub">Uma carta por vez. Você escolhe o que cabe hoje.</p>
+<ol class="etapas">
+<li>Escolha um momento com privacidade e reserve alguns minutos depois para fazer algo cotidiano. Se quiser, deixe água e o contato de alguém de confiança por perto.</li>
+<li>Escolha uma carta que pareça manejável hoje. Não comece necessariamente pela lembrança mais dolorosa; também pode escolher uma situação em que recebeu apoio.</li>
+<li>Leia os prompts antes de escrever. Responda somente ao que fizer sentido, com detalhes que sejam confortáveis. Não é necessário descrever uma cena.</li>
+<li>Escreva primeiro como adulto. Se decidir preencher “resposta da criança”, trate-a como uma voz imaginada. Não force uma resposta nem use a atividade para buscar lembranças.</li>
+<li>Ao terminar, observe como está se sentindo agora. Feche o material, faça uma pausa ou procure apoio se isso for o que você precisa.</li>
+</ol>
+<div class="pratica"><p class="lab">Check-in opcional — antes e depois</p>
+<p style="margin:0 0 1mm">De 0 a 10, quanto desconforto sinto neste momento? É só uma anotação pessoal, não uma escala clínica.</p>
+<div class="pausa"><span>Antes: ___ / 10</span><span>Depois: ___ / 10</span><span>Data: <span class="linha-curta"></span></span></div>
+<p class="mini" style="margin:0">Se o desconforto aumentar, ficar difícil de manejar ou você não se sentir presente e seguro, interrompa. Não precisa concluir a carta.</p></div>
+<div class="atencao"><p class="lab">Cuide da sua privacidade e segurança</p><p style="margin:0">Guarde as páginas em local seguro se não quiser que outras pessoas as leiam. Se houver risco atual ou violência acontecendo, priorize sua segurança e procure apoio adequado; não confronte alguém nem tome uma decisão importante por causa de uma pergunta deste exercício.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">02</span></div>
+</section>
+
+<section class="folha carta">
+<p class="kicker"><strong>Carta 1 de 7</strong> &nbsp;|&nbsp; Abandono e ausência</p>
+<h1 class="titulo">Para quando alguém faltou</h1><div class="barra"></div>
+<p class="sub">Explore uma ausência ou separação que venha à mente espontaneamente — sem procurar uma lembrança.</p>
+<div class="entenda"><p class="lab">Foco desta carta</p><p style="margin:0">Dê espaço ao que você sentiu e precisava. Uma ausência pode ter muitos contextos; esta atividade não decide intenção, culpa ou causa.</p></div>
+<div class="bloco">
+<span class="rotulo">O que me vem à mente? (opcional; não force)</span><p class="mini">□ Lembro com clareza &nbsp; □ Lembro parcialmente &nbsp; □ Sei por relato de alguém &nbsp; □ Prefiro não registrar</p><div class="linha"></div>
+<span class="rotulo">Naquela fase, o que eu precisava e gostaria de ter recebido?</span><div class="linha"></div>
+<span class="rotulo">Que conclusão sobre mim tirei na época — se consigo identificar?</span><div class="linha"></div>
+<span class="rotulo">O que eu, adulto, gostaria que aquela versão de mim soubesse hoje?</span><div class="linha"></div>
+</div>
+<div class="bloco resp"><span class="rotulo">Minha carta para mim naquela época</span><p class="mini">“Eu queria que você soubesse...”</p><div class="linha alta"></div><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="bloco"><span class="rotulo">Resposta imaginada (opcional; pode deixar em branco)</span><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">03</span></div>
+</section>
+
+<section class="folha carta">
+<p class="kicker"><strong>Carta 2 de 7</strong> &nbsp;|&nbsp; Crítica</p>
+<h1 class="titulo">Para a voz que cobra demais</h1><div class="barra"></div>
+<p class="sub">Observe mensagens que você lembra e como conversa consigo hoje. Não precisa repetir frases que machucam.</p>
+<div class="entenda"><p class="lab">Foco desta carta</p><p style="margin:0">Diferencie uma lembrança concreta de uma interpretação atual. Uma frase isolada ou uma dificuldade de autoconfiança não identifica, por si só, a origem do que você sente.</p></div>
+<div class="bloco">
+<span class="rotulo">Que mensagem ou tom de voz me vem à mente? (opcional)</span><p class="mini">□ Lembro com clareza &nbsp; □ Lembro parcialmente &nbsp; □ Não tenho certeza &nbsp; □ Prefiro não registrar</p><div class="linha"></div>
+<span class="rotulo">Como eu costumava me sentir quando recebia essa mensagem?</span><div class="linha"></div>
+<span class="rotulo">Em que momentos percebo uma cobrança parecida hoje?</span><div class="linha"></div>
+<span class="rotulo">O que eu diria a uma criança querida que estivesse nessa situação?</span><div class="linha"></div>
+</div>
+<div class="bloco resp"><span class="rotulo">Minha carta para mim naquela época</span><p class="mini">“Você não precisava ser perfeito para merecer respeito. Hoje eu posso...”</p><div class="linha alta"></div><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="bloco"><span class="rotulo">Resposta imaginada (opcional)</span><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">04</span></div>
+</section>
+
+<section class="folha carta">
+<p class="kicker"><strong>Carta 3 de 7</strong> &nbsp;|&nbsp; Negligência e cuidado</p>
+<h1 class="titulo">Para uma necessidade que não foi atendida</h1><div class="barra"></div>
+<p class="sub">Considere cuidado, presença, proteção ou acolhimento que você sentiu que faltou.</p>
+<div class="entenda"><p class="lab">Foco desta carta</p><p style="margin:0">Escreva sobre a sua experiência, não sobre adivinhar o que outra pessoa pensava. Você pode reconhecer uma necessidade sem julgar toda a sua família ou a sua história.</p></div>
+<div class="bloco">
+<span class="rotulo">Que necessidade minha consigo nomear hoje?</span><div class="linha"></div>
+<span class="rotulo">O que eu fazia ou sentia quando essa necessidade não era atendida?</span><div class="linha"></div>
+<span class="rotulo">Que apoio existia, mesmo que pequeno? (se houver algo que queira lembrar)</span><div class="linha"></div>
+<span class="rotulo">Que forma de cuidado posso oferecer ou pedir a mim mesmo agora?</span><div class="linha"></div>
+</div>
+<div class="bloco resp"><span class="rotulo">Minha carta para mim naquela época</span><p class="mini">“O que você precisava era importante. Hoje eu posso buscar...”</p><div class="linha alta"></div><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="bloco"><span class="rotulo">Resposta imaginada (opcional)</span><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">05</span></div>
+</section>
+
+<section class="folha carta">
+<p class="kicker"><strong>Carta 4 de 7</strong> &nbsp;|&nbsp; Medo</p>
+<h1 class="titulo">Para o medo que eu carregava</h1><div class="barra"></div>
+<p class="sub">Fale de segurança e apoio, sem precisar narrar a situação que causou medo.</p>
+<div class="atencao"><p class="lab">Você pode pular esta carta</p><p style="margin:0">Se pensar nesse tema não parecer seguro hoje, deixe a página para depois ou escolha outra. Não descreva detalhes para provar que o medo foi válido.</p></div>
+<div class="bloco">
+<span class="rotulo">Que sensação ou preocupação me vem à mente? (sem detalhes, se preferir)</span><div class="linha"></div>
+<span class="rotulo">O que eu precisava ouvir ou ter por perto para me sentir mais seguro?</span><div class="linha"></div>
+<span class="rotulo">O que me ajuda a reconhecer que estou no presente, agora?</span><div class="linha"></div>
+<span class="rotulo">Qual passo pequeno e seguro posso escolher hoje?</span><div class="linha"></div>
+</div>
+<div class="bloco resp"><span class="rotulo">Minha carta para mim naquela época</span><p class="mini">“Eu vejo que você estava com medo. Você não precisa resolver tudo agora...”</p><div class="linha alta"></div><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="bloco"><span class="rotulo">Resposta imaginada (opcional)</span><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">06</span></div>
+</section>
+
+<section class="folha carta">
+<p class="kicker"><strong>Carta 5 de 7</strong> &nbsp;|&nbsp; Vergonha</p>
+<h1 class="titulo">Para o que aprendi a esconder</h1><div class="barra"></div>
+<p class="sub">Você escolhe se quer escrever sobre o tema ou manter a carta em termos gerais.</p>
+<div class="entenda"><p class="lab">Foco desta carta</p><p style="margin:0">O objetivo é reconhecer o que você sente e o que gostaria de receber agora. Não é necessário revelar segredos, identificar pessoas ou compartilhar a carta com alguém.</p></div>
+<div class="bloco">
+<span class="rotulo">Que aspecto, sentimento ou necessidade eu sentia que precisava esconder?</span><div class="linha"></div>
+<span class="rotulo">Que mensagem recebi sobre isso — se me lembro ou se sei por relato?</span><div class="linha"></div>
+<span class="rotulo">O que eu gostaria que alguém tivesse compreendido sobre mim?</span><div class="linha"></div>
+<span class="rotulo">Que palavras respeitosas posso escolher para mim hoje?</span><div class="linha"></div>
+</div>
+<div class="bloco resp"><span class="rotulo">Minha carta para mim naquela época</span><p class="mini">“Você não precisa contar nada para quem não se sente seguro. Quero que saiba...”</p><div class="linha alta"></div><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="bloco"><span class="rotulo">Resposta imaginada (opcional)</span><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">07</span></div>
+</section>
+
+<section class="folha carta">
+<p class="kicker"><strong>Carta 6 de 7</strong> &nbsp;|&nbsp; Rejeição</p>
+<h1 class="titulo">Para quando não me senti escolhido</h1><div class="barra"></div>
+<p class="sub">Separe a situação que você lembra das conclusões que tirou sobre si.</p>
+<div class="entenda"><p class="lab">Foco desta carta</p><p style="margin:0">Uma rejeição em uma situação específica não define o seu valor nem explica todas as relações atuais. Você pode escrever sobre a sensação sem decidir o que a outra pessoa pretendia.</p></div>
+<div class="bloco">
+<span class="rotulo">Que situação me vem à mente? (opcional; sem detalhes)</span><div class="linha"></div>
+<span class="rotulo">O que aconteceu, e o que eu concluí sobre mim naquele momento?</span><div class="linha"></div>
+<span class="rotulo">O que sei com clareza e o que é interpretação ou continua incerto?</span><div class="linha"></div>
+<span class="rotulo">Que outras partes da minha história não cabem naquela conclusão?</span><div class="linha"></div>
+</div>
+<div class="bloco resp"><span class="rotulo">Minha carta para mim naquela época</span><p class="mini">“Uma situação não resume quem você é. Eu quero lembrar que...”</p><div class="linha alta"></div><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="bloco"><span class="rotulo">Resposta imaginada (opcional)</span><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">08</span></div>
+</section>
+
+<section class="folha carta">
+<p class="kicker"><strong>Carta 7 de 7</strong> &nbsp;|&nbsp; Autocompaixão e perdão</p>
+<h1 class="titulo">Para aliviar a cobrança sobre mim</h1><div class="barra"></div>
+<p class="sub">Perdoar é opcional. Você pode escrever apenas sobre compreensão, responsabilidade e cuidado.</p>
+<div class="atencao"><p class="lab">Sem obrigação de perdoar</p><p style="margin:0">Perdoar a si mesmo não significa justificar danos, apagar consequências, absolver outra pessoa ou retomar uma relação. Você pode não estar pronto, e pode escolher outro nome para esta carta.</p></div>
+<div class="bloco">
+<span class="rotulo">O que ainda me cobro por ter feito, sentido ou não sabido?</span><div class="linha"></div>
+<span class="rotulo">O que eu podia compreender ou controlar naquela idade — e o que não podia?</span><div class="linha"></div>
+<span class="rotulo">O que aprendi desde então, sem usar o aprendizado para me punir?</span><div class="linha"></div>
+<span class="rotulo">Que escolha cuidadosa posso fazer agora?</span><div class="linha"></div>
+</div>
+<div class="bloco resp"><span class="rotulo">Minha carta para mim naquela época</span><p class="mini">“Você merece ser tratado com respeito. Não preciso decidir hoje se consigo perdoar...”</p><div class="linha alta"></div><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="bloco"><span class="rotulo">Resposta imaginada (opcional)</span><div class="linha alta"></div><div class="linha alta"></div></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">09</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>10</strong> &nbsp;|&nbsp; Integração</p>
+<h1 class="titulo">Depois de escrever</h1><div class="barra"></div>
+<p class="sub">Não precisa tirar uma conclusão sobre toda a sua história hoje.</p>
+<img class="foto-interna" src="assets/mapa-traumas/integration-journal.jpg" alt="Caderno, caneta e óculos sobre uma mesa">
+<p class="mini">Um caderno para registrar o que você percebeu. Crédito da imagem na última página.</p>
+<div class="pratica"><p class="lab">Revisão gentil</p>
+<span class="rotulo" style="margin-top:0">O que percebi enquanto escrevia?</span><div class="linha"></div>
+<span class="rotulo">O que senti — se quiser nomear?</span><div class="linha"></div>
+<span class="rotulo">Do que preciso agora: descanso, companhia, informação, limite ou outra coisa?</span><div class="linha"></div>
+<span class="rotulo">Um próximo passo pequeno e possível</span><div class="linha"></div>
+</div>
+<div class="callout"><p><strong>Você pode:</strong> guardar a carta, não relê-la hoje, escrever uma frase sobre o presente, conversar com alguém confiável ou simplesmente encerrar por aqui. Não é necessário confrontar ninguém, investigar familiares ou mostrar o que escreveu.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">10</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>11</strong> &nbsp;|&nbsp; Ferramentas de cuidado</p>
+<h1 class="titulo">Se precisar de uma pausa</h1><div class="barra"></div>
+<p class="sub">Escolha apenas o que parecer confortável para você.</p>
+<div class="entenda"><p class="lab">Orientação para o presente (opcional)</p><p style="margin:0 0 2mm">Com os olhos abertos, se for confortável, olhe ao redor e nomeie:</p><p style="margin:0"><strong>5</strong> coisas que vê &nbsp;•&nbsp; <strong>4</strong> que percebe pelo toque (ou sem tocar) &nbsp;•&nbsp; <strong>3</strong> que ouve &nbsp;•&nbsp; <strong>2</strong> cheiros &nbsp;•&nbsp; <strong>1</strong> gosto ou sensação neutra.</p></div>
+<div class="atencao"><p class="lab">Adapte ou interrompa</p><p style="margin:0">Aterramento não funciona do mesmo jeito para todos. Se focar nos sentidos ou no corpo piorar o desconforto, pare. Você pode olhar um objeto no ambiente, dizer a data e o lugar em que está, movimentar-se com segurança, beber um pouco de água ou pedir companhia.</p></div>
+<h2 class="secao">Um plano simples para depois</h2>
+<div class="bloco"><span class="rotulo">Quem posso procurar se eu quiser conversar?</span><div class="linha"></div><span class="rotulo">Que atividade cotidiana me ajuda a encerrar esta pausa?</span><div class="linha"></div><span class="rotulo">Que sinal me mostra que é melhor parar e buscar apoio?</span><div class="linha"></div></div>
+<p>Se lembranças ou sentimentos estiverem persistentes, intensos ou afetando seu cotidiano, procure um profissional de saúde mental habilitado. Se houver risco imediato, priorize sua segurança e procure o serviço de emergência da sua região.</p>
+<div class="entenda"><p class="lab">Um convite, sem pressão</p><p style="margin:0">Se quiser conversar sobre um atendimento individual, você pode conhecer o trabalho de <strong>Sérgio Lima, hipnoterapeuta</strong>, pelos canais oficiais. Informe-se sobre a abordagem, as qualificações e os limites do serviço e avalie com calma se faz sentido para você. Não é necessário contratar para usar este material.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">11</span></div>
+</section>
+
+<section class="folha">
+<p class="kicker"><strong>12</strong> &nbsp;|&nbsp; Fontes e créditos</p>
+<h1 class="titulo">Referências consultadas</h1><div class="barra"></div>
+<p class="sub">Fontes para segurança, memória, escrita reflexiva e aterramento. Consulta: dezembro de 2026.</p>
+<ol class="refs">
+<li>American Psychological Association (APA). <em>Questions and Answers About Memories of Childhood Abuse</em>. 1995 (material arquivado). Orienta que profissionais mantenham postura neutra, não conduzam a pessoa a uma interpretação e reconheçam limites para verificar lembranças sem evidências corroboradoras. <a href="https://www.apa.org/topics/trauma/memories">apa.org/topics/trauma/memories</a>.</li>
+<li>Mogk C, Otte S, Reinhold-Hurley B, Kröner-Herwig B. <em>Health effects of expressive writing on stressful or traumatic experiences — a meta-analysis</em>. GMS Psycho-Social-Medicine. 2006;3:Doc06. A meta-análise não encontrou efeitos gerais significativos nos resultados de saúde avaliados; esta atividade não promete benefício ou cura. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2736499/">PMC2736499</a>.</li>
+<li>Substance Abuse and Mental Health Services Administration (SAMHSA). <em>Trauma-Informed Approaches and Programs</em>. Princípios de segurança, confiança, colaboração e empoderamento. <a href="https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs">samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs</a>.</li>
+<li>Chelsea and Westminster Hospital NHS Foundation Trust. <em>Coping with the stress of a traumatic incident</em>. Orientações de aterramento e apoio; adaptar ou interromper se necessário. <a href="https://www.chelwest.nhs.uk/your-visit/patient-leaflets/burns/coping-with-the-stress-of-a-traumatic-incident">chelwest.nhs.uk — patient leaflet</a>.</li>
+<li>U.S. Department of Veterans Affairs, National Center for PTSD. <em>Coping with Traumatic Stress Reactions</em>. Estratégias de enfrentamento e apoio; a recuperação é um processo individual. <a href="https://www.ptsd.va.gov/gethelp/coping_stress_reactions.asp">ptsd.va.gov/gethelp/coping_stress_reactions.asp</a>.</li>
+<li>National Child Traumatic Stress Network (NCTSN). <em>Beyond the ACE Score: Perspectives from the NCTSN on Child Trauma and Adversity Screening and Impact</em>. 2021. <a href="https://www.nctsn.org/resources/beyond-the-ace-score-perspectives-from-the-nctsn-on-child-trauma-and-adversity-screening-and-impact">nctsn.org/resources/beyond-the-ace-score</a>.</li>
+</ol>
+<h2 class="secao">Créditos das imagens</h2>
+<p class="mini"><strong>“Writing.”</strong> — Caitlinator, Flickr. Licença <a href="https://creativecommons.org/licenses/by/2.0/">Creative Commons Attribution 2.0 (CC BY 2.0)</a>. <a href="https://www.flickr.com/photos/21484712@N00/2826079915">Ver imagem original</a>. Encontrada via Openverse.</p>
+<p class="mini"><strong>“Pen, Diary and Glasses”</strong> — Generationbass.com, Flickr. Licença <a href="https://creativecommons.org/licenses/by/2.0/">Creative Commons Attribution 2.0 (CC BY 2.0)</a>. <a href="https://www.flickr.com/photos/46959536@N04/4827013488">Ver imagem original</a>. Encontrada via Openverse.</p>
+<div class="atencao"><p style="margin:0"><strong>Nota editorial:</strong> escrever estas cartas não é um método validado para recuperar lembranças, diagnosticar feridas ou garantir mudanças emocionais. Use-as apenas como reflexão opcional e procure apoio profissional quando precisar.</p></div>
+<div class="rodape"><span>Hipnose Fortaleza • Material de apoio</span><span class="pag">12</span></div>
+</section>
+</main>
+</body>
+</html>
