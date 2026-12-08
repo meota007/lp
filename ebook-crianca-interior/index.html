@@ -236,6 +236,25 @@ p{margin:0 0 14px}
 .bonus-corpo .resolve{font-size:13.5px;font-weight:600;color:var(--text);margin-top:auto;padding-top:8px}
 .bonus-pe{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;background:var(--card-2);border-top:1px solid var(--line);font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 
+/* ---------- Bônus 4 — destaque 100 primeiros (mesmo sistema dos bônus 1–3) ---------- */
+.bonus-destaque{background:var(--card);border:1px solid var(--amber-line);border-radius:var(--radius);color:var(--text);box-shadow:0 0 0 1px rgba(227,170,62,.18),0 18px 40px rgba(29,42,58,.12);overflow:hidden;margin:18px 0;padding:0;display:flex;flex-direction:column}
+.bonus-destaque-top{display:flex;align-items:center;justify-content:center;text-align:center;padding:14px 24px;background:var(--card-2);border-bottom:1px solid var(--line)}
+.selo-100{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-ink);background:linear-gradient(135deg,#f0c268,#e3aa3e);border-radius:999px;padding:6px 14px}
+.bonus-destaque-corpo{padding:22px 24px 6px;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:820px){.bonus-destaque-corpo{grid-template-columns:48px minmax(0,1fr);align-items:start}}
+.bonus-zap-ico{flex:none;width:48px;height:48px;border-radius:12px;background:var(--ink);color:var(--amber);display:flex;align-items:center;justify-content:center}
+.bonus-zap-ico svg{width:24px;height:24px;fill:currentColor}
+.bonus-destaque-corpo .ftag{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text)}
+.bonus-destaque-corpo h3{font-size:19px;margin:4px 0 8px;color:var(--text);line-height:1.35;text-wrap:balance}
+.bonus-destaque-corpo p{font-size:14px;color:var(--muted);margin:0 0 10px;text-wrap:pretty}
+.bonus-destaque-corpo p strong{color:var(--text)}
+.bonus-lista{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.bonus-lista li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);text-wrap:pretty}
+.bonus-lista li strong{color:var(--text)}
+.bonus-lista svg{flex:none;width:18px;height:18px;color:var(--accent-text);margin-top:3px}
+.bonus-urgencia{margin:16px 24px 24px;background:#eee4c8;border:1px dashed var(--amber-line);border-radius:12px;padding:14px 16px;font-size:13.5px;color:#4a3a12;text-wrap:pretty}
+.bonus-urgencia strong{color:var(--amber-deep)}
+
 /* ---------- Oferta (ink) ---------- */
 .oferta-stack{max-width:960px;margin:0 auto;background:linear-gradient(160deg,#142540,#0e1c33);border:1px solid var(--line-ink);border-radius:24px;padding:40px 36px;box-shadow:0 30px 70px rgba(3,8,16,.5),0 0 0 1px rgba(227,170,62,.18);display:flex;flex-direction:column;gap:32px}
 .oferta-head{text-align:center}
@@ -607,7 +626,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div style="padding-top:64px" data-od-id="bonus">
         <div class="section-head">
           <span class="kicker reveal">Bônus</span>
-          <h2 class="reveal" style="font-size:clamp(1.5rem,2.6vw,2rem)">E mais 3 bônus que aceleram o resultado</h2>
+          <h2 class="reveal" style="font-size:clamp(1.5rem,2.6vw,2rem)">E mais 4 bônus que aceleram o resultado</h2>
         </div>
         <div class="cards-3 draw" data-od-id="bonus-cards">
           <article data-od-id="bonus-1" class="card bonus-card">
@@ -641,6 +660,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="bonus-pe"><span>R$ 37</span><span class="chip">Incluso</span></div>
           </article>
         </div>
+        <article data-od-id="bonus-4" class="bonus-destaque reveal">
+          <div class="bonus-destaque-top">
+            <span class="selo-100">Bônus exclusivo · Só para os 100 primeiros</span>
+          </div>
+          <div class="bonus-destaque-corpo">
+            <div class="bonus-zap-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"></path></svg></div>
+            <div>
+              <span class="ftag">Bônus 4 · Exclusivo</span>
+              <h3>Comunidade Fios Invisíveis no WhatsApp: você não atravessa sozinha</h3>
+              <p>Ler sozinha informa. <strong>Atravessar junto transforma.</strong> Este grupo fechado existe para que nenhuma leitora trave no meio do caminho: aqui você troca experiências reais com quem vive o mesmo processo, mantém o ritmo dos exercícios e sente na pele que a cura continua depois da última página.</p>
+              <ul class="bonus-lista">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Troca de experiências verdadeira</strong> — histórias, exercícios e viradas de quem está aplicando o guia agora, não teoria solta.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Encontros online ao vivo</strong> — momentos para aprofundar um capítulo, praticar e destravar o que o texto sozinho não destrava.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Interação direta comigo, Sergio</strong> — orientação próxima, correção de rota e respostas para você não se perder na aplicação.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Aprendizado contínuo</strong> — semana após semana, um lembrete vivo de que a cura é um caminho, não um evento de um dia.</span></li>
+              </ul>
+            </div>
+          </div>
+          <p class="bonus-urgencia"><strong>Atenção: este bônus é limitado aos 100 primeiros acessos.</strong> Passou disso, o grupo fecha para preservar a proximidade — e este bloco sai da página sem aviso e sem volta. Se você está lendo isso agora, ainda há vaga. Garanta a sua antes que feche.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -687,7 +726,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div data-od-id="stack-preco" class="oferta-stack reveal">
         <div class="oferta-head">
           <h2>O pacote completo, somado item por item</h2>
-          <p>Guia + áudio + 3 bônus, tudo liberado no mesmo acesso</p>
+          <p>Guia + áudio + 4 bônus, tudo liberado no mesmo acesso</p>
         </div>
         <div class="oferta-grid">
           <div class="kit">
@@ -706,6 +745,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <li><span>Bônus 1, áudio de auto-hipnose (30 min)</span><span class="val">R$ 67</span></li>
               <li><span>Bônus 2, Cartas de Cura</span><span class="val">R$ 47</span></li>
               <li><span>Bônus 3, mapa dos 5 traumas</span><span class="val">R$ 37</span></li>
+              <li><span>Bônus 4, Comunidade no WhatsApp (só 100 primeiros)</span><span class="val">Exclusivo</span></li>
               <li class="total"><span>Valor total</span><span class="val">R$ 248</span></li>
             </ul>
             <div class="preco-box">
@@ -790,7 +830,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <footer id="oferta-final" class="fim" data-od-id="fechamento">
   <div class="wrap">
     <h2 class="reveal">Oferta final</h2>
-    <p class="lista-final reveal">Guia em PDF com 87 páginas e exercícios aplicados · Áudio de auto-hipnose de 30 minutos · Bônus Cartas de Cura · Bônus mapa dos 5 traumas</p>
+    <p class="lista-final reveal">Guia em PDF com 87 páginas e exercícios aplicados · Áudio de auto-hipnose de 30 minutos · Bônus Cartas de Cura · Bônus mapa dos 5 traumas · Bônus exclusivo: Comunidade no WhatsApp (100 primeiros)</p>
     <div class="preco-final reveal">
       <span class="de">De <s>R$ 248</s> por</span>
       <span class="preco">R$47</span>
@@ -803,7 +843,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div id="barra-fixa" data-od-id="barra-fixa">
   <div class="info">
-    <strong>Guia + áudio + 3 bônus</strong>
+    <strong>Guia + áudio + 4 bônus</strong>
     <small>De R$ 248 por <strong>R$47</strong></small>
   </div>
   <a href="https://wa.me/5585994157371?text=Duvidas%20sobre%20o%20ebook%20Acolhendo%20sua%20Crian%C3%A7a%20Interior%3F" target="_blank" rel="noopener" aria-label="Tirar dúvidas no WhatsApp" class="btn-zap" data-od-id="barra-whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
