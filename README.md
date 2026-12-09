@@ -17,8 +17,7 @@ lp/
 │   ├── index.html
 │   └── assets/
 ├── cartas-para-crianca/    <- copiado de lp-cartas-para-crianca
-│   ├── index.html              <- copia de cartas-crianca-que-fui.html (a origem nao tem index.html)
-│   ├── cartas-crianca-que-fui.html
+│   ├── index.html
 │   └── assets/
 ├── atualizar.sh
 ├── index.html           <- home com links para as 4 LPs
