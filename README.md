@@ -17,6 +17,7 @@ lp/
 │   ├── index.html
 │   └── assets/
 ├── cartas-para-crianca/    <- copiado de lp-cartas-para-crianca
+│   ├── index.html              <- copia de cartas-crianca-que-fui.html (a origem nao tem index.html)
 │   ├── cartas-crianca-que-fui.html
 │   └── assets/
 ├── atualizar.sh

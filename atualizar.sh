@@ -47,6 +47,14 @@ for par in "src-feridas:feridas-emocionais" "src-refem:refem-das-emocoes" "src-e
   fi
 done
 
+# O repo lp-cartas-para-crianca tem como pagina principal
+# cartas-crianca-que-fui.html (sem index.html); espelha como index.html
+# para a pasta responder em /cartas-para-crianca/.
+if [ -f "lp/cartas-para-crianca/cartas-crianca-que-fui.html" ]; then
+  echo "==> Gerando index.html de cartas-para-crianca"
+  cp -f "lp/cartas-para-crianca/cartas-crianca-que-fui.html" "lp/cartas-para-crianca/index.html"
+fi
+
 cd lp
 git add -A
 if git diff --cached --quiet; then
