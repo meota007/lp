@@ -1,6 +1,6 @@
 # LP — Monorepo das Landing Pages
 
-Repositorio central com as 3 LPs copiadas dos repositorios originais.
+Repositorio central com as 4 LPs copiadas dos repositorios originais.
 
 ## Estrutura
 
@@ -16,8 +16,11 @@ lp/
 ├── ebook-crianca-interior/  <- copiado de lp-ebook-crianca-interior
 │   ├── index.html
 │   └── assets/
+├── cartas-para-crianca/    <- copiado de lp-cartas-para-crianca
+│   ├── cartas-crianca-que-fui.html
+│   └── assets/
 ├── atualizar.sh
-├── index.html           <- home com links para as 3 LPs
+├── index.html           <- home com links para as 4 LPs
 └── README.md
 ```
 
@@ -26,6 +29,7 @@ lp/
 - `feridas-emocionais`: https://github.com/meota007/lp-feridas-emocionais
 - `refem-das-emocoes`: https://github.com/meota007/lp-refem-das-emocoes
 - `ebook-crianca-interior`: https://github.com/meota007/lp-ebook-crianca-interior
+- `cartas-para-crianca`: https://github.com/meota007/lp-cartas-para-crianca
 
 Copia feita em 2026-11-21. Arquivos `.git` dos repos de origem foram excluidos — apenas os arquivos das paginas foram copiados.
 
@@ -41,17 +45,19 @@ Preciso que vc crie um repo no meu git chamado lp e depois copie os arquivos dos
 https://github.com/meota007/lp-feridas-emocionais
 https://github.com/meota007/lp-refem-das-emocoes
 https://github.com/meota007/lp-ebook-crianca-interior
+https://github.com/meota007/lp-cartas-para-crianca
 
 O repo lp precisa ficar organizado separando os repo copiaos em pastas
 
 feridas-emocionais
 refem-das-emocoes
 ebook-crianca-interior
+cartas-para-crianca
 ```
 
 ## Prompt de atualizacao (reuso)
 
-Use este prompt quando quiser sincronizar o `lp` com o estado atual dos 3 repos de origem:
+Use este prompt quando quiser sincronizar o `lp` com o estado atual dos 4 repos de origem:
 
 ```
 Atualize o repo meota007/lp com o conteudo atual dos repositorios:
@@ -59,6 +65,7 @@ Atualize o repo meota007/lp com o conteudo atual dos repositorios:
 - https://github.com/meota007/lp-feridas-emocionais -> pasta feridas-emocionais/
 - https://github.com/meota007/lp-refem-das-emocoes -> pasta refem-das-emocoes/
 - https://github.com/meota007/lp-ebook-crianca-interior -> pasta ebook-crianca-interior/
+- https://github.com/meota007/lp-cartas-para-crianca -> pasta cartas-para-crianca/
 
 Regras:
 1. Nao apague o README.md, o index.html da raiz nem o atualizar.sh.
@@ -87,6 +94,7 @@ cd lp
 - https://github.com/meota007/lp-feridas-emocionais -> pasta feridas-emocionais/
 - https://github.com/meota007/lp-refem-das-emocoes -> pasta refem-das-emocoes/
 - https://github.com/meota007/lp-ebook-crianca-interior -> pasta ebook-crianca-interior/
+- https://github.com/meota007/lp-cartas-para-crianca -> pasta cartas-para-crianca/
 
 4. Regras:
 - Nao apague o README.md, o index.html da raiz nem o atualizar.sh.
@@ -98,7 +106,7 @@ cd lp
 
 ## Script via SSH para atualizar (atualizar.sh)
 
-Script bash que roda em qualquer servidor Linux com acesso SSH ao GitHub (`git@github.com`). Ele clona (ou atualiza) os 4 repos via SSH, sincroniza as pastas e faz commit + push.
+Script bash que roda em qualquer servidor Linux com acesso SSH ao GitHub (`git@github.com`). Ele clona (ou atualiza) os 5 repos via SSH, sincroniza as pastas e faz commit + push.
 
 Uso:
 
@@ -112,8 +120,8 @@ Conteudo do script esta no arquivo `atualizar.sh` na raiz deste repo. Copia abai
 ```bash
 #!/bin/bash
 set -e
-# Sincroniza meota007/lp com os 3 repos de origem via SSH.
-# Requisito: chave SSH cadastrada no GitHub com acesso aos 4 repos.
+# Sincroniza meota007/lp com os 4 repos de origem via SSH.
+# Requisito: chave SSH cadastrada no GitHub com acesso aos 5 repos.
 
 BASE="$HOME/lp-sync"
 mkdir -p "$BASE"
@@ -136,13 +144,14 @@ sync_repo "git@github.com:meota007/lp.git" "lp"
 sync_repo "git@github.com:meota007/lp-feridas-emocionais.git" "src-feridas"
 sync_repo "git@github.com:meota007/lp-refem-das-emocoes.git" "src-refem"
 sync_repo "git@github.com:meota007/lp-ebook-crianca-interior.git" "src-ebook"
+sync_repo "git@github.com:meota007/lp-cartas-para-crianca.git" "src-cartas"
 
 # Garante branch main no lp
 git -C lp rev-parse --verify main >/dev/null 2>&1 || git -C lp checkout -b main
 git -C lp checkout main
 
 # Sincroniza cada pasta (espelha origem, excluindo .git)
-for par in "src-feridas:feridas-emocionais" "src-refem:refem-das-emocoes" "src-ebook:ebook-crianca-interior"; do
+for par in "src-feridas:feridas-emocionais" "src-refem:refem-das-emocoes" "src-ebook:ebook-crianca-interior" "src-cartas:cartas-para-crianca"; do
   src="${par%%:*}"
   dst="lp/${par##*:}"
   echo "==> Sincronizando $src -> $dst"
