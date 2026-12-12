@@ -259,6 +259,12 @@ footer p{max-width:820px;margin:0 auto 8px}
   .sub{font-size:19px}
   .depo-grid,.rec-grid,.obj-grid{grid-template-columns:minmax(0,1fr)}
   .depo{padding:24px}
+  .visual .frame{aspect-ratio:auto}
+  .mock{padding:22px 18px 20px}
+  .mock-row{font-size:14px;gap:8px;padding:11px 0}
+  .mock-row>span:first-child{min-width:0}
+  .mock-row .dots{gap:6px}
+  .d{width:26px;height:26px;font-size:12px}
   .dline{font-size:17px;padding:16px 18px}
   .offer-body{padding:26px 20px 30px}
   .cur-pill{justify-self:start}
@@ -414,7 +420,7 @@ footer p{max-width:820px;margin:0 auto 8px}
       <img class="clip-reveal" src="furadeira.png" alt="As 3 etapas do método: 01 mapear os 3 dominantes com o checklist de 27 afirmações, 02 aplicar 1 padrão por vez com guia, áudio e plano, 03 quebrar a repetição no dia a dia com o plano de 21 dias" loading="lazy">
       <figcaption>O método em 3 etapas: mapear os dominantes, aplicar um padrão por vez, quebrar a repetição no dia a dia.</figcaption>
     </figure>
-    <p class="dark-close">Você não tem culpa pelo que viveu, mas resolver é com você.</p>
+    <p class="dark-close">Você não é culpada pelo que viveu, mas é a única responsável por resolver.</p>
     <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
   </div>
 </section>
@@ -585,7 +591,7 @@ footer p{max-width:820px;margin:0 auto 8px}
         <div class="line"><span>Plano de 21 dias</span><span>R$ 37</span></div>
         <div class="total"><span>Tudo isso deveria custar:</span><span>R$ 208</span></div>
         <div class="price">
-          <div class="old">Mas, nesta página, <s>de R$ 208</s> por apenas</div>
+          <div class="old">Mas, nesta página, você garante tudo por:</div>
           <div class="new">R$ 67</div>
           <div class="once">Pagamento único · acesso imediato no e-mail</div>
           <div><span class="save">Você economiza R$ 141 nesta página</span></div>
@@ -659,21 +665,34 @@ footer p{max-width:820px;margin:0 auto 8px}
   var oferta = document.getElementById('oferta');
   var floatCta = document.getElementById('floatCta');
   var ofertaVisible = false;
+  var ctaVisibleCount = 0;
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function onScroll(){
+  function updateFloat(){
     var past = window.scrollY > window.innerHeight * 2;
-    var show = past && !ofertaVisible;
+    var show = past && !ofertaVisible && ctaVisibleCount === 0;
     floatCta.classList.toggle('show', show);
   }
   if('IntersectionObserver' in window && oferta){
     new IntersectionObserver(function(entries){
       ofertaVisible = entries[0].isIntersecting;
-      onScroll();
+      updateFloat();
     },{threshold:0.15}).observe(oferta);
   }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  window.addEventListener('resize', onScroll);
-  onScroll();
+  if('IntersectionObserver' in window){
+    /* flutuante some onde já há CTA na tela (exceto o dele próprio) */
+    var ctaObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ ctaVisibleCount++; } else if(ctaVisibleCount > 0){ ctaVisibleCount--; }
+      });
+      updateFloat();
+    },{threshold:0.35});
+    document.querySelectorAll('[data-scroll-oferta]').forEach(function(el){
+      if(!el.closest('#floatCta')) ctaObserver.observe(el);
+    });
+  }
+  window.addEventListener('scroll', updateFloat, {passive:true});
+  window.addEventListener('resize', updateFloat);
+  updateFloat();
   document.querySelectorAll('[data-scroll-oferta]').forEach(function(el){
     el.addEventListener('click', function(e){
       e.preventDefault();
