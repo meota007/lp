@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F9FF">
+  <meta name="description" content="Um workbook com 30 cartas guiadas para investigar padrões com escrita à mão, no seu ritmo e com orientações de segurança.">
+  <title>Cartas para a Criança que Fui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #F8F9FF;
+      --surface: #F2F3FA;
+      --ink: #191C21;
+      --muted: #414751;
+      --sage: #005A9C;
+      --clay: #48607E;
+      --cta: #005A9C;
+      --night: #161C25;
+      --line: #C1C7D3;
+      --line-light: rgb(239 240 247 / 22%);
+      --display: "Cormorant", Georgia, serif;
+      --body: "Lato", "Segoe UI", sans-serif;
+      --content: 1152px;
+      --gutter: 24px;
+      --section-space: clamp(72px, 8vw, 116px);
+      --radius: 16px;
+      --shadow: 0 12px 32px rgb(25 28 33 / 8%);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body {
+      margin: 0;
+      padding-bottom: calc(76px + env(safe-area-inset-bottom));
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 16px/1.65 var(--body);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button, summary, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible {
+      outline: 3px solid var(--sage);
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+    .wrap {
+      width: min(var(--content), calc(100% - var(--gutter) * 2));
+      margin-inline: auto;
+    }
+    .section { padding-block: var(--section-space); }
+    .section-head {
+      width: min(760px, 100%);
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+    .eyebrow {
+      display: block;
+      margin: 0 0 15px;
+      color: var(--sage);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .15em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 {
+      font-family: var(--display);
+      font-weight: 800;
+      letter-spacing: -.045em;
+      line-height: 1.1;
+      overflow-wrap: anywhere;
+    }
+    h1 { font-size: clamp(36px, 5vw, 62px); margin-bottom: 22px; }
+    h2 { font-size: clamp(32px, 4.2vw, 52px); margin-bottom: 18px; }
+    h3 { font-size: clamp(20px, 2vw, 24px); margin-bottom: 12px; }
+    .section-head > p:last-child { margin-bottom: 0; }
+    .lead { color: var(--muted); font-size: clamp(18px, 2vw, 21px); line-height: 1.6; }
+    .narrow { width: min(760px, 100%); margin-inline: auto; }
+    .site-head { padding-block: 18px; border-bottom: 1px solid var(--line); }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      text-decoration: none;
+    }
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      aspect-ratio: 1;
+      place-items: center;
+      border: 1px solid var(--sage);
+      border-radius: 50%;
+      color: var(--sage);
+      font-family: var(--display);
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .hero { padding-block: clamp(42px, 6vw, 76px) var(--section-space); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      align-items: center;
+      gap: clamp(32px, 6vw, 72px);
+    }
+    .hero-copy { max-width: 520px; }
+    .hero-copy .eyebrow { margin-bottom: 18px; }
+    .hero-copy .lead { max-width: 480px; margin-bottom: 0; }
+    .hero-image {
+      width: min(100%, 520px);
+      height: auto;
+      aspect-ratio: 2 / 3;
+      justify-self: end;
+      border-radius: 190px 190px 16px 16px;
+      object-fit: cover;
+      box-shadow: var(--shadow);
+    }
+
+    .page-showcase {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+      align-items: center;
+      gap: clamp(32px, 6vw, 76px);
+    }
+    .page-spread {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: clamp(18px, 3vw, 34px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #e8dfd1;
+      box-shadow: var(--shadow);
+    }
+    .sheet {
+      min-width: 0;
+      aspect-ratio: 4 / 5;
+      padding: clamp(16px, 2.3vw, 28px);
+      background: var(--paper);
+      box-shadow: 0 3px 12px rgb(43 37 33 / 8%);
+    }
+    .sheet-kicker {
+      display: block;
+      margin-bottom: 16px;
+      color: var(--sage);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .sheet h3 { font-size: clamp(14px, 1.6vw, 19px); letter-spacing: -.03em; }
+    .sheet p { color: var(--muted); font-size: clamp(10px, 1vw, 13px); line-height: 1.55; }
+    .writing-lines {
+      height: 57%;
+      background: repeating-linear-gradient(to bottom, transparent 0 20px, rgb(95 130 121 / 28%) 20px 21px);
+    }
+    .illustration-note {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .copy-stack > p:last-child { margin-bottom: 0; }
+
+    .thought-list { list-style: none; margin: 0; padding: 0; }
+    .thought-list li {
+      display: grid;
+      grid-template-columns: 26px minmax(0, 1fr);
+      align-items: start;
+      gap: 16px;
+      padding: 19px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: clamp(17px, 2vw, 20px);
+      line-height: 1.5;
+    }
+    .thought-list li:first-child { border-top: 1px solid var(--line); }
+    .icon {
+      display: block;
+      width: 24px;
+      height: 24px;
+      flex: 0 0 24px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .negative-list .icon { color: var(--muted); }
+    .positive-list .icon { color: var(--clay); }
+
+    .dark-section {
+      position: relative;
+      overflow: hidden;
+      background: var(--night);
+      color: var(--paper);
+    }
+    .dark-section::before {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 0%, rgb(95 130 121 / 22%), transparent 58%);
+      content: "";
+      pointer-events: none;
+    }
+    .dark-content { position: relative; z-index: 1; }
+    .dark-section .eyebrow { color: #b6cdc4; }
+    .dark-section .lead, .dark-section .muted-light { color: #d7d1c8; }
+    .turn-copy { max-width: 760px; margin-inline: auto; }
+    .turn-copy p { margin-bottom: 22px; }
+    .turn-copy p:last-child { margin-bottom: 0; }
+    .turn-copy .turn-line {
+      margin-block: 32px;
+      color: #fff;
+      font-family: var(--display);
+      font-size: clamp(23px, 3vw, 34px);
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .research-item {
+      display: flex;
+      flex-direction: column;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+    .quote-mark {
+      margin-bottom: 14px;
+      color: var(--sage);
+      font-family: Georgia, serif;
+      font-size: 48px;
+      line-height: .8;
+    }
+    .finding { margin-bottom: 18px; font-size: 17px; font-weight: 600; line-height: 1.55; }
+    .source { margin: auto 0 18px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .bridge { margin: 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; }
+
+    .tile-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .tile {
+      min-width: 0;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+    .tile p { margin-bottom: 0; color: var(--muted); }
+    .tile-icon {
+      display: grid;
+      width: 46px;
+      aspect-ratio: 1;
+      margin-bottom: 18px;
+      place-items: center;
+      border-radius: 50%;
+      background: rgb(95 130 121 / 13%);
+      color: var(--sage);
+    }
+    .tile-icon .icon { width: 22px; height: 22px; }
+    .benefit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .benefit {
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr);
+      align-items: start;
+      gap: 14px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 17px;
+      line-height: 1.5;
+    }
+    .benefit:nth-child(-n + 2) { border-top: 1px solid var(--line); }
+    .benefit .icon { color: var(--sage); }
+
+    .receive-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+      align-items: center;
+      gap: clamp(32px, 6vw, 72px);
+    }
+    .project-image-figure { width: 100%; margin: 0; }
+    .project-image-link { display: block; border-radius: 12px; }
+    .project-image-link:focus-visible { outline: 3px solid var(--sage); outline-offset: 5px; }
+    .project-image-large {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+    .project-image-caption { margin: 12px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
+    .receive-list { list-style: none; margin: 0; padding: 0; }
+    .receive-list li {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .receive-list li:first-child { border-top: 1px solid var(--line); }
+
+    .lock-list { width: min(900px, 100%); margin: 0 auto; }
+    .lock-row {
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+      padding: 17px 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+    .lock-row .icon { color: var(--sage); }
+    .lock-row p { margin: 0; }
+    .pill {
+      max-width: 190px;
+      padding: 6px 11px;
+      border: 1px solid rgb(95 130 121 / 32%);
+      border-radius: 999px;
+      color: var(--sage);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.35;
+      text-align: center;
+    }
+    .center-copy { margin: 30px auto 0; text-align: center; }
+    .text-link {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 20px;
+      padding: 11px 18px;
+      border: 1px solid var(--sage);
+      border-radius: 10px;
+      color: var(--sage);
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+    .text-link:hover { background: var(--sage); color: #fff; }
+    .text-link:focus-visible { color: var(--ink); background: var(--paper); }
+
+    .objections { margin: 0; padding: 0; list-style: none; }
+    .objections li { padding: 24px 0; border-bottom: 1px solid var(--line); }
+    .objections li:first-child { border-top: 1px solid var(--line); }
+    .objections h3 { margin-bottom: 10px; font-size: 20px; letter-spacing: -.025em; }
+    .objections p { margin-bottom: 0; color: var(--muted); }
+
+    .offer-card {
+      width: min(720px, 100%);
+      margin-inline: auto;
+      padding: clamp(24px, 5vw, 52px);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: #fffdf9;
+      box-shadow: var(--shadow);
+    }
+    .price-list { margin: 28px 0 18px; padding: 0; list-style: none; }
+    .price-list li {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .price-name { display: flex; gap: 12px; }
+    .price-name .icon { width: 20px; height: 20px; color: var(--sage); }
+    .old-price { flex: 0 0 auto; color: var(--muted); text-decoration: line-through; }
+    .sum-pill {
+      display: inline-block;
+      margin-bottom: 24px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .price-transition { margin-bottom: 4px; color: var(--muted); }
+    .price-now {
+      margin-bottom: 12px;
+      color: var(--cta);
+      font: 800 clamp(44px, 7vw, 68px)/1 var(--display);
+      letter-spacing: -.06em;
+    }
+    .price-now small { font: 600 18px/1 var(--body); letter-spacing: 0; }
+    .access-note { margin-bottom: 26px; color: var(--muted); }
+    .guarantee {
+      margin: 0;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 15px;
+    }
+
+    .author-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+      align-items: center;
+      gap: clamp(34px, 7vw, 88px);
+    }
+    .author-photo {
+      width: min(100%, 420px);
+      height: auto;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .author-copy p:last-child { margin-bottom: 0; }
+
+    .faq { width: min(760px, 100%); margin-inline: auto; }
+    .faq details { border-bottom: 1px solid var(--line); }
+    .faq details:first-child { border-top: 1px solid var(--line); }
+    .faq summary {
+      display: flex;
+      min-height: 68px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      cursor: pointer;
+      font-weight: 700;
+      list-style: none;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after {
+      content: "+";
+      flex: 0 0 auto;
+      color: var(--sage);
+      font-size: 25px;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .faq details[open] summary::after { content: "−"; }
+    .faq-answer { max-width: 680px; padding: 0 38px 20px 0; color: var(--muted); }
+    .faq-answer p { margin-bottom: 0; }
+
+    .final-copy { width: min(760px, 100%); margin-inline: auto; text-align: center; }
+    .final-copy h2 { margin-bottom: 22px; }
+    .final-copy p { max-width: 640px; margin-inline: auto; }
+    .final-copy p:last-child { margin-bottom: 0; }
+    .footer {
+      padding-block: 24px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+    .footer p { margin: 0; }
+
+    .floating-offer {
+      position: fixed;
+      z-index: 50;
+      right: 16px;
+      bottom: calc(14px + env(safe-area-inset-bottom));
+      left: 16px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .floating-offer.is-visible { pointer-events: auto; opacity: 1; transform: translateY(0); }
+    .floating-offer[hidden] { display: none; }
+    .floating-offer a {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border: 1px solid var(--cta);
+      border-radius: 10px;
+      background: var(--cta);
+      box-shadow: 0 8px 24px rgb(43 37 33 / 20%);
+      color: #fff;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+    }
+    .floating-offer a:hover { border-color: #9e4038; background: #9e4038; }
+    .floating-offer a:focus-visible { outline-color: #fff; outline-offset: 3px; }
+    .offer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .action-link {
+      display: inline-flex;
+      min-height: 50px;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      font-weight: 700;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none;
+      transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+    }
+    .action-link--buy { border-color: var(--cta); background: var(--cta); color: #fff; }
+    .action-link--buy:hover { border-color: #9e4038; background: #9e4038; color: #fff; }
+    .action-link--help { border-color: var(--sage); background: transparent; color: var(--sage); }
+    .action-link--help:hover { border-color: var(--sage); background: var(--sage); color: #fff; }
+    .action-link:focus-visible { outline: 3px solid var(--sage); outline-offset: 3px; }
+    .mobile-action-bar { display: none; }
+    .mobile-action-bar[hidden] { display: none !important; }
+    .mobile-action-bar.is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1023px) {
+      :root { --section-space: clamp(68px, 9vw, 82px); }
+      .hero-grid, .page-showcase, .receive-layout, .author-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-grid { gap: 30px; }
+      .hero-copy { max-width: 760px; }
+      .hero-image { width: min(100%, 560px); justify-self: center; }
+      .page-showcase .page-spread { order: -1; }
+      .page-showcase { gap: 30px; }
+      .receive-layout { gap: 34px; }
+      .author-photo { width: min(100%, 340px); justify-self: center; }
+    }
+    @media (max-width: 767px) {
+      :root { --gutter: clamp(20px, 6vw, 24px); --section-space: 76px; }
+      .section-head { margin-bottom: 32px; }
+      .research-grid, .tile-grid, .benefit-grid { grid-template-columns: minmax(0, 1fr); }
+      .negative-list { margin-inline: 8px; }
+      .negative-list li { padding-inline: 12px; }
+      .positive-list { margin-inline: 8px; }
+      .positive-list li { padding-inline: 12px; }
+      .objections { margin-inline: 8px; }
+      .objections li { padding-inline: 12px; }
+      .research-item { padding: 22px; }
+      .benefit:nth-child(2) { border-top: 0; }
+      .page-spread { gap: 8px; padding: 12px; }
+      .sheet { padding: 13px; }
+      .sheet-kicker { font-size: 8px; }
+      .lock-row { grid-template-columns: 22px minmax(0, 1fr); gap: 10px 13px; padding: 15px; }
+      .lock-row .pill { grid-column: 2; justify-self: start; max-width: 100%; }
+      .price-list li { gap: 10px; }
+      .offer-card { padding: 24px 20px; }
+      .floating-offer { right: 12px; left: 12px; }
+      .floating-offer a { width: min(100%, 420px); }
+      body { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+      .floating-offer { display: none !important; }
+      .mobile-action-bar {
+        position: fixed;
+        z-index: 50;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: flex;
+        gap: 10px;
+        padding: 12px clamp(20px, 6vw, 24px) calc(12px + env(safe-area-inset-bottom));
+        border-top: 1px solid var(--line);
+        background: var(--paper);
+        box-shadow: 0 -8px 24px rgb(43 37 33 / 9%);
+        opacity: 0;
+        transform: translateY(8px);
+        transition: opacity 180ms ease, transform 180ms ease;
+      }
+      .mobile-action-bar a {
+        flex: 1 1 0;
+        min-width: 0;
+        min-height: 48px;
+        padding: 9px 10px;
+        font-size: 14px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+
+    /* Stitch-inspired layout and component styling */
+    body { background: var(--paper); color: var(--ink); }
+    .site-head {
+      position: sticky;
+      z-index: 40;
+      top: 0;
+      background: #fff;
+      border-bottom-color: var(--line);
+    }
+    .brand-mark {
+      border: 0;
+      border-radius: 8px;
+      background: #1E73BE;
+      color: #fff;
+    }
+    .hero {
+      padding-block: clamp(48px, 7vw, 88px);
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid { gap: clamp(32px, 5vw, 64px); }
+    .hero-copy { max-width: 620px; }
+    .hero-image {
+      width: 100%;
+      max-height: 480px;
+      aspect-ratio: 1.28;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      object-position: center;
+      box-shadow: 0 12px 28px rgb(25 28 33 / 12%);
+    }
+    .eyebrow { color: var(--sage); letter-spacing: .12em; }
+    h1, h2, h3 { letter-spacing: -.025em; }
+    h1 { font-size: clamp(42px, 5.2vw, 64px); line-height: 1.02; }
+    h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.08; }
+    .lead { color: var(--muted); }
+    main > section:nth-of-type(even):not(.dark-section) { background: var(--surface); }
+    .dark-section {
+      background: var(--night);
+      color: #EFF0F7;
+      background-image: none;
+    }
+    .dark-section::before { display: none; }
+    .dark-section .eyebrow { color: #A0C9FF; }
+    .dark-section .lead, .dark-section .muted-light { color: #D2D7E0; }
+    .dark-section .turn-line { color: #fff; }
+    .page-spread {
+      border-color: var(--line);
+      background: #DDE3EF;
+      box-shadow: 0 10px 24px rgb(25 28 33 / 8%);
+    }
+    .sheet { box-shadow: 0 3px 12px rgb(25 28 33 / 8%); }
+    .thought-list li { border-color: var(--line); }
+    .negative-list .icon, .positive-list .icon,
+    .benefit .icon, .tile-icon { color: var(--sage); }
+    .tile-icon { background: #E5EDFA; }
+    .research-item, .tile {
+      border-color: var(--line);
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 4px 16px rgb(25 28 33 / 4%);
+    }
+    .quote-mark, .source, .tile p, .finding { color: var(--muted); }
+    .project-image-large {
+      border-color: var(--line);
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgb(25 28 33 / 9%);
+    }
+    .lock-row {
+      border-color: var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+    .pill {
+      border-color: #A0BDE0;
+      color: #005A9C;
+    }
+    .text-link {
+      border-color: #005A9C;
+      border-radius: 8px;
+      color: #005A9C;
+    }
+    .text-link:hover { background: #005A9C; color: #fff; }
+    .objections li { border-color: var(--line); }
+    .offer-card {
+      border-color: var(--line);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 12px 32px rgb(25 28 33 / 8%);
+    }
+    .price-now { color: #005A9C; }
+    .sum-pill { background: #E5EDFA; color: #18324D; }
+    .faq details {
+      margin-bottom: 10px;
+      padding-inline: 18px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+    .faq details:first-child { border-top: 1px solid var(--line); }
+    .faq summary::after { color: #005A9C; }
+    .faq-answer { color: var(--muted); }
+    .author-photo {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgb(25 28 33 / 9%);
+    }
+    .action-link--buy, .floating-offer a {
+      border-color: #005A9C;
+      background: #005A9C;
+      color: #fff;
+    }
+    .action-link--buy:hover, .floating-offer a:hover {
+      border-color: #00467A;
+      background: #00467A;
+      color: #fff;
+    }
+    .action-link--help {
+      border-color: #48607E;
+      background: #fff;
+      color: #18324D;
+    }
+    .action-link--help:hover {
+      border-color: #48607E;
+      background: #E5EDFA;
+      color: #18324D;
+    }
+    .floating-offer a { box-shadow: 0 8px 24px rgb(25 28 33 / 20%); }
+    .mobile-action-bar {
+      border-top-color: var(--line);
+      background: #fff;
+      box-shadow: 0 -8px 24px rgb(25 28 33 / 9%);
+    }
+    .footer { border-top-color: var(--line); }
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: minmax(0, 1.08fr) minmax(360px, .92fr); }
+      .page-showcase { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
+      .receive-layout { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); }
+      .author-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+    }
+    @media (max-width: 767px) {
+      .hero { padding-block: 36px 56px; }
+      h1 { font-size: clamp(38px, 10vw, 46px); }
+      h2 { font-size: clamp(32px, 8vw, 38px); }
+      .hero-image { max-height: none; aspect-ratio: 1.15; }
+      .research-item, .tile { border-radius: 12px; }
+      .faq details { padding-inline: 14px; }
+      .mobile-action-bar .action-link--help { background: #E5EDFA; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-head" data-od-id="site-header">
+    <div class="wrap">
+      <a class="brand" href="#inicio" data-od-id="brand-home">
+        <span class="brand-mark" aria-hidden="true">30</span>
+        <span>Cartas para a Criança que Fui</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" data-od-id="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Para quem repete a mesma reação há anos</p>
+          <h1 data-od-id="hero-title">Comece a entender o padrão que se repete — uma carta por vez, no seu ritmo.</h1>
+          <p class="lead">São 30 cartas guiadas para escrever à mão, com revisões e orientações de segurança. Você não precisa lembrar de tudo nem reviver o que doeu.</p>
+        </div>
+        <img
+          class="hero-image"
+          src="assets/stock/hero-writing.jpg"
+          width="1200"
+          height="1800"
+          alt="Mulher escrevendo à mão em um caderno aberto sobre uma mesa de madeira."
+          fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="section" data-od-id="inside-pages">
+      <div class="wrap page-showcase">
+        <div>
+          <div class="page-spread" aria-label="Representação ilustrativa de duas páginas de uma carta">
+            <article class="sheet">
+              <span class="sheet-kicker">Carta 1 · Origem</span>
+              <h3>O que essa reação está tentando proteger?</h3>
+              <p>Leia com calma. Perceba o que acontece no corpo antes de responder.</p>
+              <p>Nem toda reação começou no momento em que ela aparece.</p>
+            </article>
+            <article class="sheet">
+              <span class="sheet-kicker">Sua escrita</span>
+              <h3>Quando você sentiu isso pela primeira vez?</h3>
+              <div class="writing-lines" aria-hidden="true"></div>
+            </article>
+          </div>
+          <p class="illustration-note">Representação ilustrativa da estrutura. Não é uma reprodução de páginas do PDF.</p>
+        </div>
+        <div class="copy-stack">
+          <p class="eyebrow">Veja como funciona por dentro</p>
+          <h2 data-od-id="inside-pages-title">Cada carta combina contexto, pergunta e espaço para escrever.</h2>
+          <p>Cada carta ocupa duas páginas.</p>
+          <p>A página da esquerda traz um texto curto para contextualizar o tema e ajudar você a observar o que vive.</p>
+          <p>A da direita traz uma pergunta guiada e vinte e quatro linhas para escrever com a sua própria letra.</p>
+          <p>Ao fim de cada bloco, quatro perguntas de revisão ajudam você a reler o que escreveu e registrar o que percebeu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="negative-thoughts">
+      <div class="wrap narrow">
+        <header class="section-head">
+          <p class="eyebrow">Se isso parece familiar</p>
+          <h2 data-od-id="negative-title">Quando a mesma reação volta, alguns pensamentos também podem voltar.</h2>
+        </header>
+        <ul class="thought-list negative-list">
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.5A7.5 7.5 0 0 1 5.7 17.4 6 6 0 0 1 6.5 5.7 7.5 7.5 0 0 1 20 14.5Z"/><path d="M8 13.5h.01M12 16h.01M16 13.5h.01"/></svg><span>“Gritei de novo. Que mãe faz isso.”</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="3"/><path d="m4 20 16-16"/></svg><span>“Todo mundo consegue se controlar, só eu não.”</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M7 14h.01M11 14h.01M15 14h.01"/></svg><span>“Já fiz terapia, já li livro, já meditei. Nada muda.”</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>“Meu filho vai crescer e fazer igual com os filhos dele.”</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="M3 12l9 5 9-5M3 16l9 5 9-5"/></svg><span>“Se eu olhar para a infância, vou desmontar e não vou conseguir juntar.”</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section dark-section" data-od-id="turning-point">
+      <div class="wrap dark-content">
+        <header class="section-head">
+          <p class="eyebrow">O mecanismo</p>
+          <h2 data-od-id="turning-title">Uma reação de hoje pode carregar aprendizados antigos.</h2>
+        </header>
+        <div class="turn-copy">
+          <p>Às vezes, a reação chega antes de você conseguir pensar no que quer fazer. Perceber esse momento pode ser um primeiro passo para observá-la com mais cuidado.</p>
+          <p class="turn-line">Uma reação difícil não define seu caráter.</p>
+          <p>Em algumas situações, respostas que ajudaram você a se proteger no passado podem continuar aparecendo no presente. Ficar quieta, tentar agradar ou querer dar conta de tudo talvez tenha feito sentido em outro contexto.</p>
+          <p>Investigar essas respostas não é encontrar uma explicação única para tudo. É abrir espaço para perceber o que ainda faz sentido e o que você gostaria de fazer diferente.</p>
+          <p>Chamo esse percurso de 30 Fios: cada carta propõe um tema para você observar e escrever, sem tratar uma lembrança ou hipótese como resposta definitiva.</p>
+          <p>O workbook organiza essa investigação em perguntas guiadas, uma carta por vez, no seu ritmo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="research">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">O que os estudos mostram</p>
+          <h2 data-od-id="research-title">O que estudos sugerem sobre escrever a respeito de experiências difíceis.</h2>
+        </header>
+        <div class="research-grid">
+          <article class="research-item" data-od-id="research-card-guo">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="finding">Uma revisão de 31 estudos, com mais de 4 mil participantes, encontrou efeitos pequenos, mas consistentes, na redução de sintomas de depressão, ansiedade e estresse associados à escrita expressiva.</p>
+            <p class="source">Guo e colegas, British Journal of Clinical Psychology, 2023</p>
+            <p class="bridge">A revisão observou efeitos nas semanas seguintes, não necessariamente no mesmo dia. O workbook propõe um percurso de quinze semanas, sem prometer um resultado igual para todas as pessoas.</p>
+          </article>
+          <article class="research-item" data-od-id="research-card-pennebaker">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="finding">Em um estudo de 1986, participantes escreveram por 15 a 20 minutos sobre uma experiência emocional durante três dias. Os autores observaram benefícios associados à escrita naquele contexto de pesquisa.</p>
+            <p class="source">Pennebaker e Beall, Journal of Abnormal Psychology, 1986</p>
+            <p class="bridge">As cartas foram pensadas para sessões curtas, em torno de vinte minutos, em vez de exigir longos desabafos.</p>
+          </article>
+          <article class="research-item" data-od-id="research-card-frattaroli">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="finding">Uma meta-análise de mais de 140 estudos encontrou um efeito geral pequeno para a escrita expressiva. A escrita direcionada a um tema específico também foi investigada, em vez de apenas um desabafo livre.</p>
+            <p class="source">Frattaroli, Psychological Bulletin, 2006</p>
+            <p class="bridge">Por isso, o workbook propõe temas e perguntas específicas — uma alternativa estruturada a começar diante de uma página em branco.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="positive-thoughts">
+      <div class="wrap narrow">
+        <header class="section-head">
+          <p class="eyebrow">Depois de algumas cartas</p>
+          <h2 data-od-id="positive-title">Exemplos de perguntas para olhar a situação por outro ângulo.</h2>
+        </header>
+        <ul class="thought-list positive-list">
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg><span>O que aprendi para me proteger — e isso ainda me ajuda?</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0-18"/></svg><span>O que nesta situação pertence ao presente, e o que merece ser investigado?</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m4 20 4.5-1 10.8-10.8a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/><path d="m14.8 6.8 3 3"/></svg><span>O que percebi ao escrever que talvez não tivesse percebido antes?</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg><span>Que resposta eu gostaria de experimentar na próxima vez?</span></li>
+          <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22V12"/><path d="M12 14c-5 0-8-3-8-8 5 0 8 3 8 8ZM12 10c0-5 3-8 8-8 0 5-3 8-8 8Z"/></svg><span>Que padrão quero observar nas relações que construo com minha família?</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="features">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">O que faz diferença no uso</p>
+          <h2 data-od-id="features-title">Feito para ser usado com caneta, não para ser lido no celular.</h2>
+        </header>
+        <div class="tile-grid">
+          <article class="tile" data-od-id="feature-card-pages">
+            <span class="tile-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5v-17Z"/><path d="M4 5v16M8 6h8M8 10h8"/></svg></span>
+            <h3>74 páginas em PDF A4, prontas para imprimir.</h3>
+            <p>Cada carta em duas páginas, com espaço real de escrita.</p>
+          </article>
+          <article class="tile" data-od-id="feature-card-blocks">
+            <span class="tile-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="6" cy="18" r="2"/><path d="M8 6h3a3 3 0 0 1 3 3v0a3 3 0 0 0 3 3M8 18h3a3 3 0 0 0 3-3v0"/></svg></span>
+            <h3>Quatro blocos em ordem de processo.</h3>
+            <p>Origem, Proteção, Repetição e Reconexão, nessa sequência, porque uma etapa prepara a outra.</p>
+          </article>
+          <article class="tile" data-od-id="feature-card-reviews">
+            <span class="tile-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg></span>
+            <h3>Revisão ao fim de cada bloco.</h3>
+            <p>Quatro perguntas que transformam o que você escreveu em percepção.</p>
+          </article>
+          <article class="tile" data-od-id="feature-card-rhythm">
+            <span class="tile-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18M8 13h3M8 17h3"/></svg></span>
+            <h3>Ritmo de duas cartas por semana.</h3>
+            <p>Quinze semanas no total, com instrução para retomar se você atrasar.</p>
+          </article>
+          <article class="tile" data-od-id="feature-card-safety">
+            <span class="tile-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="M9 12h6M12 9v6"/></svg></span>
+            <h3>Guia de uso, de impressão e de segurança.</h3>
+            <p>O que fazer se a escrita abrir uma emoção forte, e o que fazer nos dias em que não conseguir escrever.</p>
+          </article>
+          <article class="tile" data-od-id="feature-card-format">
+            <span class="tile-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+            <h3>Sem áudio obrigatório e sem plataforma.</h3>
+            <p>Você baixa, imprime e é seu para sempre.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="benefits">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">O que muda na sua vida</p>
+          <h2 data-od-id="benefits-title">O que você pode investigar ao longo do percurso.</h2>
+        </header>
+        <div class="tile-grid benefit-grid">
+          <div class="benefit" data-od-id="benefit-mechanism"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Reconhecer padrões e contextos sem reduzir tudo à culpa.</span></div>
+          <div class="benefit" data-od-id="benefit-trigger"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Observar os sinais que aparecem antes de uma reação.</span></div>
+          <div class="benefit" data-od-id="benefit-relationships"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Perceber repetições nos vínculos e nas relações.</span></div>
+          <div class="benefit" data-od-id="benefit-self-worth"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Explorar formas de falar de si com mais respeito.</span></div>
+          <div class="benefit" data-od-id="benefit-boundaries"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Pensar em limites que gostaria de expressar com clareza.</span></div>
+          <div class="benefit" data-od-id="benefit-family"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Refletir sobre como atravessa encontros familiares difíceis.</span></div>
+          <div class="benefit" data-od-id="benefit-therapy"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Organizar percepções para levar à terapia, se fizer sentido.</span></div>
+          <div class="benefit" data-od-id="benefit-cycle"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Identificar padrões familiares que quer observar com atenção.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="deliverables">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">O que está incluído</p>
+          <h2 data-od-id="deliverables-title">O que está incluído no acesso.</h2>
+        </header>
+        <div class="receive-layout">
+          <div>
+            <figure class="project-image-figure" data-od-id="project-image-card">
+              <a
+                class="project-image-link"
+                href="assets/project/representacao-projeto-full.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir a imagem em tamanho original para ampliar"
+                data-od-id="project-image-link">
+                <img
+                  class="project-image-large"
+                  src="assets/project/representacao-projeto-full.png"
+                  width="1448"
+                  height="1086"
+                  alt="Imagem representativa do projeto Cartas para a Criança que Fui."
+                  loading="lazy"
+                  data-od-id="project-image">
+              </a>
+              <figcaption class="project-image-caption">Toque na imagem para abrir em tamanho original e ampliar a leitura.</figcaption>
+            </figure>
+          </div>
+          <ul class="receive-list">
+            <li>Workbook completo em PDF, 74 páginas: 30 cartas, 4 revisões de bloco e o guia de uso, impressão e segurança, com instruções para montar o caderno.</li>
+            <li>Bônus 1, Mapa dos 5 Fios: ficha de 2 páginas para descobrir qual fio puxa mais na sua vida e por onde começar.</li>
+            <li>Bônus 2, Guia “Levar para a terapia”: 4 páginas para usar o que você escreveu dentro da sessão.</li>
+            <li>Bônus 3, Três cartas para datas que doem: aniversário, Natal e Dia das Mães.</li>
+            <li>Acesso imediato, para baixar e imprimir hoje.</li>
+            <li>Atualizações do material sem custo adicional.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="curiosity">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">O que está dentro do workbook</p>
+          <h2 data-od-id="curiosity-title">Perguntas e temas explorados ao longo das 30 cartas.</h2>
+        </header>
+        <div class="lock-list">
+          <div class="lock-row" data-od-id="curiosity-card-21-a"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p><strong>Por que reconhecer o padrão não é suficiente</strong>, e o que fazer no lugar.</p><span class="pill">Carta 21</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-21-b"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>A frase exata onde a briga de sempre pode tomar <strong>outro rumo</strong>.</p><span class="pill">Carta 21</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-5-19"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Como saber se o aperto no peito é de hoje ou de <strong>uma cena antiga</strong>.</p><span class="pill">Cartas 5 e 19</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-25"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>O que dizer para a criança quando as palavras <strong>não vêm</strong>.</p><span class="pill">Carta 25</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-5"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Por que o seu corpo reage antes de você pensar, e como usar isso <strong>a seu favor</strong>.</p><span class="pill">Carta 5</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-28"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Por que perdoar não é esquecer, e a frase que <strong>encerra a dívida</strong>.</p><span class="pill">Carta 28</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-29"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>A estrutura de três partes de um <strong>limite que não vira briga</strong>.</p><span class="pill">Carta 29</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-27"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>O protocolo de três passos para o momento em que <strong>o gatilho dispara</strong>.</p><span class="pill">Carta 27</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-before"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Por que você <strong>não precisa lembrar da infância</strong> para resolver.</p><span class="pill">Antes de pegar a caneta</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-use"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>O que fazer nos dias em que <strong>a caneta pesar</strong>.</p><span class="pill">Como usar este workbook</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-review"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Como medir se você está melhorando, <strong>mesmo sem sentir</strong>.</p><span class="pill">Revisões de bloco</span></div>
+          <div class="lock-row" data-od-id="curiosity-card-8"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Por que a herança da sua família <strong>não é destino</strong>.</p><span class="pill">Carta 8</span></div>
+        </div>
+        <div class="center-copy">
+          <p><strong>Esses são alguns dos temas que o workbook propõe investigar.</strong></p>
+          <a class="text-link cta-scroll" href="#oferta" data-od-id="curiosity-offer-link">Quero ver o que tem dentro</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="objections">
+      <div class="wrap narrow">
+        <header class="section-head">
+          <p class="eyebrow">Antes de decidir</p>
+          <h2 data-od-id="objections-title">As quatro dúvidas que você vai ter, respondidas com honestidade.</h2>
+        </header>
+        <ol class="objections">
+          <li data-od-id="objection-research">
+            <h3>“Isso funciona mesmo ou é mais uma promessa de internet?”</h3>
+            <p>Justo desconfiar. Estudos sobre escrita expressiva encontraram efeitos pequenos; isso não significa que o workbook produza o mesmo resultado para todas as pessoas, nem que prometa cura. A página apresenta referências de pesquisa e explica o formato do percurso antes de você decidir.</p>
+          </li>
+          <li data-od-id="objection-previous">
+            <h3>“Já tentei meditação, terapia e ebook, e nada mudou.”</h3>
+            <p>Terapia, meditação e leitura podem ajudar de formas diferentes. Este workbook não substitui terapia: oferece escrita guiada, com uma pergunta por carta e no seu ritmo. Se você já faz acompanhamento, pode levar suas anotações para conversar na sessão.</p>
+          </li>
+          <li data-od-id="objection-safety">
+            <h3>“Tenho medo de mexer no meu passado sozinha.”</h3>
+            <p>Esse receio merece atenção. O workbook inclui orientações para pausar se a emoção ficar intensa, adiar uma carta e buscar apoio profissional quando necessário. Você pode respeitar seus limites e não precisa continuar escrevendo se não se sentir bem.</p>
+          </li>
+          <li data-od-id="objection-time">
+            <h3>“Quinze semanas é muito tempo, eu não vou manter.”</h3>
+            <p>A proposta é fazer duas cartas por semana, em sessões de cerca de vinte minutos. Se atrasar, o material explica como retomar sem recomeçar do zero; você pode adaptar o ritmo à sua rotina.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="oferta" data-od-id="offer">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">A oferta</p>
+          <h2 data-od-id="offer-title">Um workbook completo, acompanhado de três bônus.</h2>
+        </header>
+        <div class="offer-card">
+          <ul class="price-list">
+            <li data-od-id="offer-item-workbook"><span class="price-name"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>Workbook completo: 30 cartas, 4 revisões de bloco e guia de uso, impressão e segurança</span><span class="old-price">R$ 171</span></li>
+            <li><span class="price-name"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>Bônus 1, Mapa dos 5 Fios</span><span class="old-price">R$ 47</span></li>
+            <li><span class="price-name"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>Bônus 2, Guia Levar para a terapia</span><span class="old-price">R$ 37</span></li>
+            <li><span class="price-name"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>Bônus 3, Três cartas para datas que doem</span><span class="old-price">R$ 27</span></li>
+          </ul>
+          <span class="sum-pill">Soma dos valores de referência: <s>R$ 282</s></span>
+          <p class="price-transition">O conjunto completo por:</p>
+          <p class="price-now">R$ 47 <small>à vista</small></p>
+          <p class="access-note">Acesso após a confirmação do pagamento. Você baixa o PDF e pode imprimir quando quiser.</p>
+          <p class="guarantee"><strong>Garantia incondicional de 7 dias.</strong> Você baixa, imprime, escreve a primeira carta. Se em qualquer momento dentro dos 7 dias decidir que não é para você, devolvemos 100% do valor. Sem pergunta, sem formulário, sem burocracia.</p>
+          <div class="offer-actions">
+            <a class="action-link action-link--buy" href="https://sergiolimajr.com.br/" target="_blank" rel="noopener noreferrer" data-od-id="offer-buy-link">Quero acessar o workbook</a>
+            <a class="action-link action-link--help" href="https://wa.me/5585994157371?text=Duvidas%20sobre%20Cartas%20para%20a%20crian%C3%A7a%20que%20fui" target="_blank" rel="noopener noreferrer" data-od-id="offer-whatsapp-link">Tirar dúvidas pelo WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="author">
+      <div class="wrap author-grid">
+        <img
+          class="author-photo"
+          src="autor-sergio.jpg"
+          width="800"
+          height="800"
+          alt="Sergio Lima, criador do Cartas para a Criança que Fui."
+          loading="lazy">
+        <div class="author-copy">
+          <p class="eyebrow">Quem criou</p>
+          <h2 data-od-id="author-title">Quem criou o Cartas para a Criança que Fui</h2>
+          <p>Sergio Lima é hipnoterapeuta e trabalha com hipnoterapia e terapias regressivas há mais de cinco anos. Nesse tempo, atendendo pessoas com ansiedade, medos e bloqueios que se repetiam, uma coisa ficou clara: quase nunca o problema estava na cena atual. Estava na infância, e na forma como aquela criança aprendeu a se proteger.</p>
+          <p>Foi dessa percepção que nasceu o método 30 Fios. Sergio criou o workbook como um percurso de escrita guiada para observar padrões e refletir sobre possíveis respostas diferentes. As trinta cartas organizam essa investigação ao longo de quinze semanas, sem substituir o acompanhamento profissional quando ele é necessário.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-od-id="faq">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2 data-od-id="faq-title">Dúvidas que aparecem antes de comprar.</h2>
+        </header>
+        <div class="faq">
+          <details data-od-id="faq-childhood">
+            <summary>Preciso lembrar da minha infância?</summary>
+            <div class="faq-answer"><p>Não. A escrita trabalha com o que chega, e quase sempre chega uma cena, um cheiro, uma frase. Se não vier nada, a carta orienta a escrever sobre o esquecimento, que também é informação.</p></div>
+          </details>
+          <details data-od-id="faq-normal-childhood">
+            <summary>E se eu não tive uma infância ruim?</summary>
+            <div class="faq-answer"><p>Infância difícil não é só o que aconteceu de grave. É também o que faltou, o que não pôde ser dito e o que você aprendeu a engolir. Quem cresceu numa casa aparentemente normal também carrega fios.</p></div>
+          </details>
+          <details data-od-id="faq-print">
+            <summary>Preciso imprimir? Posso fazer no tablet?</summary>
+            <div class="faq-answer"><p>O método pede escrita à mão, porque a letra desacelera o pensamento. O arquivo é A4, pronto para impressão. Se você quiser usar no tablet, funciona, mas o resultado é melhor no papel.</p></div>
+          </details>
+          <details data-od-id="faq-time">
+            <summary>Quanto tempo por dia?</summary>
+            <div class="faq-answer"><p>Vinte a trinta minutos, duas vezes por semana. São quinze semanas ao todo.</p></div>
+          </details>
+          <details data-od-id="faq-therapy">
+            <summary>Isso substitui terapia?</summary>
+            <div class="faq-answer"><p>Não. É material de autoconhecimento e não substitui terapia, acompanhamento médico ou psicológico. Ele funciona muito bem junto com a terapia, inclusive para levar o que você escreveu para a sessão.</p></div>
+          </details>
+          <details data-od-id="faq-access">
+            <summary>Como recebo?</summary>
+            <div class="faq-answer"><p>Acesso imediato após a confirmação do pagamento. Você baixa o PDF, imprime e começa na mesma noite.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" data-od-id="final-cta">
+      <div class="wrap dark-content final-copy">
+        <h2 data-od-id="final-title">Uma carta pode ser um começo para olhar seus padrões com mais cuidado.</h2>
+        <p>Você não precisa se culpar pelo que viveu para começar a se observar.</p>
+        <p>O workbook oferece perguntas guiadas para escrever no seu ritmo — e orientações para pausar ou buscar apoio quando precisar.</p>
+        <a class="action-link action-link--buy" href="https://sergiolimajr.com.br/" target="_blank" rel="noopener noreferrer" data-od-id="final-buy-link">Ver a oferta do workbook</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-od-id="footer">
+    <div class="wrap"><p>Cartas para a Criança que Fui</p></div>
+  </footer>
+
+  <div class="floating-offer" id="floating-offer" hidden>
+    <a class="cta-scroll" href="#oferta" data-od-id="floating-offer-link">Ver a oferta</a>
+  </div>
+  <nav class="mobile-action-bar" id="mobile-action-bar" aria-label="Ações rápidas" hidden>
+    <a class="action-link action-link--buy" href="https://sergiolimajr.com.br/" target="_blank" rel="noopener noreferrer" data-od-id="mobile-buy-link">Ver oferta · R$ 47</a>
+    <a class="action-link action-link--help" href="https://wa.me/5585994157371?text=Duvidas%20sobre%20Cartas%20para%20a%20crian%C3%A7a%20que%20fui" target="_blank" rel="noopener noreferrer" data-od-id="mobile-whatsapp-link">Dúvidas no WhatsApp</a>
+  </nav>
+
+  <script>
+    (() => {
+      document.querySelectorAll(".faq details").forEach((details) => {
+        const summary = details.querySelector("summary");
+        if (!summary) return;
+        summary.setAttribute("aria-expanded", String(details.open));
+        summary.addEventListener("click", (event) => {
+          event.preventDefault();
+          const shouldOpen = !details.open;
+          details.open = shouldOpen;
+          summary.setAttribute("aria-expanded", String(shouldOpen));
+        });
+        details.addEventListener("toggle", () => {
+          summary.setAttribute("aria-expanded", String(details.open));
+        });
+      });
+
+      const floating = document.querySelector("#floating-offer");
+      const mobileBar = document.querySelector("#mobile-action-bar");
+      const offer = document.querySelector("#oferta");
+      const finalCta = document.querySelector('[data-od-id="final-cta"]');
+      const faq = document.querySelector('[data-od-id="faq"]');
+      if (!offer) return;
+
+      const intersectsViewport = (element) => {
+        if (!element) return false;
+        const rect = element.getBoundingClientRect();
+        return rect.top < innerHeight && rect.bottom > 0;
+      };
+      const updateBars = () => {
+        const isMobile = matchMedia("(max-width: 767px)").matches;
+        const pastIntro = scrollY > innerHeight * 2;
+        const offerVisible = intersectsViewport(offer);
+        const finalVisible = intersectsViewport(finalCta);
+        const faqVisible = intersectsViewport(faq);
+        const localOfferLinkVisible = [...document.querySelectorAll(".cta-scroll")]
+          .filter((link) => !floating || !floating.contains(link))
+          .some(intersectsViewport);
+        const showMobileBar = isMobile && pastIntro && !offerVisible && !finalVisible && !faqVisible;
+
+        if (mobileBar) {
+          mobileBar.hidden = !isMobile;
+          mobileBar.classList.toggle("is-visible", showMobileBar);
+          mobileBar.setAttribute("aria-hidden", String(!showMobileBar));
+          mobileBar.inert = !showMobileBar;
+        }
+        if (floating) {
+          floating.hidden = isMobile;
+          const showFloating = !isMobile && pastIntro && !offerVisible && !finalVisible && !faqVisible && !localOfferLinkVisible;
+          floating.classList.toggle("is-visible", showFloating);
+          floating.setAttribute("aria-hidden", String(!showFloating));
+          floating.inert = !showFloating;
+        }
+      };
+
+      window.addEventListener("scroll", updateBars, { passive: true });
+      window.addEventListener("resize", updateBars);
+      window.addEventListener("load", updateBars);
+      updateBars();
+    })();
+  </script>
+</body>
+</html>
