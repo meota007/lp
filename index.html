@@ -7,12 +7,13 @@
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #0f0e0c; color: #f5efe6; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
-  .wrap { max-width: 960px; width: 100%; text-align: center; }
+  .wrap { max-width: 1200px; width: 100%; text-align: center; }
   h1 { font-size: 28px; margin-bottom: 8px; }
   p.sub { opacity: .7; margin-bottom: 28px; }
   .grid { display: grid; gap: 16px; }
   @media (min-width: 600px) { .grid { grid-template-columns: 1fr 1fr; } }
-  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr 1fr 1fr; } }
+  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr 1fr; } }
+  @media (min-width: 1200px) { .grid { grid-template-columns: repeat(5, 1fr); } }
   a.card { display: block; background: #1c1a17; border: 1px solid #333; border-radius: 12px; padding: 28px 16px; color: inherit; text-decoration: none; transition: transform .15s, border-color .15s; }
   a.card:hover { transform: translateY(-2px); border-color: #c9a86a; }
   a.card strong { display: block; font-size: 17px; margin-bottom: 8px; }
@@ -39,6 +40,10 @@
       <a class="card" href="./cartas-para-crianca/">
         <strong>Cartas para a Crianca que Fui</strong>
         <span>/cartas-para-crianca/</span>
+      </a>
+      <a class="card" href="./27-padroes-infancia/">
+        <strong>27 Padroes da Infancia</strong>
+        <span>/27-padroes-infancia/</span>
       </a>
     </div>
   </div>
