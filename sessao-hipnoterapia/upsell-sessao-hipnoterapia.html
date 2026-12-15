@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google Tag Manager - sergiolima.jr-->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TD6R7HW');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
@@ -125,6 +132,10 @@ footer{padding:28px 0 48px; text-align:center; color:var(--muted); font-size:13.
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TD6R7HW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <div class="topbanner" data-od-id="faixa-aprovacao">
   <span class="check" aria-hidden="true">✓</span>
@@ -140,7 +151,7 @@ footer{padding:28px 0 48px; text-align:center; color:var(--muted); font-size:13.
       <h1 data-od-id="titulo-upsell">Você já deu o primeiro passo. <em>Agora acelere o resultado.</em></h1>
       <p class="sub" data-od-id="sub-upsell">Quem estuda sozinho avança. Quem olha <strong>para a própria história com acompanhamento</strong> destrava mais rápido. Por isso liberei, <strong>uma única vez nesta página</strong>, uma condição especial para um <strong>pacote de 5 sessões de hipnoterapia</strong> comigo — online ou presencial.</p>
 
-      <div class="offer" data-od-id="card-oferta-upsell">
+      <div class="offer" id="oferta-topo" data-od-id="card-oferta-upsell">
         <span class="flag">Só aparece aqui — não será oferecida depois</span>
         <h2>Pacote de 5 sessões de hipnoterapia</h2>
         <p style="color:var(--muted); margin:-4px 0 0">Online ou presencial · acompanhamento individual do início ao fim</p>
@@ -199,9 +210,7 @@ footer{padding:28px 0 48px; text-align:center; color:var(--muted); font-size:13.
       <div class="final" data-od-id="card-cta-final">
         <h2>Última chamada antes de liberar seu acesso</h2>
         <p>Ao sair desta página, a condição de R$ 1.400 no pacote de 5 sessões desaparece. Se faz sentido para você, garanta agora.</p>
-        <button class="cta" data-kiwify="accept" data-od-id="cta-final">Sim, quero meu pacote com condição exclusiva →</button>
-        <br>
-        <div class="decline" data-kiwify="cancel" data-od-id="link-recusar-final">Não, seguir apenas com meu acesso</div>
+        <a class="cta" href="#oferta-topo" data-od-id="cta-final">Sim, quero meu pacote com condição exclusiva →</a>
       </div>
     </div>
   </section>
@@ -213,15 +222,6 @@ footer{padding:28px 0 48px; text-align:center; color:var(--muted); font-size:13.
     <p>© Sérgio Lima Jr. · Hipnoterapia · Conteúdo educacional, sem promessa de cura.</p>
   </div>
 </footer>
-
-<script>
-document.querySelectorAll('[data-kiwify]').forEach(function(el){
-  el.addEventListener('click', function(){
-    var target = document.getElementById(el.getAttribute('data-kiwify') === 'accept' ? 'kiwify-upsell-trigger-bREjeo7' : 'kiwify-upsell-cancel-trigger-bREjeo7');
-    if (target) target.click();
-  });
-});
-</script>
 
 </body>
 </html>
