@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
-# Sincroniza meota007/lp com os 5 repos de origem via SSH.
-# Requisito: chave SSH cadastrada no GitHub com acesso aos 6 repos.
+# Sincroniza meota007/lp com os 6 repos de origem via SSH.
+# Requisito: chave SSH cadastrada no GitHub com acesso aos 7 repos.
 
 BASE="$HOME/lp-sync"
 mkdir -p "$BASE"
@@ -26,13 +26,14 @@ sync_repo "git@github.com:meota007/lp-refem-das-emocoes.git" "src-refem"
 sync_repo "git@github.com:meota007/lp-ebook-crianca-interior.git" "src-ebook"
 sync_repo "git@github.com:meota007/lp-cartas-para-crianca.git" "src-cartas"
 sync_repo "git@github.com:meota007/lp-27-padroes-infancia.git" "src-padroes"
+sync_repo "git@github.com:meota007/lp-sessao-hipnoterapia.git" "src-sessao"
 
 # Garante branch main no lp
 git -C lp rev-parse --verify main >/dev/null 2>&1 || git -C lp checkout -b main
 git -C lp checkout main
 
 # Sincroniza cada pasta (espelha origem, excluindo .git)
-for par in "src-feridas:feridas-emocionais" "src-refem:refem-das-emocoes" "src-ebook:ebook-crianca-interior" "src-cartas:cartas-para-crianca" "src-padroes:27-padroes-infancia"; do
+for par in "src-feridas:feridas-emocionais" "src-refem:refem-das-emocoes" "src-ebook:ebook-crianca-interior" "src-cartas:cartas-para-crianca" "src-padroes:27-padroes-infancia" "src-sessao:sessao-hipnoterapia"; do
   src="${par%%:*}"
   dst="lp/${par##*:}"
   echo "==> Sincronizando $src -> $dst"

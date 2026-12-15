@@ -1,6 +1,6 @@
 # LP — Monorepo das Landing Pages
 
-Repositorio central com as 5 LPs copiadas dos repositorios originais.
+Repositorio central com as 6 LPs copiadas dos repositorios originais.
 
 ## Estrutura
 
@@ -23,8 +23,12 @@ lp/
 │   ├── index.html
 │   ├── autor-sergio.jpg
 │   └── furadeira.png
+├── sessao-hipnoterapia/      <- copiado de lp-sessao-hipnoterapia
+│   ├── index.html
+│   ├── upsell-sessao-hipnoterapia.html
+│   └── autor-sergio.jpg
 ├── atualizar.sh
-├── index.html           <- home com links para as 5 LPs
+├── index.html           <- home com links para as 6 LPs
 └── README.md
 ```
 
@@ -35,6 +39,7 @@ lp/
 - `ebook-crianca-interior`: https://github.com/meota007/lp-ebook-crianca-interior
 - `cartas-para-crianca`: https://github.com/meota007/lp-cartas-para-crianca
 - `27-padroes-infancia`: https://github.com/meota007/lp-27-padroes-infancia
+- `sessao-hipnoterapia`: https://github.com/meota007/lp-sessao-hipnoterapia
 
 Copia feita em 2026-11-21. Arquivos `.git` dos repos de origem foram excluidos — apenas os arquivos das paginas foram copiados.
 
@@ -52,6 +57,7 @@ https://github.com/meota007/lp-refem-das-emocoes
 https://github.com/meota007/lp-ebook-crianca-interior
 https://github.com/meota007/lp-cartas-para-crianca
 https://github.com/meota007/lp-27-padroes-infancia
+https://github.com/meota007/lp-sessao-hipnoterapia
 
 O repo lp precisa ficar organizado separando os repo copiaos em pastas
 
@@ -60,11 +66,12 @@ refem-das-emocoes
 ebook-crianca-interior
 cartas-para-crianca
 27-padroes-infancia
+sessao-hipnoterapia
 ```
 
 ## Prompt de atualizacao (reuso)
 
-Use este prompt quando quiser sincronizar o `lp` com o estado atual dos 5 repos de origem:
+Use este prompt quando quiser sincronizar o `lp` com o estado atual dos 6 repos de origem:
 
 ```
 Atualize o repo meota007/lp com o conteudo atual dos repositorios:
@@ -74,6 +81,7 @@ Atualize o repo meota007/lp com o conteudo atual dos repositorios:
 - https://github.com/meota007/lp-ebook-crianca-interior -> pasta ebook-crianca-interior/
 - https://github.com/meota007/lp-cartas-para-crianca -> pasta cartas-para-crianca/
 - https://github.com/meota007/lp-27-padroes-infancia -> pasta 27-padroes-infancia/
+- https://github.com/meota007/lp-sessao-hipnoterapia -> pasta sessao-hipnoterapia/
 
 Regras:
 1. Nao apague o README.md, o index.html da raiz nem o atualizar.sh.
@@ -104,6 +112,7 @@ cd lp
 - https://github.com/meota007/lp-ebook-crianca-interior -> pasta ebook-crianca-interior/
 - https://github.com/meota007/lp-cartas-para-crianca -> pasta cartas-para-crianca/
 - https://github.com/meota007/lp-27-padroes-infancia -> pasta 27-padroes-infancia/
+- https://github.com/meota007/lp-sessao-hipnoterapia -> pasta sessao-hipnoterapia/
 
 4. Regras:
 - Nao apague o README.md, o index.html da raiz nem o atualizar.sh.
@@ -115,7 +124,7 @@ cd lp
 
 ## Script via SSH para atualizar (atualizar.sh)
 
-Script bash que roda em qualquer servidor Linux com acesso SSH ao GitHub (`git@github.com`). Ele clona (ou atualiza) os 6 repos via SSH, sincroniza as pastas e faz commit + push.
+Script bash que roda em qualquer servidor Linux com acesso SSH ao GitHub (`git@github.com`). Ele clona (ou atualiza) os 7 repos via SSH, sincroniza as pastas e faz commit + push.
 
 Uso:
 
@@ -129,8 +138,8 @@ Conteudo do script esta no arquivo `atualizar.sh` na raiz deste repo. Copia abai
 ```bash
 #!/bin/bash
 set -e
-# Sincroniza meota007/lp com os 5 repos de origem via SSH.
-# Requisito: chave SSH cadastrada no GitHub com acesso aos 6 repos.
+# Sincroniza meota007/lp com os 6 repos de origem via SSH.
+# Requisito: chave SSH cadastrada no GitHub com acesso aos 7 repos.
 
 BASE="$HOME/lp-sync"
 mkdir -p "$BASE"
@@ -155,13 +164,14 @@ sync_repo "git@github.com:meota007/lp-refem-das-emocoes.git" "src-refem"
 sync_repo "git@github.com:meota007/lp-ebook-crianca-interior.git" "src-ebook"
 sync_repo "git@github.com:meota007/lp-cartas-para-crianca.git" "src-cartas"
 sync_repo "git@github.com:meota007/lp-27-padroes-infancia.git" "src-padroes"
+sync_repo "git@github.com:meota007/lp-sessao-hipnoterapia.git" "src-sessao"
 
 # Garante branch main no lp
 git -C lp rev-parse --verify main >/dev/null 2>&1 || git -C lp checkout -b main
 git -C lp checkout main
 
 # Sincroniza cada pasta (espelha origem, excluindo .git)
-for par in "src-feridas:feridas-emocionais" "src-refem:refem-das-emocoes" "src-ebook:ebook-crianca-interior" "src-cartas:cartas-para-crianca" "src-padroes:27-padroes-infancia"; do
+for par in "src-feridas:feridas-emocionais" "src-refem:refem-das-emocoes" "src-ebook:ebook-crianca-interior" "src-cartas:cartas-para-crianca" "src-padroes:27-padroes-infancia" "src-sessao:sessao-hipnoterapia"; do
   src="${par%%:*}"
   dst="lp/${par##*:}"
   echo "==> Sincronizando $src -> $dst"

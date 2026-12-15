@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convite para uma sessão de Hipnoterapia — Sérgio Lima Jr.</title>
+<meta name="description" content="Assista ao vídeo e entenda como a hipnoterapia ajuda com ansiedade, insônia, traumas, medos e autossabotagem. Chame no WhatsApp para mais informações.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&family=Commissioner:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg: #F5F8FD;
+  --surface:#FFFFFF;
+  --fg:#102A43;
+  --muted:#5B6F84;
+  --border:#D8E6F5;
+  --accent:#166dc2;
+  --accent-dark:#0F5AA3;
+  --accent-soft:#EAF2FB;
+  --navy:#0E2A4A;
+  --radius:18px;
+  --shadow: 0 12px 32px rgba(16,42,67,.10), 0 2px 6px rgba(16,42,67,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font-family:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px; line-height:1.65;
+}
+h1,h2,h3{font-family:"Crimson Pro",Georgia,serif; line-height:1.15; margin:0 0 12px; font-weight:600; letter-spacing:-.01em}
+.wrap{max-width:880px; margin:0 auto; padding:0 20px}
+section{padding:72px 0}
+.eyebrow{
+  display:inline-block; font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--accent); background:var(--accent-soft); border:1px solid var(--border);
+  padding:8px 14px; border-radius:999px; margin-bottom:18px;
+}
+/* header */
+.topbar{position:sticky; top:0; z-index:20; background:rgba(245,248,253,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border)}
+.topbar-inner{max-width:880px; margin:0 auto; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px}
+.brand{font-family:"Crimson Pro",serif; font-weight:700; font-size:19px; text-decoration:none; color:var(--fg)}
+.brand span{color:var(--accent)}
+.top-link{font-size:14px; font-weight:600; color:var(--accent); text-decoration:none; padding:10px 14px; border-radius:10px; min-height:44px; display:inline-flex; align-items:center}
+.top-link:hover{text-decoration:underline}
+/* hero */
+.hero{position:relative; overflow:hidden; padding:56px 0 64px; text-align:center}
+.hero::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:
+    radial-gradient(640px 320px at 50% -40px, rgba(22,109,194,.18), transparent 70%),
+    linear-gradient(#fff, transparent);
+  opacity:1;
+}
+.hero > .wrap{position:relative}
+.hero h1{font-size:clamp(36px,5.4vw,54px)}
+.hero h1 em{font-style:normal; color:var(--accent)}
+.hero .sub{font-size:19px; color:var(--muted); max-width:62ch; margin:14px auto 0}
+.video-shell{
+  margin:30px auto 0; max-width:760px; background:var(--surface);
+  border:1px solid var(--border); border-radius:20px; box-shadow:var(--shadow);
+  padding:12px;
+}
+.video-frame{position:relative; width:100%; aspect-ratio:16/9; border-radius:12px; overflow:hidden; background:#0B1E35}
+.video-frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.video-cap{font-size:14px; color:var(--muted); margin:10px 4px 2px}
+.cta{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:17px;
+  padding:16px 30px; border-radius:14px; min-height:56px; border:0; cursor:pointer;
+  box-shadow:0 10px 24px rgba(22,109,194,.32);
+}
+.cta:hover{background:var(--accent-dark); color:#fff}
+.cta:focus-visible, a:focus-visible{outline:3px solid var(--accent); outline-offset:3px; border-radius:8px}
+.cta-row{margin-top:22px}
+.micro{font-size:14px; color:var(--muted); margin-top:10px}
+.trust{display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:center; margin-top:18px; font-size:14px; color:var(--muted); font-weight:500}
+.trust strong{color:var(--fg)}
+/* pain */
+.card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow)}
+.pain-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:26px}
+.pain{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px 18px 16px; text-align:left}
+.pain h3{font-family:"Commissioner",sans-serif; font-size:16px; margin:0 0 6px; display:flex; gap:10px; align-items:flex-start}
+.pain p{margin:0; font-size:15.5px; color:var(--muted)}
+.dot{flex:none; width:28px; height:28px; border-radius:50%; background:var(--accent-soft); border:1px solid var(--border); display:inline-flex; align-items:center; justify-content:center; color:var(--accent); font-weight:700}
+.check-list{list-style:none; margin:22px 0 0; padding:0; display:grid; gap:12px; text-align:left}
+.check-list li{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 16px 14px 48px; position:relative; font-size:16px}
+.check-list li svg{position:absolute; left:16px; top:17px}
+.check-list strong{color:var(--fg)}
+h2.sec{font-size:clamp(30px,4vw,42px); text-align:center}
+.lead{text-align:center; color:var(--muted); font-size:18px; max-width:62ch; margin:10px auto 0}
+/* solution */
+.split{margin-top:28px; display:grid; gap:16px}
+.example{background:var(--surface); border:1px solid var(--border); border-left:5px solid var(--accent); border-radius:14px; padding:18px 20px; text-align:left}
+.example p{margin:6px 0 0; color:var(--muted); font-size:16px}
+.example strong.t{font-family:"Commissioner",sans-serif; font-size:15px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent)}
+.benefits{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:26px}
+.benefit{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px 18px; text-align:left}
+.benefit h3{font-family:"Commissioner",sans-serif; font-size:16px; margin:12px 0 6px}
+.benefit p{margin:0; font-size:15px; color:var(--muted)}
+.icon{width:40px; height:40px; border-radius:12px; background:var(--accent-soft); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; color:var(--accent)}
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:26px; counter-reset:step}
+.step{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px 18px; text-align:left}
+.step .n{font-family:"Crimson Pro",serif; font-size:34px; font-weight:700; color:var(--accent); line-height:1}
+.step h3{font-family:"Commissioner",sans-serif; font-size:16px; margin:10px 0 6px}
+.step p{margin:0; font-size:15px; color:var(--muted)}
+.about{display:grid; grid-template-columns:148px 1fr; gap:22px; align-items:start; background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:26px; margin-top:26px; text-align:left}
+.avatar{width:148px; height:148px; border-radius:50%; background:linear-gradient(135deg,#1A7BD4,#0E2A4A); color:#fff; display:flex; align-items:center; justify-content:center; font-family:"Crimson Pro",serif; font-size:52px; font-weight:700}
+.avatar-photo{width:148px; height:148px; border-radius:50%; object-fit:cover; object-position:50% 20%; border:3px solid #fff; box-shadow:0 8px 24px rgba(16,42,67,.18); background:var(--accent-soft)}
+.about p{margin:8px 0; color:var(--muted); font-size:16px}
+.about p strong{color:var(--fg)}
+.insta{color:var(--accent); font-weight:600; text-decoration:none}
+.insta:hover{text-decoration:underline}
+.faq{margin-top:24px; display:grid; gap:12px; text-align:left}
+details{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px 18px}
+summary{cursor:pointer; font-weight:700; font-size:16px; min-height:44px; display:flex; align-items:center}
+details p{margin:8px 0 0; color:var(--muted); font-size:16px}
+.final{background:linear-gradient(180deg,#10294A,#0B1E36); color:#EAF2FB; border-radius:22px; padding:44px 30px; text-align:center; box-shadow:var(--shadow)}
+.final h2{color:#fff; font-size:clamp(30px,4vw,42px)}
+.final p{color:#B9CCE2; max-width:58ch; margin:10px auto 0; font-size:17px}
+.final .cta{margin-top:24px}
+.ghost{display:inline-flex; align-items:center; min-height:44px; margin-top:14px; color:#fff; font-weight:600; font-size:15px; text-decoration:none; border:1px solid rgba(255,255,255,.35); padding:10px 18px; border-radius:999px}
+.ghost:hover{background:rgba(255,255,255,.12)}
+footer{padding:28px 0 60px; text-align:center; color:var(--muted); font-size:13.5px}
+.sticky-cta{position:fixed; left:0; right:0; bottom:0; z-index:30; display:none; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(255,255,255,.96); border-top:1px solid var(--border); backdrop-filter:blur(8px)}
+.sticky-cta .cta{width:100%; min-height:52px; font-size:16px}
+@media (max-width:760px){
+  section{padding:56px 0}
+  .pain-grid,.benefits,.steps{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr; text-align:center; justify-items:center}
+  .top-link{display:none}
+  .sticky-cta{display:block}
+  body{padding-bottom:76px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none !important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#topo" data-od-id="marca-topo">Sérgio Lima Jr. <span>· Hipnoterapia</span></a>
+    <a class="top-link" href="#contato" data-od-id="link-topo-contato">Falar no WhatsApp</a>
+  </div>
+</header>
+
+<main id="topo">
+
+  <!-- HERO + VÍDEO -->
+  <section class="hero" data-od-id="hero">
+    <div class="wrap">
+      <span class="eyebrow" data-od-id="selo-convite">Convite · Sessão de hipnoterapia</span>
+      <h1 data-od-id="titulo-hero">Sua mente tenta te proteger. <em>Mas é ela que tem te prendido?</em></h1>
+      <p class="sub" data-od-id="sub-hero">Assista ao vídeo abaixo e entenda por que você já entendeu tudo racionalmente — e mesmo assim continua travando na ansiedade, no sono, nos gatilhos e na autossabotagem.</p>
+
+      <div class="video-shell" data-od-id="video-principal">
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/UbNDlBpiaSk?rel=0&modestbranding=1" title="Vídeo: entenda como a hipnoterapia funciona" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="cta-row" data-od-id="cta-hero">
+        <a class="cta" href="https://wa.me/5585994157371?text=Ol%C3%A1%2C%20assisti%20ao%20v%C3%ADdeo%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20hipnoterapia" target="_blank" rel="noopener">Quero mais informações no WhatsApp →</a>
+        <p class="micro">Conversa sem compromisso · resposta pessoal · online ou presencial</p>
+      </div>
+
+      <div class="trust" data-od-id="prova-hero">
+        <span><strong>5+ anos</strong> de prática clínica</span>
+        <span><strong>Hipnose Regressiva</strong> e criança interior</span>
+        <span><strong>@sergiolima.jr</strong> no Instagram</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOR -->
+  <section data-od-id="secao-dor">
+    <div class="wrap">
+      <h2 class="sec" data-od-id="titulo-dor">Isso soa familiar?</h2>
+      <p class="lead">Quem procura a hipnoterapia geralmente não chega por curiosidade. Chega por cansaço — de tentar se controlar e não conseguir.</p>
+
+      <ul class="check-list" data-od-id="lista-dores">
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#EAF2FB"/><path d="M6 10.5l2.6 2.6L14 7.5" stroke="#166dc2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Mente que não desliga:</strong> você deita exausta, mas o pensamento continua acelerado, repassando o dia e antecipando o amanhã.</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#EAF2FB"/><path d="M6 10.5l2.6 2.6L14 7.5" stroke="#166dc2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Corpo em alerta:</strong> aperto no peito, respiração curta, tensão nos ombros, cansaço constante e sono que não descansa.</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#EAF2FB"/><path d="M6 10.5l2.6 2.6L14 7.5" stroke="#166dc2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Explosão desproporcional:</strong> uma bobagem vira gatilho — depois vem a culpa por ter reagido daquele jeito com quem você ama.</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#EAF2FB"/><path d="M6 10.5l2.6 2.6L14 7.5" stroke="#166dc2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Medos e evitamento:</strong> medo de dirigir, de falar em público, de elevador, de agulha — e a vida vai ficando menor.</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#EAF2FB"/><path d="M6 10.5l2.6 2.6L14 7.5" stroke="#166dc2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Compulsões que aliviam e prendem:</strong> comida, cigarro, celular, compras — um alívio de minutos e um vazio de horas.</li>
+        <li><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#EAF2FB"/><path d="M6 10.5l2.6 2.6L14 7.5" stroke="#166dc2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Autossabotagem silenciosa:</strong> procrastina o importante, duvida de si, sente que a trava nunca esteve na superfície.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROBLEMA + SOLUÇÃO -->
+  <section data-od-id="secao-solucao" style="background:#fff; border-top:1px solid var(--border); border-bottom:1px solid var(--border)">
+    <div class="wrap">
+      <h2 class="sec" data-od-id="titulo-solucao">O problema não é falta de força de vontade</h2>
+      <p class="lead">Racionalmente você já sabe o que deveria fazer. O que te trava está numa camada mais funda: padrões emocionais aprendidos lá atrás — muitas vezes na infância — que o consciente sozinho não alcança.</p>
+
+      <div class="split">
+        <div class="example" data-od-id="exemplo-ansiedade">
+          <strong class="t">Exemplo 1 · Ansiedade</strong>
+          <p>Você <strong>sabe</strong> que não está em perigo, mas o corpo reage como se estivesse. A hipnoterapia acalma o sistema nervoso e trabalha a <strong>causa</strong> — crenças, memórias e gatilhos — não só o sintoma.</p>
+        </div>
+        <div class="example" data-od-id="exemplo-sono">
+          <strong class="t">Exemplo 2 · Insônia e ruminação</strong>
+          <p>Você tenta “esvaziar a mente” e não consegue. No estado hipnótico, de atenção focada e relaxamento profundo, fica mais fácil <strong>acessar e reorganizar</strong> o que mantém a mente em loop.</p>
+        </div>
+        <div class="example" data-od-id="exemplo-fobia">
+          <strong class="t">Exemplo 3 · Medos e travas</strong>
+          <p>Medo de dirigir, de exposição, de rejeição. Não se trata de “apagar” o medo, e sim de <strong>reprogramar a resposta emocional</strong> ligada a ele — com segurança e no seu ritmo.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:22px; padding:24px; text-align:center" data-od-id="card-solucao">
+        <h3 style="font-size:24px; margin-bottom:8px">Hipnoterapia: acesso direto à raiz, sem perder o controle</h3>
+        <p style="color:var(--muted); margin:0 auto; max-width:60ch">Você permanece consciente o tempo todo. Não há entrega de controle, nem “revelação forçada”. É um processo guiado, ético e focado no seu objetivo — muitas vezes integrado a outras abordagens terapêuticas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA QUE SERVE -->
+  <section data-od-id="secao-indicacoes">
+    <div class="wrap">
+      <h2 class="sec" data-od-id="titulo-indicacoes">Para que a hipnoterapia pode te ajudar</h2>
+      <p class="lead">As queixas mais comuns de quem busca hipnose como terapia — e encontra nela um caminho:</p>
+      <div class="benefits">
+        <div class="benefit" data-od-id="ind-ansiedade"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a7 7 0 0 0-7 7c0 2.5 1.3 4.2 2.5 5.5.9 1 1.5 2 1.5 3.5h6c0-1.5.6-2.5 1.5-3.5C17.7 14.2 19 12.5 19 10a7 7 0 0 0-7-7z"/><path d="M9 21h6"/></svg></div><h3>Ansiedade e estresse</h3><p>Aperto, hipervigilância e preocupação constante, com corpo em alerta.</p></div>
+        <div class="benefit" data-od-id="ind-sono"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></div><h3>Insônia e sono leve</h3><p>Dificuldade para adormecer e sono que não repara.</p></div>
+        <div class="benefit" data-od-id="ind-medo"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/></svg></div><h3>Medos, fobias e pânico</h3><p>Medos específicos, síndrome do pânico e evitamento.</p></div>
+        <div class="benefit" data-od-id="ind-trauma"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-4.5-9-9c-1.2-2.7.5-6 3.7-6 2 0 3.7 1.2 5.3 3 1.6-1.8 3.3-3 5.3-3 3.2 0 4.9 3.3 3.7 6-2 4.5-9 9-9 9z"/></svg></div><h3>Traumas, luto e feridas</h3><p>Dores antigas e padrões da infância que seguem doendo no adulto.</p></div>
+        <div class="benefit" data-od-id="ind-autoestima"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></div><h3>Autoestima e confiança</h3><p>Insegurança, autocrítica dura e medo de se expor.</p></div>
+        <div class="benefit" data-od-id="ind-compulsao"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12a8 8 0 0 1 16 0"/><path d="M12 8v4l3 2"/></svg></div><h3>Compulsões e hábitos</h3><p>Comer emocional, cigarro, roer unhas, bruxismo e procrastinação.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section data-od-id="secao-como-funciona" style="background:#fff; border-top:1px solid var(--border); border-bottom:1px solid var(--border)">
+    <div class="wrap">
+      <h2 class="sec" data-od-id="titulo-como">Como funciona o convite</h2>
+      <p class="lead">Sem pressão e sem compromisso. Primeiro você entende, depois decide.</p>
+      <div class="steps">
+        <div class="step" data-od-id="passo-1"><div class="n">1</div><h3>Você chama no WhatsApp</h3><p>Conta em poucas palavras o que tem te incomodado. Eu respondo pessoalmente e tiro suas dúvidas.</p></div>
+        <div class="step" data-od-id="passo-2"><div class="n">2</div><h3>Conversa de clareza</h3><p>Entendemos juntos se a hipnoterapia é indicada para o seu caso, online ou presencial.</p></div>
+        <div class="step" data-od-id="passo-3"><div class="n">3</div><h3>Sessão no seu ritmo</h3><p>Processo guiado e seguro, focado na causa — com ética, sigilo e respeito à sua história.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section data-od-id="secao-sobre">
+    <div class="wrap">
+      <h2 class="sec" data-od-id="titulo-sobre">Quem vai te acompanhar</h2>
+      <div class="about" data-od-id="card-sobre">
+        <img class="avatar-photo" src="autor-sergio.jpg" alt="Foto de Sérgio Lima Jr., hipnoterapeuta" data-od-id="foto-sergio">
+        <div>
+          <h3 style="font-size:26px; margin:0">Sérgio Lima Jr.</h3>
+          <p><strong>Hipnoterapeuta há mais de 5 anos.</strong> Trabalho com Hipnose Regressiva — inclusive regressão a vidas passadas — e atendimentos presenciais com foco em <strong>criança interior</strong> e feridas emocionais.</p>
+          <p>Conduzo encontros ao vivo sobre padrões da infância e compartilho conteúdos diários no Instagram <a class="insta" href="https://instagram.com/sergiolima.jr" target="_blank" rel="noopener">@sergiolima.jr</a>.</p>
+          <p style="font-size:14px">Conteúdo educacional. Resultados variam de pessoa para pessoa.</p>
+        </div>
+      </div>
+
+      <div class="faq" data-od-id="faq">
+        <details><summary>Vou perder o controle ou “dormir”?</summary><p>Não. Na hipnoterapia você permanece consciente e pode falar, lembrar e interromper quando quiser. É um estado de foco e relaxamento — ninguém faz você agir contra a sua vontade.</p></details>
+        <details><summary>Preciso acreditar para funcionar?</summary><p>Não precisa “acreditar”. Precisa estar disposta(o) a participar do processo. Ceticismo saudável é bem-vindo — traz suas dúvidas na conversa do WhatsApp.</p></details>
+        <details><summary>Quantas sessões vou precisar?</summary><p>Depende da queixa e da sua resposta individual. Na conversa inicial alinhamos expectativa realista, sem promessa de “cura em 1 sessão”.</p></details>
+        <details><summary>Online funciona?</summary><p>Sim, para a maioria das queixas. O que importa é um local silencioso, fone de ouvido e um horário sem interrupções. Presencial também disponível.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="contato" data-od-id="secao-cta-final" style="padding-top:0">
+    <div class="wrap">
+      <div class="final" data-od-id="card-cta-final">
+        <span class="eyebrow" style="background:rgba(255,255,255,.12); border-color:rgba(255,255,255,.25); color:#fff">Vagas abertas para conversa inicial</span>
+        <h2>Você não precisa carregar isso sozinha(o)</h2>
+        <p>Me chama no WhatsApp, me conta o que tem pesado e eu te explico — com honestidade — se a hipnoterapia pode te ajudar e quais seriam os próximos passos.</p>
+        <a class="cta" href="https://wa.me/5585994157371?text=Ol%C3%A1%2C%20assisti%20ao%20v%C3%ADdeo%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20hipnoterapia" target="_blank" rel="noopener" data-od-id="cta-final">Chamar no WhatsApp agora →</a>
+        <br>
+        <a class="ghost" href="https://instagram.com/sergiolima.jr" target="_blank" rel="noopener" data-od-id="link-instagram">Ver conteúdos no Instagram</a>
+        <p style="font-size:13px; margin-top:16px; color:#8FA9C6">Sem compromisso · sigilo garantido · resposta pessoal do Sérgio</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="sticky-cta" data-od-id="barra-fixa">
+  <a class="cta" href="https://wa.me/5585994157371?text=Ol%C3%A1%2C%20assisti%20ao%20v%C3%ADdeo%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20hipnoterapia" target="_blank" rel="noopener">Quero mais informações →</a>
+</div>
+
+<footer data-od-id="rodape">
+  <div class="wrap">
+    <p>© Sérgio Lima Jr. · Hipnoterapia · Conteúdo educacional, sem promessa de cura.<br>Em sofrimento intenso, procure também avaliação com psicólogo ou psiquiatra.</p>
+  </div>
+</footer>
+
+</body>
+</html>
