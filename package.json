@@ -1,0 +1,9 @@
+{
+  "name": "lp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo das landing pages (estático puro, sem build) — deploy via Workers Static Assets",
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}
