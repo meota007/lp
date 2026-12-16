@@ -174,6 +174,20 @@ button{user-select:none;-webkit-user-select:none}
 .rec h3{font-size:20px}
 .rec p{font-size:16px;color:var(--muted)}
 .rec .val{margin-top:12px;font-size:14px;font-weight:700;color:var(--bordo);display:inline-block;background:var(--bg2);border:1px dashed var(--terracota);border-radius:999px;padding:4px 12px}
+/* bônus comunidade */
+.bonus-destaque{background:#fff;border:1px solid var(--line);border-top:3px solid var(--terracota);border-radius:14px;padding:32px 32px 28px;margin:26px 0 0;box-shadow:var(--shadow-lift);position:relative;overflow:hidden}
+.selo-100{display:block;text-align:center;font-family:'Source Code Pro',ui-monospace,monospace;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);background:linear-gradient(90deg,var(--terracota),var(--bordo));border-radius:999px;padding:9px 20px;margin:0 auto 24px;max-width:520px}
+.bonus-destaque-top{display:flex;gap:16px;align-items:center;justify-content:center;margin-bottom:14px;text-align:left}
+.bonus-zap-ico{width:52px;height:52px;flex:none;border-radius:14px;background:var(--bordo);color:var(--cream);display:grid;place-items:center;box-shadow:0 8px 20px rgba(130,48,56,.3)}
+.bonus-zap-ico svg{width:28px;height:28px;fill:currentColor}
+.bonus-kicker{font-family:'Source Code Pro',ui-monospace,monospace;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terracota)}
+.bonus-destaque h3{font-size:clamp(22px,2.6vw,28px);margin-top:4px}
+.bonus-lead{font-size:17px;color:#3d342d;max-width:62ch;margin:0 auto 18px;text-align:center}
+.bonus-lista{list-style:none;display:grid;gap:12px;max-width:760px;margin:0 auto 20px;padding:0}
+.bonus-lista li{display:flex;gap:12px;align-items:flex-start;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:16px;text-align:left}
+.bonus-lista svg{width:22px;height:22px;flex:none;color:var(--salvia);margin-top:2px}
+.bonus-urgencia{max-width:760px;margin:0 auto;background:var(--bg2);border:1.5px dashed var(--terracota);border-radius:12px;padding:14px 18px;font-size:15px;color:#3d342d;text-align:left}
+.bonus-urgencia strong{color:var(--bordo)}
 /* curiosidades */
 .cur-list{max-width:900px;margin:0 auto;display:grid;gap:14px}
 .cur{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:12px;box-shadow:0 4px 14px rgba(43,33,27,.04)}
@@ -264,6 +278,8 @@ footer p{max-width:820px;margin:0 auto 8px}
   .sub{font-size:19px}
   .depo-grid,.rec-grid,.obj-grid{grid-template-columns:minmax(0,1fr)}
   .depo{padding:24px}
+  .bonus-destaque{padding:24px 20px}
+  .bonus-destaque-top{flex-direction:column;text-align:center}
   .visual .frame{aspect-ratio:auto}
   .mock{padding:22px 18px 20px}
   .mock-row{font-size:14px;gap:8px;padding:11px 0}
@@ -536,6 +552,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg><h3>Áudio de auto-hipnose</h3></div><p>Reencontro com a sua criança interior: 15 a 20 minutos de relaxamento guiado para a parte que a leitura não alcança.</p><div class="val">Valor avulso: R$ 47</div></div>
       <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18"/></svg><h3>Desafio 21 dias</h3></div><p>Um primeiro passo pequeno por dia, de 5 a 10 minutos, com campo para escrever, caixa para marcar e barra de progresso.</p><div class="val">Valor avulso: R$ 37</div></div>
     </div>
+    <div class="bonus-destaque reveal" data-od-id="bonus-comunidade">
+      <span class="selo-100">Bônus exclusivo · Só para os 100 primeiros</span>
+      <div class="bonus-destaque-top">
+        <span class="bonus-zap-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></span>
+        <div><div class="bonus-kicker">Bônus · Exclusivo</div><h3>Comunidade 27 Padrões no WhatsApp: atravessar junto transforma</h3></div>
+      </div>
+      <p class="bonus-lead">Ler informa. <strong>Atravessar junto transforma.</strong> Este grupo fechado existe para que ninguém trave no meio do caminho: aqui você troca experiências reais com quem vive o mesmo processo, mantém o ritmo dos exercícios e sente na prática que a mudança continua depois da última página.</p>
+      <ul class="bonus-lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><strong>Troca de experiências verdadeira</strong> — histórias, exercícios e viradas de quem está aplicando o guia agora, não teoria solta.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><strong>Encontros online ao vivo</strong> — momentos para aprofundar um padrão, praticar e destravar o que o texto sozinho não destrava.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><strong>Interação direta comigo, Sergio</strong> — orientação próxima, correção de rota e respostas para você não se perder na aplicação.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span><strong>Aprendizado contínuo</strong> — semana após semana, um lembrete vivo de que mudar é um caminho, não um evento de um dia.</span></li>
+      </ul>
+      <div class="bonus-urgencia"><strong>Atenção: este bônus é limitado aos 100 primeiros acessos.</strong> Passou disso, o grupo fecha para preservar a proximidade — e este bloco sai da página sem aviso e sem volta. Se você está lendo isso agora, ainda há vaga. Garanta a sua antes que feche.</div>
+    </div>
     <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
   </div>
 </section>
@@ -597,6 +628,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="line"><span>Checklist de autoavaliação</span><span><s>R$ 27</s></span></div>
         <div class="line"><span>Áudio Reencontro com a sua criança interior</span><span><s>R$ 47</s></span></div>
         <div class="line"><span>Desafio 21 dias</span><span><s>R$ 37</s></span></div>
+        <div class="line"><span>Bônus: Comunidade 27 Padrões no WhatsApp</span><span>Exclusivo</span></div>
         <div class="total"><span>Tudo isso deveria custar:</span><span><s>R$ 208</s></span></div>
         <div class="price">
           <div class="old">Mas, nesta página, você garante tudo por:</div>
