@@ -75,8 +75,8 @@ button{user-select:none;-webkit-user-select:none}
 .hero-copy h1 .hl{color:var(--terracota);position:relative;white-space:nowrap}
 .hero-copy h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.14em;background:linear-gradient(90deg,rgba(185,97,78,.35),rgba(185,97,78,.12));border-radius:3px;z-index:-1}
 .hero-copy .sub{text-align:left;margin:0;max-width:60ch}
-.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;white-space:normal}
+.hero-badges{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:var(--muted);padding:0;white-space:normal}
 .pill.dot i{width:8px;height:8px;border-radius:50%;background:var(--salvia);flex:none}
 .visual{background:#fffdf8;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-lift);position:relative}
 .visual::before{content:"O MAPA · 27 PADRÕES";position:absolute;top:12px;right:16px;font-family:'Source Code Pro',ui-monospace,monospace;font-size:10.5px;font-weight:700;letter-spacing:.16em;color:var(--muted);opacity:.7;z-index:2}
@@ -111,18 +111,10 @@ button{user-select:none;-webkit-user-select:none}
 /* dentro */
 .split{display:grid;grid-template-columns:minmax(0,45%) minmax(0,55%);gap:48px;align-items:start}
 .split.rev{grid-template-columns:minmax(0,55%) minmax(0,45%)}
-.check-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow-lift);position:relative;overflow:hidden}
-.check-card::after{content:"ROTEIRO ÚNICO · 27x";position:absolute;bottom:12px;right:16px;font-family:'Source Code Pro',ui-monospace,monospace;font-size:10.5px;font-weight:700;letter-spacing:.14em;color:var(--muted);opacity:.6}
-.check-card h3{margin-bottom:8px}
+.check-wrap{max-width:760px;margin:0 auto}
 .faixas{margin:20px 0 0;display:grid;gap:10px}
 .faixa{display:flex;gap:12px;align-items:baseline;background:var(--bg2);border:1px solid var(--line);border-left:3px solid var(--terracota);border-radius:10px;padding:12px 16px;font-size:15px}
 .faixa strong{white-space:nowrap}
-.rota{margin-top:22px;display:grid;gap:0}
-.rota div{padding:13px 0 13px 30px;position:relative;font-size:16px}
-.rota div::before{content:"";position:absolute;left:9px;top:21px;width:9px;height:9px;border-radius:50%;background:var(--terracota);box-shadow:0 0 0 4px rgba(185,97,78,.15)}
-.rota div::after{content:"";position:absolute;left:13px;top:32px;bottom:-6px;width:1px;background:rgba(185,97,78,.3)}
-.rota div:last-child::after{display:none}
-.rota div+div{border-top:1px solid var(--line)}
 /* dialogos */
 .dialog{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .neg-grid{display:grid;grid-template-columns:minmax(0,40%) minmax(0,60%);gap:32px;align-items:center}
@@ -190,7 +182,6 @@ button{user-select:none;-webkit-user-select:none}
 .rec-top svg{width:26px;height:26px;color:var(--terracota)}
 .rec h3{font-size:20px}
 .rec p{font-size:16px;color:var(--muted)}
-.rec .val{margin-top:12px;font-size:14px;font-weight:700;color:var(--bordo);display:inline-block;background:var(--bg2);border:1px dashed var(--terracota);border-radius:999px;padding:4px 12px}
 /* bônus comunidade */
 .bonus-destaque{background:#fff;border:1px solid var(--line);border-top:3px solid var(--terracota);border-radius:16px;padding:32px 32px 28px;margin:26px 0 0;box-shadow:var(--shadow-lift);position:relative;overflow:hidden}
 .selo-100{display:block;text-align:center;font-family:'Source Code Pro',ui-monospace,monospace;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);background:linear-gradient(90deg,var(--terracota),var(--bordo));border-radius:999px;padding:9px 20px;margin:0 auto 24px;max-width:520px}
@@ -344,7 +335,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span class="eyebrow boot" style="--d:0ms">Para quem repete o mesmo roteiro há anos</span>
       <h1 class="boot" style="--d:70ms">Quais são os <span class="hl">3 padrões</span> da sua infância que fazem você repetir o mesmo roteiro há anos?</h1>
       <p class="sub boot" style="--d:125ms">O namoro que termina igual ao anterior, o sim que sai quando você queria dizer não, o grito que sai igual ao da sua mãe. Cada repetição tem uma origem que dá para nomear e um primeiro passo que dá para aplicar hoje, sem culpar seus pais e sem reviver a infância inteira.</p>
-      <p class="sub boot" style="--d:150ms;margin-top:14px;color:var(--ink);font-weight:600">Em 5 minutos, você descobre os 3 padrões que mais pesam na sua vida e o primeiro passo para começar a quebrar cada um.</p>
+      <p class="sub boot" style="--d:150ms;margin-top:14px;color:var(--ink);font-weight:600">Em 5 minutos, com um checklist de 27 frases, você descobre os 3 padrões que mais pesam na sua vida e o primeiro passo para começar a quebrar cada um.</p>
       <div class="hero-badges boot" style="--d:165ms">
         <span class="pill dot"><i></i>R$ 47 · acesso imediato</span>
         <span class="pill dot"><i></i>Guia completo em 5 partes</span>
@@ -414,28 +405,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2>Uma folha, 27 frases, uma caneta e uns 5 minutos para saber por onde começar</h2>
       <p class="sub">Você lê cada frase e marca 0 para nunca, 1 para às vezes e 2 para quase sempre. Soma tudo. Circula as 3 notas mais altas.</p>
     </div>
-    <div class="split">
-      <div>
-        <p>Esses são os seus três padrões dominantes, e cada um tem uma seção própria no guia. A soma ainda mostra o quanto esses padrões pesam hoje:</p>
-        <div class="faixas">
-          <div class="faixa"><strong>0 a 9:</strong><span>interferência leve</span></div>
-          <div class="faixa"><strong>10 a 19:</strong><span>moderada</span></div>
-          <div class="faixa"><strong>20 a 34:</strong><span>forte, comece pelos mais marcados</span></div>
-          <div class="faixa"><strong>35 a 54:</strong><span>muito forte, vale considerar apoio profissional</span></div>
-        </div>
-      </div>
-      <div class="check-card">
-        <h3>Cada seção segue o mesmo caminho</h3>
-        <p style="color:var(--muted);font-size:16px;margin-bottom:6px">O mesmo roteiro nos 27 padrões, para você não se perder.</p>
-        <div class="rota">
-          <div><strong>Como aparece:</strong> situações da sua semana em que você se reconhece</div>
-          <div><strong>De onde vem:</strong> a cena da infância que instalou o padrão</div>
-          <div><strong>O que a psicologia diz:</strong> Bowlby, Ainsworth, Young e outros, em linguagem de conversa</div>
-          <div><strong>O que ajuda e o primeiro passo:</strong> uma ação pequena para fazer naquele mesmo dia</div>
-        </div>
-        <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
+    <div class="check-wrap">
+      <p>Esses são os seus três padrões dominantes, e cada um tem uma seção própria no guia. A soma ainda mostra o quanto esses padrões pesam hoje:</p>
+      <div class="faixas">
+        <div class="faixa"><strong>0 a 9:</strong><span>interferência leve</span></div>
+        <div class="faixa"><strong>10 a 19:</strong><span>moderada</span></div>
+        <div class="faixa"><strong>20 a 34:</strong><span>forte, comece pelos mais marcados</span></div>
+        <div class="faixa"><strong>35 a 54:</strong><span>muito forte, vale considerar apoio profissional</span></div>
       </div>
     </div>
+    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero fazer o checklist</button></div>
+    <p class="micro">Acesso imediato · Garantia de 7 dias</p>
   </div>
 </section>
 
@@ -477,7 +457,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <figcaption>O método em 3 etapas: mapear os dominantes, aplicar um padrão por vez, quebrar a repetição no dia a dia.</figcaption>
     </figure>
     <p class="dark-close">Você não é culpada pelo que viveu. E pode ser quem interrompe o ciclo.</p>
-    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
+    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero parar de repetir esse roteiro</button></div>
   </div>
 </section>
 
@@ -511,7 +491,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="dline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>“Coloquei meu filho para dormir sem grito e deitei sem repassar a conversa.”</span></div>
       <div class="dline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>“Não tem nada de errado comigo. Tem um programa antigo, e eu sei qual é.”</span></div>
     </div>
-    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button" data-od-id="cta-positivo">Quero descobrir meus 3 padrões</button></div>
+    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button" data-od-id="cta-positivo">Quero começar hoje à noite</button></div>
   </div>
 </section>
 
@@ -544,7 +524,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Aviso claro logo no começo:</strong> é material educativo, não faz diagnóstico e não substitui terapia.</span></div>
           <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Capítulo final “E agora? Quebrando o ciclo”</strong>, que leva do reconhecimento à prática.</span></div>
         </div>
-        <div class="cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
+        <div class="cta-gap"><button class="btn" data-scroll-oferta type="button">Quero ver os 27 padrões</button></div>
       </div>
     </div>
   </div>
@@ -567,7 +547,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Chegar na terapia com o mapa dos seus 3 padrões pronto, em vez de gastar a sessão tentando explicar o que sente</span></div>
       <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Colocar seu filho para dormir com uma história e uma conversa, em vez de uma hora de grito e culpa</span></div>
     </div>
-    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
+    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero mudar minha semana</button></div>
   </div>
 </section>
 
@@ -592,6 +572,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="pq pq-no">
         <h3>Não é para você se</h3>
         <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Você está em crise ou precisa de acompanhamento clínico agora. O guia é educativo e não substitui terapia; se o sofrimento estiver intenso, procure ajuda profissional e, em emergência, ligue para o CVV 188.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Você procura diagnóstico clínico ou tratamento. O material é educativo e não substitui terapia.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Você quer reviver a infância ou culpar seus pais. Aqui a origem vem como explicação, e o passo é no presente.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg><span>Você quer resultado sem aplicar nada. O guia entrega o mapa e o primeiro passo, e a mudança acontece no que você testa durante os 21 dias.</span></li>
@@ -612,10 +593,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img src="mockup-produto.webp" width="1600" height="1080" alt="Os quatro materiais do guia: o guia 27 padrões em PDF A4, o checklist de autoavaliação, o Desafio 21 dias e o áudio de auto-hipnose Reencontro com a sua criança interior" loading="lazy" decoding="async">
     </figure>
     <div class="rec-grid stagger">
-      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg><h3>Guia 27 padrões</h3></div><p>Os 27 padrões em 5 partes, cada um com origem, explicação e primeiro passo. PDF em A4, pronto para ler e imprimir.</p><div class="val">Valor avulso: R$ 97</div></div>
-      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg><h3>Checklist de autoavaliação</h3></div><p>27 frases de 0 a 2, até 54 pontos, com as faixas e a indicação dos 3 padrões para ler primeiro.</p><div class="val">Valor avulso: R$ 37</div></div>
-      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg><h3>Áudio de auto-hipnose</h3></div><p>Reencontro com a sua criança interior: 15 a 20 minutos de relaxamento guiado para a parte que a leitura não alcança.</p><div class="val">Valor avulso: R$ 27</div></div>
-      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18"/></svg><h3>Desafio 21 dias</h3></div><p>Um primeiro passo pequeno por dia, de 5 a 10 minutos, com campo para escrever, caixa para marcar e barra de progresso.</p><div class="val">Valor avulso: R$ 47</div></div>
+      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg><h3>Guia 27 padrões</h3></div><p>Os 27 padrões em 5 partes, cada um com origem, explicação e primeiro passo. PDF em A4, pronto para ler e imprimir.</p></div>
+      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg><h3>Checklist de autoavaliação</h3></div><p>27 frases de 0 a 2, até 54 pontos, com as faixas e a indicação dos 3 padrões para ler primeiro.</p></div>
+      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M10 8.5l5 3.5-5 3.5z"/></svg><h3>Áudio de auto-hipnose</h3></div><p>Reencontro com a sua criança interior: 15 a 20 minutos de relaxamento guiado para a parte que a leitura não alcança.</p></div>
+      <div class="rec"><div class="rec-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 9h18"/></svg><h3>Desafio 21 dias</h3></div><p>Um primeiro passo pequeno por dia, de 5 a 10 minutos, com campo para escrever, caixa para marcar e barra de progresso.</p></div>
     </div>
     <div class="bonus-destaque reveal" data-od-id="bonus-comunidade">
       <span class="selo-100">Bônus exclusivo · Só para os 100 primeiros</span>
@@ -633,7 +614,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- PENDENTE CONFIRMAR: limite real de 100 primeiros acessos e a frase "sai da página sem aviso e sem volta". Se não for real, remover. -->
       <div class="bonus-urgencia"><strong>Atenção: este bônus é limitado aos 100 primeiros acessos.</strong> Passou disso, o grupo fecha para preservar a proximidade. E este bloco sai da página sem aviso e sem volta. Se você está lendo isso agora, ainda há vaga. Garanta a sua antes que feche.</div>
     </div>
-    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
+    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero receber os 4 materiais</button></div>
   </div>
 </section>
 
@@ -657,7 +638,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="cur"><div class="cur-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span><strong>As 27 frases de 0 a 2 que mostram, em uns 5 minutos, quais 3 padrões trabalhar primeiro.</strong></span></div><span class="cur-pill">Checklist de autoavaliação</span></div>
     </div>
     <p class="cur-close">Todas essas respostas estão dentro do 27 padrões da infância que travam a vida adulta, e você abre hoje.</p>
-    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
+    <div class="center cta-gap"><button class="btn" data-scroll-oferta type="button">Quero ler essas respostas</button></div>
   </div>
 </section>
 
@@ -727,7 +708,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 style="text-align:left;margin-bottom:18px">De onde vem esse mapa de 27 padrões</h2>
       <p>Sergio Lima é hipnoterapeuta e trabalha com hipnoterapia e terapias regressivas há mais de cinco anos. Nesse tempo, atendendo pessoas com ansiedade, medos e bloqueios que se repetiam, uma coisa ficou clara: quase nunca o problema estava na cena atual. Estava na infância, e no jeito como aquela criança aprendeu a se proteger.</p>
       <p>O guia nasceu dessa percepção. Ele organizou as repetições em 27 padrões e deu a cada um o mesmo caminho: reconhecer, entender de onde vem e dar o primeiro passo. É o olhar do consultório numa página que você abre hoje à noite.</p>
-      <div class="cta-gap"><button class="btn" data-scroll-oferta type="button">Quero descobrir meus 3 padrões</button></div>
+      <div class="cta-gap"><button class="btn" data-scroll-oferta type="button">Quero começar hoje</button></div>
     </div>
   </div>
 </section>
@@ -743,7 +724,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <details><summary>Como recebo os materiais?</summary><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. O guia e o checklist são PDF, o desafio abre no navegador e o áudio você ouve no celular.</p></details>
       <details><summary>Posso imprimir?</summary><p>Melhor ainda: imprima. O guia foi feito para ser escrito à mão, com campo para escrever em cada dia do desafio. Quem escreve fixa mais do que quem só lê na tela.</p></details>
       <details><summary>Serve para homens e mulheres?</summary><p>Sim. Os padrões não têm gênero, e o texto fala com qualquer pessoa que repete o mesmo roteiro.</p></details>
-      <details><summary>O que é o Desafio 21 dias?</summary><p>É o bônus prático do pacote. Depois do Dia 0 de largada, você faz 1 ação de 5 a 10 minutos por dia durante 3 semanas: Reconhecer, Experimentar e Integrar. Cada dia tem check-in para marcar e campo para escrever. Pausar faz parte do método.</p></details>
+      <details><summary>O que é o Desafio 21 dias?</summary><p>É o quarto material do pacote, feito para você aplicar no dia a dia. Depois do Dia 0 de largada, você faz 1 ação de 5 a 10 minutos por dia durante 3 semanas: Reconhecer, Experimentar e Integrar. Cada dia tem check-in para marcar e campo para escrever. Pausar faz parte do método.</p></details>
       <details><summary>E se eu falhar um dia no meio do desafio?</summary><p>Volta no dia seguinte. A única regra é nunca passar 2 dias seguidos sem marcar o check-in. O dia 18 tem o protocolo de retomada: lapso é um dia, abandonar é outra coisa.</p></details>
       <details><summary>O que acontece depois do dia 21?</summary><p>Você refaz o checklist e compara os pontos de antes e depois. Daí escolhe 1 de 3 caminhos: continuar sozinha com revisões mensais, levar o mapa para a terapia ou rodar um novo ciclo de 21 dias com outro padrão.</p></details>
     </div>
