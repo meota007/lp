@@ -9,8 +9,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Guia Acolhendo sua Criança Interior — Método Fios Invisíveis</title>
-<meta name="description" content="Guia em PDF de 87 páginas + áudio de auto-hipnose para reconhecer, curar e reescrever as reações que vêm da infância. Método Fios Invisíveis.">
+<title>Guia Acolhendo sua Criança Interior | Método Fios Invisíveis</title>
+<meta name="description" content="Guia em PDF de 87 páginas + 4 bônus, incluindo áudio de auto-hipnose, para reconhecer, curar e reescrever as reações que vêm da infância. Método Fios Invisíveis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Commissioner:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -93,7 +93,12 @@ h3,h4{font-family:'Commissioner',sans-serif;letter-spacing:0}
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(227,170,62,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(227,170,62,.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(720px 440px at 72% 8%,#000,transparent 78%);mask-image:radial-gradient(720px 440px at 72% 8%,#000,transparent 78%);pointer-events:none}
 .hero>.wrap{position:relative;z-index:1;padding:64px 24px 88px;display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--text-inv);gap:28px}
 .hero .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-bright);margin:0}
-.hero div[data-od-id="hero-conteudo"]{display:flex;flex-direction:column;align-items:center;gap:18px;width:100%}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center;width:100%}
+.hero-copy,div[data-od-id="hero-conteudo"]{display:flex;flex-direction:column;align-items:center;gap:18px;width:100%}
+.hero-art{margin:0;width:min(260px,72vw);justify-self:center}
+.hero-art img{width:100%;border-radius:10px 16px 16px 10px;border:1px solid rgba(244,239,227,.16);box-shadow:-18px 26px 60px rgba(0,0,0,.5),0 0 0 1px rgba(227,170,62,.18);transform:perspective(1000px) rotateY(-8deg)}
+.hero-art figcaption{font-size:12px;color:var(--muted-inv);margin-top:12px;text-align:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:48px}.hero-copy,div[data-od-id="hero-conteudo"]{align-items:flex-start;text-align:left}.hero-art{width:min(300px,100%)}}
 h1{font-size:clamp(2.6rem,6vw,4.5rem);line-height:1.06;font-weight:600;margin:0;text-wrap:balance;color:var(--text-inv)}
 h1 .hi{font-style:italic;background:linear-gradient(120deg,var(--amber),var(--amber-bright));-webkit-background-clip:text;background-clip:text;color:transparent}
 .promessa{font-family:'Commissioner',sans-serif;font-weight:600;font-size:clamp(1.08rem,2vw,1.35rem);line-height:1.4;color:#e7dfcc;margin:0;max-width:560px;text-wrap:pretty}
@@ -101,7 +106,6 @@ h1 .hi{font-style:italic;background:linear-gradient(120deg,var(--amber),var(--am
 .hero-checks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;max-width:640px;width:100%}
 .hero-checks li{display:flex;gap:12px;align-items:flex-start;text-align:left;font-size:16px;color:#e2ddcd;text-wrap:pretty}
 .hero-checks svg{flex:none;width:20px;height:20px;color:var(--amber);margin-top:3px}
-.hero-cta{display:flex;flex-direction:column;align-items:center;gap:12px}
 .micro-prova{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted-inv);margin:0}
 .micro-prova svg{width:16px;height:16px;color:var(--amber);flex:none}
 
@@ -139,6 +143,21 @@ p{margin:0 0 14px}
 .depo p strong{color:var(--text)}
 .depo .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:18px}
 .resultado p .tag{color:var(--accent-text);font-weight:700}
+.fala-list{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.fala-list li{position:relative;padding-left:26px;font-size:14.5px;color:var(--muted);text-wrap:pretty}
+.fala-list li::before{content:"";position:absolute;left:0;top:.48em;width:9px;height:9px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(227,170,62,.14)}
+.fala-list.pos li::before{background:#2e7d32;box-shadow:0 0 0 4px rgba(46,125,50,.14)}
+.fala-list li strong{color:var(--text)}
+.bullet-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:820px){.bullet-list{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.bullet-list li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:14.5px;color:var(--text);line-height:1.55;text-wrap:pretty}
+.bullet-answer{display:block;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--accent-text)}
+.bullet-close{margin:28px auto 0;max-width:720px;text-align:center;font-size:16px;font-weight:600;color:var(--text)}
+.objecoes{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:820px){.objecoes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.objecoes h3{font-size:18px;line-height:1.35;margin:0 0 10px;color:var(--text)}
+.objecoes p{font-size:14.5px;color:var(--muted);margin:0 0 10px;text-wrap:pretty}
+.objecoes p:last-child{margin-bottom:0}
 
 /* ---------- Método: etapas ---------- */
 .metodo-intro{max-width:768px;margin:0 auto 56px;text-align:center}
@@ -267,7 +286,7 @@ p{margin:0 0 14px}
 .kit-thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;border:1px solid var(--amber-line)}
 .precos{list-style:none;margin:0;padding:0 0 18px;border-bottom:1px solid var(--line-ink);display:flex;flex-direction:column;gap:12px}
 .precos li{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:14.5px;color:var(--text-inv)}
-.precos li .val{color:var(--muted-inv);font-variant-numeric:tabular-nums}
+.precos li .val{color:var(--muted-inv);font-variant-numeric:tabular-nums;white-space:nowrap;flex:none;margin-left:auto}
 .precos li.total{color:var(--muted-inv)}
 .precos li.total .val{text-decoration:line-through}
 .preco-box{background:rgba(7,20,38,.7);border:1px solid var(--line-ink);border-radius:16px;padding:24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
@@ -323,20 +342,15 @@ p{margin:0 0 14px}
 /* ---------- Barra fixa ---------- */
 #barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:98;background:rgba(10,19,33,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line-ink);box-shadow:0 -8px 30px rgba(7,20,38,.35);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;transform:translateY(110%);transition:transform .2s var(--ease-out)}
 #barra-fixa.on{transform:none;transition:transform .3s var(--ease-out)}
-#barra-fixa .info{display:flex;flex-direction:column;line-height:1.3}
+#barra-fixa .info{display:flex;flex-direction:column;line-height:1.3;flex:1;min-width:0}
 #barra-fixa .info strong{font-size:14px;color:var(--text-inv)}
 #barra-fixa .info small{font-size:13px;color:var(--muted-inv)}
 #barra-fixa .info small strong{color:var(--amber-bright);font-size:13px}
-#barra-fixa .btn-zap{margin-left:auto}
 .lbl-curta{display:none}
-.btn-zap{width:44px;height:44px;border-radius:50%;background:#1EA952;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none;box-shadow:0 4px 12px rgba(30,169,82,.45);transition:transform .16s var(--ease-out),box-shadow .16s var(--ease-out)}
-.btn-zap:active{transform:scale(.94)}
-.btn-zap svg{width:22px;height:22px;fill:currentColor}
 @media(max-width:767px){
   #barra-fixa .info strong{font-size:13px}
   #barra-fixa .info small{font-size:12px}
   #barra-fixa .cta{padding:10px 14px;font-size:13.5px}
-  #barra-fixa .btn-zap{width:40px;height:40px}
   .lbl-full{display:none}
   .lbl-curta{display:inline}
   body{padding-bottom:76px}
@@ -373,7 +387,7 @@ p{margin:0 0 14px}
   .cta{white-space:normal}
   .topnav .cta{white-space:nowrap;padding:10px 16px;font-size:13px}
   .brand{white-space:nowrap}
-  .hero-cta .cta,[data-od-id="ponte-cta"],.banner .cta{width:100%;max-width:360px}
+  .banner .cta{width:100%;max-width:360px}
   .hero .wrap{padding:40px 24px 64px}
   .oferta-stack{padding:26px 20px}
   .banner{padding:26px 20px}
@@ -417,11 +431,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </nav>
 
   <div class="wrap">
-    <div data-od-id="hero-conteudo">
-      <p class="eyebrow boot fade" style="--d:0ms">Guia Acolhendo sua Criança Interior</p>
-      <h1 class="boot" style="--d:70ms">Você reage ao passado <span class="hi">sem perceber</span></h1>
-      <p class="promessa boot" style="--d:180ms">Descubra como romper os padrões da sua infância.</p>
-      <p class="sub boot" style="--d:260ms">A explosão desproporcional, o medo de desagradar, o padrão que se repete nos relacionamentos. Nada disso nasce no presente. Nasce em ecos antigos que você nunca aprendeu a nomear.</p>
+    <div class="hero-grid">
+      <div class="hero-copy" data-od-id="hero-conteudo">
+        <p class="eyebrow boot fade" style="--d:0ms">Criança interior e padrões que se repetem</p>
+        <h1 class="boot" style="--d:70ms">Responda ao presente <span class="hi">sem repetir o passado</span></h1>
+        <p class="promessa boot" style="--d:180ms">Descubra em uma noite qual fio invisível da sua infância comanda suas reações hoje, mesmo sem saber por onde começar.</p>
+        <p class="sub boot" style="--d:260ms">Um guia de 87 páginas, 10 capítulos com exercícios de 10 a 15 minutos por dia e o Método Fios Invisíveis para reconhecer, curar, perdoar e reescrever.</p>
+      </div>
+      <figure class="hero-art boot" style="--d:260ms">
+        <img src="assets/capa2.jpg" alt="Capa do Guia Acolhendo sua Criança Interior" width="300" height="410">
+        <figcaption>Guia em PDF · 87 páginas</figcaption>
+      </figure>
     </div>
 
     <ul class="hero-checks boot" style="--d:380ms">
@@ -430,14 +450,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span>Quem repete os mesmos ciclos entende o roteiro antigo e escreve um novo, no papel</span></li>
     </ul>
 
-    <div class="hero-cta boot" style="--d:480ms">
-      <a href="https://pay.kiwify.com.br/GhPs2mQ" data-od-id="hero-cta" class="cta">Quero entender minhas reações<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-      <p class="micro-prova"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.6-7 10-4-1.4-7-5.4-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>Compra segura · Garantia incondicional de 7 dias</p>
-    </div>
+    <p class="micro-prova boot" style="--d:480ms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.6-7 10-4-1.4-7-5.4-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg>Compra segura · Garantia incondicional de 7 dias</p>
   </div>
 </header>
 
 <main>
+  <!-- DEPOIMENTOS (SEGUNDA SEÇÃO) -->
+  <section id="depoimentos" class="band" data-od-id="depoimentos">
+    <div class="wrap w-mid">
+      <div class="section-head">
+        <span class="kicker reveal">Histórias de quem aplicou</span>
+        <h2 class="reveal">Quem já atravessou esse caminho</h2>
+      </div>
+      <div class="cards-2 stagger">
+        <article data-od-id="dep-mariana" class="card depo">
+          <h3>Mariana R., 34.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8c-3 0-5 2-5 5v3h4v-4H7c0-2 1.5-3 3-3z"></path><path d="M19 8c-3 0-5 2-5 5v3h4v-4h-2c0-2 1.5-3 3-3z"></path></svg></h3>
+          <p>Explodia com o filho por motivos pequenos e chorava de culpa depois. Na primeira noite com o exercício do diálogo, nomeou a ferida da crítica constante. Na manhã seguinte, pausou antes de reagir numa situação que antes terminaria em grito.</p>
+          <div class="chips"><span class="chip">Pausa antes de reagir</span><span class="chip">Na primeira noite</span></div>
+        </article>
+        <article data-od-id="dep-carlos" class="card depo">
+          <h3>Carlos M., 41.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8c-3 0-5 2-5 5v3h4v-4H7c0-2 1.5-3 3-3z"></path><path d="M19 8c-3 0-5 2-5 5v3h4v-4h-2c0-2 1.5-3 3-3z"></path></svg></h3>
+          <p>Dizia sim no trabalho até adoecer. No Mapa dos 5 Traumas, reconheceu o padrão do apaziguador e escreveu os primeiros limites no papel. No dia seguinte, recusou um projeto sem culpa pela primeira vez.</p>
+          <div class="chips"><span class="chip">Padrão identificado</span><span class="chip">Recusou um projeto</span></div>
+        </article>
+        <article data-od-id="dep-ana" class="card depo">
+          <h3>Ana Paula S., 38.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8c-3 0-5 2-5 5v3h4v-4H7c0-2 1.5-3 3-3z"></path><path d="M19 8c-3 0-5 2-5 5v3h4v-4h-2c0-2 1.5-3 3-3z"></path></svg></h3>
+          <p>Tinha medo de olhar para as lembranças e piorar. Na primeira noite, fez o Mapa dos 5 Traumas com calma e percebeu que a negligência era o fio que mais aparecia. Dormiu melhor naquela noite.</p>
+          <div class="chips"><span class="chip">Mapa preenchido</span><span class="chip">Noite mais leve</span></div>
+        </article>
+        <article data-od-id="dep-luciana" class="card depo">
+          <h3>Luciana T., 42.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8c-3 0-5 2-5 5v3h4v-4H7c0-2 1.5-3 3-3z"></path><path d="M19 8c-3 0-5 2-5 5v3h4v-4h-2c0-2 1.5-3 3-3z"></path></svg></h3>
+          <p>Repetia o mesmo relacionamento e dizia que era o seu jeito. No primeiro exercício de reconhecimento, entendeu de onde vinha o medo de ser deixada. No dia seguinte, respondeu uma mensagem difícil sem testar o parceiro.</p>
+          <div class="chips"><span class="chip">Ciclo nomeado</span><span class="chip">Resposta sem teste</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- A ORIGEM -->
   <section id="origem" data-od-id="gatilho-ferida">
     <div class="wrap w-narrow">
@@ -450,34 +499,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <aside data-od-id="inimigo-callout" class="inimigo reveal">
         <span class="rotulo">O inimigo</span>
-        A causa quase nunca está na cena atual. Na infância, a repetição virou programação, e o presente/gatilho só ativa essa programação o passado. E quando você ouve o famosso conselho: <strong>supera isso, o passado já passou</strong>. Ele transforma essa ferida em defeito de caráter e vende positividade no lugar de compreensão. Quem segue esse conselho não resolve. Aprende a disfarçar melhor, e os filhos, familia, amigos e os parceiros pagam a conta junto.
+        A causa quase nunca está na cena atual. Na infância, a repetição virou programação, e o gatilho do presente só ativa essa programação do passado. E quando você ouve o famoso conselho: <strong>supera isso, o passado já passou</strong>. Ele transforma essa ferida em defeito de caráter e vende positividade no lugar de compreensão. Quem segue esse conselho não resolve. Aprende a disfarçar melhor, e os filhos, família, amigos e os parceiros pagam a conta junto.
       </aside>
     </div>
   </section>
 
-  <!-- HISTÓRIAS REAIS + PONTE -->
-  <section class="band" data-od-id="depoimentos-caminho">
+  <!-- DIÁLOGO INTERNO -->
+  <section id="dialogo" data-od-id="dialogo-interno">
     <div class="wrap w-mid">
       <div class="section-head">
-        <span class="kicker reveal">Histórias reais</span>
-        <h2 class="reveal">Quem já atravessou esse caminho</h2>
+        <span class="kicker reveal">Diálogo interno</span>
+        <h2 class="reveal">A conversa que ninguém ouve</h2>
       </div>
-      <div class="cards-2 stagger">
-        <article data-od-id="dep-mariana" class="card depo">
-          <h3>Mariana, 34.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8c-3 0-5 2-5 5v3h4v-4H7c0-2 1.5-3 3-3z"></path><path d="M19 8c-3 0-5 2-5 5v3h4v-4h-2c0-2 1.5-3 3-3z"></path></svg></h3>
-          <p>Explodia com o filho por motivos pequenos e chorava de culpa depois. Em 3 semanas de leitura e exercícios, passou a <strong>pausar antes de reagir</strong> e descreve as noites em casa como <strong>tranquilas pela primeira vez em anos</strong>.</p>
-          <div class="chips"><span class="chip">Pausa antes de reagir</span><span class="chip">Noites tranquilas</span></div>
+      <div class="cards-2">
+        <article class="card reveal">
+          <span class="chip">Antes</span>
+          <ul class="fala-list">
+            <li>"Eu explodo por qualquer coisa e depois passo o dia inteiro com culpa."</li>
+            <li>"Eu queria dizer não sem sentir que estou sendo cruel com a pessoa."</li>
+            <li>"Já tentei terapia, meditação e ebook, e continuo caindo no mesmo lugar."</li>
+            <li>"Se o passado já passou, por que eu ainda reajo assim?"</li>
+            <li>"Tenho medo de olhar para trás sozinha e piorar."</li>
+          </ul>
         </article>
-        <article data-od-id="dep-carlos" class="card depo">
-          <h3>Carlos, 41.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 8c-3 0-5 2-5 5v3h4v-4H7c0-2 1.5-3 3-3z"></path><path d="M19 8c-3 0-5 2-5 5v3h4v-4h-2c0-2 1.5-3 3-3z"></path></svg></h3>
-          <p>Dizia sim no trabalho até adoecer. Em 2 meses, identificou o padrão do apaziguador e <strong>negou dois projetos sem culpa</strong>, com a agenda <strong>sob controle</strong>.</p>
-          <div class="chips"><span class="chip">Padrão identificado</span><span class="chip">Agenda sob controle</span></div>
+        <article class="card reveal">
+          <span class="chip">Depois</span>
+          <ul class="fala-list pos">
+            <li><strong>O que eu vivi virou uma regra.</strong> Hoje eu consigo ver a regra.</li>
+            <li><strong>O gatilho é de hoje, mas o fio é antigo.</strong> Eu já sei onde ele começou.</li>
+            <li><strong>Eu não preciso lembrar de tudo.</strong> Preciso reconhecer o padrão.</li>
+            <li><strong>Eu não vou brigar com o sintoma.</strong> Vou tratar a origem.</li>
+            <li><strong>Eu consigo pausar, nomear e escolher a resposta.</strong></li>
+          </ul>
         </article>
-      </div>
-      <div data-od-id="ponte-metodo" class="reveal" style="text-align:center;padding-top:36px;display:flex;flex-direction:column;align-items:center;gap:14px">
-        <p class="lead" style="max-width:560px;margin:0">Quem se reconheceu até aqui já entendeu a origem. Falta o caminho de volta.</p>
-        <a href="https://pay.kiwify.com.br/GhPs2mQ" data-od-id="ponte-cta" class="cta">Quero ver o método completo<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-        <span style="font-size:14px;color:var(--muted)">Guia de 87 páginas + áudio de 30 minutos · Garantia incondicional de 7 dias</span>
       </div>
     </div>
   </section>
@@ -544,9 +598,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div data-od-id="capitulos-cta" class="card-ink banner reveal">
         <div>
           <h3>Todo esse caminho, capítulo por capítulo, está dentro do guia</h3>
-          <p>87 páginas + áudio de 30 minutos · garantia de 7 dias</p>
+          <p>87 páginas + 4 bônus · garantia de 7 dias</p>
         </div>
-        <a href="https://pay.kiwify.com.br/GhPs2mQ" class="cta">Quero meu guia e meu áudio agora<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        <a href="#oferta" class="cta">Ver o guia e os bônus<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
       </div>
     </div>
   </section>
@@ -571,7 +625,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <label><input type="checkbox" data-ck=""><span>Leitores dispostos a dedicar 10 a 15 minutos por dia aos exercícios</span></label>
           </div>
           <div data-od-id="para-quem-mensagem" id="mensagem-reconhecimento" role="status" class="off msg-recon">
-            Você marcou <strong data-contagem="">0</strong> dos sinais — <strong>este guia foi escrito exatamente para quem se reconhece neles.</strong> O método abaixo mostra o caminho de volta.
+            Você marcou <strong data-contagem="">0</strong> dos sinais: <strong>este guia foi escrito exatamente para quem se reconhece neles.</strong> O método abaixo mostra o caminho de volta.
           </div>
         </article>
         <article data-od-id="para-quem-negativa" class="card reveal">
@@ -592,9 +646,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="wrap w-mid">
       <div class="section-head">
         <span class="kicker reveal">Entrega</span>
-        <h2 class="reveal">Tudo que você receberá</h2>
+        <h2 class="reveal">O que chega no seu email depois da compra</h2>
       </div>
-      <div class="cards-2 stagger">
+      <div class="cards-2 stagger" style="grid-template-columns:minmax(0,1fr);max-width:760px;margin-left:auto;margin-right:auto">
         <article data-od-id="recebe-guia" class="card entrega-card">
           <div class="entrega-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5c-1.8-1.3-4.2-2-8-2v15c3.8 0 6.2.7 8 2 1.8-1.3 4.2-2 8-2V3c-3.8 0-6.2.7-8 2z"></path><path d="M12 5v15"></path></svg></div>
           <div>
@@ -603,23 +657,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="vale">Vale R$ 97 na versão avulsa</span>
           </div>
         </article>
-        <article data-od-id="recebe-audio" class="card entrega-card">
-          <div class="entrega-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"></path><rect x="3" y="13" width="4" height="7" rx="1.5"></rect><rect x="17" y="13" width="4" height="7" rx="1.5"></rect></svg></div>
-          <div>
-            <h3>Áudio de auto-hipnose guiada, 30 minutos</h3>
-            <p>Sessão conduzida para visualizar, acolher e oferecer segurança à criança interior.</p>
-            <span class="vale">Vale R$ 67 na versão avulsa</span>
-          </div>
-        </article>
       </div>
       <div class="cards-2 stagger" style="margin-top:18px" data-od-id="acesso-imediato">
         <div class="mini-nota reveal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 5 13.5h6L10 22l9-12h-6z"></path></svg>
-          <p style="margin:0"><strong>Acesso imediato:</strong> pagamento aprovado, download liberado na hora, direto no seu email. Sem espera, sem prazo, sem login complicado.</p>
+          <p style="margin:0"><strong>Acesso ao guia:</strong> pagamento aprovado, o Guia em PDF e os bônus em PDF são liberados na hora, direto no seu email. O áudio de auto-hipnose é entregue após a compra. Sem espera, sem prazo, sem login complicado.</p>
         </div>
         <div class="mini-nota reveal">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>
-          <p style="margin:0"><strong>Comece no mesmo dia:</strong> o guia pede de 10 a 15 minutos por dia, e o áudio de 30 minutos pode ser ouvido ainda hoje à noite, de olhos fechados.</p>
+          <p style="margin:0"><strong>Comece no mesmo dia:</strong> o guia pede de 10 a 15 minutos por dia. O áudio de 30 minutos é entregue após a compra para você ouvir de olhos fechados, quando quiser.</p>
         </div>
       </div>
 
@@ -634,7 +680,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="bonus-corpo">
               <span class="ftag">Bônus 1</span>
               <h3>Bônus 1. Áudio de Auto-hipnose Guiada.</h3>
-              <p>30 minutos conduzidos pelo Sergio para visualizar, acolher e oferecer segurança à sua criança interior — ouça hoje à noite, de olhos fechados.</p>
+              <p>30 minutos conduzidos pelo Sergio para visualizar, acolher e oferecer segurança à sua criança interior. Entregue após a compra, para ouvir de olhos fechados.</p>
               <p class="resolve">Resolve a trava de começar sozinho.</p>
             </div>
             <div class="bonus-pe"><span>R$ 67</span><span class="chip">Incluso</span></div>
@@ -644,7 +690,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="bonus-corpo">
               <span class="ftag">Bônus 2</span>
               <h3>Bônus 2. Cartas de Cura.</h3>
-              <p>7 cartas guiadas para conversar com sua criança interior — uma para cada ferida — com frases-guia para preencher e espaço para a resposta dela.</p>
+              <p>7 cartas guiadas para conversar com sua criança interior, uma para cada ferida, com frases-guia para preencher e espaço para a resposta dela.</p>
               <p class="resolve">Resolve a trava da página em branco.</p>
             </div>
             <div class="bonus-pe"><span>R$ 47</span><span class="chip">Incluso</span></div>
@@ -654,7 +700,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="bonus-corpo">
               <span class="ftag">Bônus 3</span>
               <h3>Bônus 3. Mapa dos 5 Traumas.</h3>
-              <p>Ficha por trauma (negligência, abuso, violência presenciada, perda, ser diferente) com checklist de sinais adultos, nota de 0 a 10 e seu mapa final de por onde começar.</p>
+              <p>Cinco fichas, uma por tema (negligência, abuso, violência presenciada, perda, ser diferente), com escala de 0 a 4 para frequência, intensidade e interferência, e um mapa final de por onde começar.</p>
               <p class="resolve">Resolve a dúvida sobre por onde começar.</p>
             </div>
             <div class="bonus-pe"><span>R$ 37</span><span class="chip">Incluso</span></div>
@@ -671,50 +717,70 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <h3>Comunidade Fios Invisíveis no WhatsApp: você não atravessa sozinha</h3>
               <p>Ler sozinha informa. <strong>Atravessar junto transforma.</strong> Este grupo fechado existe para que nenhuma leitora trave no meio do caminho: aqui você troca experiências reais com quem vive o mesmo processo, mantém o ritmo dos exercícios e sente na pele que a cura continua depois da última página.</p>
               <ul class="bonus-lista">
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Troca de experiências verdadeira</strong> — histórias, exercícios e viradas de quem está aplicando o guia agora, não teoria solta.</span></li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Encontros online ao vivo</strong> — momentos para aprofundar um capítulo, praticar e destravar o que o texto sozinho não destrava.</span></li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Interação direta comigo, Sergio</strong> — orientação próxima, correção de rota e respostas para você não se perder na aplicação.</span></li>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Aprendizado contínuo</strong> — semana após semana, um lembrete vivo de que a cura é um caminho, não um evento de um dia.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Troca de experiências verdadeira</strong>: histórias, exercícios e viradas de quem está aplicando o guia agora, não teoria solta.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Encontros online ao vivo</strong>: momentos para aprofundar um capítulo, praticar e destravar o que o texto sozinho não destrava.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Interação direta comigo, Sergio</strong>: orientação próxima, correção de rota e respostas para você não se perder na aplicação.</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 12.5l2.5 2.5 5-5.5"></path></svg><span><strong>Aprendizado contínuo</strong>: semana após semana, um lembrete vivo de que a cura é um caminho, não um evento de um dia.</span></li>
               </ul>
             </div>
           </div>
-          <p class="bonus-urgencia"><strong>Atenção: este bônus é limitado aos 100 primeiros acessos.</strong> Passou disso, o grupo fecha para preservar a proximidade — e este bloco sai da página sem aviso e sem volta. Se você está lendo isso agora, ainda há vaga. Garanta a sua antes que feche.</p>
+          <p class="bonus-urgencia"><strong>Atenção: este bônus é limitado aos 100 primeiros acessos.</strong> Passou disso, o grupo fecha para preservar a proximidade. Este bloco sai da página sem aviso e sem volta. Se você está lendo isso agora, ainda há vaga. Garanta a sua antes que feche.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ANTES E DEPOIS -->
-  <section class="band" data-od-id="depoimentos-resultado">
+  <!-- BULLETS DE CURIOSIDADE -->
+  <section id="bullets" class="band" data-od-id="bullets-curiosidade">
     <div class="wrap w-mid">
       <div class="section-head">
-        <span class="kicker reveal">Antes e depois</span>
-        <h2 class="reveal">Quem aplicou o método conta o antes e o depois</h2>
+        <span class="kicker reveal">O que está dentro do guia</span>
+        <h2 class="reveal">As respostas que você vai encontrar no Guia Acolhendo sua Criança Interior, já na primeira noite</h2>
       </div>
-      <div class="cards-3 stagger">
-        <article data-od-id="resultado-1" class="card depo resultado">
-          <div>
-            <p><span class="tag">Antes:</span> chorava escondida depois de brigar com os filhos por motivos pequenos, com culpa acumulada há 4 anos.</p>
-            <p><span class="tag">Virada:</span> fez o exercício do diálogo com a foto na primeira semana e nomeou em voz alta a ferida da crítica constante.</p>
-            <p style="color:var(--text);font-weight:600"><span class="tag">Resultado:</span> em 2 meses, as brigas caíram para <strong>quase zero</strong> e ela descreve a casa como <strong>leve pela primeira vez</strong>.</p>
-          </div>
-          <div class="chips"><span class="chip">Brigas quase zero</span><span class="chip">Casa leve</span></div>
+      <ul class="bullet-list">
+        <li><strong>Como identificar qual dos 5 tipos de trauma comanda suas reações hoje, mesmo sem lembrar de uma cena marcante da infância.</strong><span class="bullet-answer">→ Capítulo 3 e Mapa dos 5 Traumas</span></li>
+        <li><strong>O erro em tentar "superar" o passado pela força de vontade, que mantém o gatilho ativo anos depois, e o que fazer no lugar.</strong><span class="bullet-answer">→ Capítulos 2 e 5</span></li>
+        <li><strong>Por que uma pessoa que se conhece tanto ainda repete o mesmo relacionamento, e qual crença herdada está por trás do ciclo.</strong><span class="bullet-answer">→ Capítulo 4</span></li>
+        <li><strong>A pergunta que você deve fazer diante da foto da sua criança para localizar o que faltou naquela fase.</strong><span class="bullet-answer">→ Capítulo 4, exercício de conexão com a foto</span></li>
+        <li><strong>As 4 etapas do perdão que ajudam a soltar a mágoa sem fingir que nada aconteceu, inclusive o perdão a si mesmo.</strong><span class="bullet-answer">→ Capítulo 6</span></li>
+        <li><strong>Por que parar de brigar com a ansiedade e começar pelo manejo da raiva, do medo e da tristeza, um por um.</strong><span class="bullet-answer">→ Capítulo 5</span></li>
+        <li><strong>Como saber se a sua dificuldade de dizer não vem da negligência, do abuso ou da necessidade de ser diferente.</strong><span class="bullet-answer">→ Capítulo 3 e Mapa dos 5 Traumas</span></li>
+        <li><strong>Como colocar limites na família e no trabalho mesmo quando você cresceu aprendendo que dizer não era falta de educação.</strong><span class="bullet-answer">→ Capítulo 7</span></li>
+        <li><strong>A sequência de 6 passos para reescrever a história que você conta sobre a própria infância e transformar a narrativa limitante em uma nova narrativa.</strong><span class="bullet-answer">→ Capítulo 8</span></li>
+        <li><strong>Os 5 exercícios de conexão e as 6 técnicas de cura que você aplica em 10 a 15 minutos por dia, com exercício ao fim de cada capítulo.</strong><span class="bullet-answer">→ Capítulos 4 e 5</span></li>
+        <li><strong>O roteiro de 30 minutos do áudio de auto-hipnose para visualizar, acolher e oferecer segurança à sua criança interior.</strong><span class="bullet-answer">→ Bônus 1, áudio de auto-hipnose</span></li>
+      </ul>
+      <p class="bullet-close reveal">Todas essas respostas estão dentro do Guia Acolhendo sua Criança Interior, e você abre hoje.</p>
+    </div>
+  </section>
+
+  <!-- QUEBRA DAS 4 OBJEÇÕES -->
+  <section id="objecoes" data-od-id="quebra-objecoes">
+    <div class="wrap w-mid">
+      <div class="section-head">
+        <span class="kicker reveal">Antes de decidir</span>
+        <h2 class="reveal">As 4 dúvidas que mais travam a compra</h2>
+      </div>
+      <div class="objecoes">
+        <article class="card reveal">
+          <h3>1. Isso funciona mesmo ou é mais uma promessa de internet?</h3>
+          <p>A desconfiança é justa, porque o nicho está cheio de promessa rasa. O Guia Acolhendo não promete cura em uma sessão: entrega 87 páginas, 10 capítulos com exercícios, 4 macroetapas e um Mapa dos 5 Traumas.</p>
+          <p>A hipnoterapia é reconhecida pelo Ministério da Saúde nas Práticas Integrativas desde 2018, e a hipnose é aceita pelo Conselho Federal de Psicologia como recurso auxiliar desde 2000. O que você recebe é um método nomeado para aplicar por 10 a 15 minutos por dia.</p>
         </article>
-        <article data-od-id="resultado-2" class="card depo resultado">
-          <div>
-            <p><span class="tag">Antes:</span> aceitava todo projeto no trabalho, dormia 5 horas por noite e vivia exausto há 2 anos.</p>
-            <p><span class="tag">Virada:</span> identificou o padrão do apaziguador no mapa dos 5 traumas e escreveu os primeiros limites no papel.</p>
-            <p style="color:var(--text);font-weight:600"><span class="tag">Resultado:</span> em 90 dias, <strong>recusou 3 projetos sem culpa</strong> e voltou a dormir <strong>7 horas por noite</strong>.</p>
-          </div>
-          <div class="chips"><span class="chip">3 projetos recusados</span><span class="chip">Dorme 7 horas</span></div>
+        <article class="card reveal">
+          <h3>2. Já tentei meditação, terapia e ebook, por que agora seria diferente?</h3>
+          <p>Se essas tentativas não resolveram, o problema não foi falta de força de vontade. Meditação acalma e passa; ebook sem exercício não muda comportamento. O guia junta leitura, exercício ao fim de cada capítulo, Mapa dos 5 Traumas, Cartas de Cura e áudio.</p>
+          <p>Ele prepara matéria-prima para a terapia em vez de substituí-la. A diferença é a ordem: reconhecer, curar, perdoar e reescrever.</p>
         </article>
-        <article data-od-id="resultado-3" class="card depo resultado">
-          <div>
-            <p><span class="tag">Antes:</span> terminava todo relacionamento antes dos 6 meses, com medo de ser abandonada primeiro, por 5 anos seguidos.</p>
-            <p><span class="tag">Virada:</span> atravessou as 4 etapas do perdão e escreveu a nova narrativa em 6 passos.</p>
-            <p style="color:var(--text);font-weight:600"><span class="tag">Resultado:</span> está há <strong>8 meses no relacionamento mais estável da vida adulta</strong>, com conversas difíceis <strong>sem fuga</strong>.</p>
-          </div>
-          <div class="chips"><span class="chip">8 meses estáveis</span><span class="chip">Conversas sem fuga</span></div>
+        <article class="card reveal">
+          <h3>3. Tenho medo de mexer no meu passado sozinha e piorar.</h3>
+          <p>O receio é legítimo. O guia não pede reviver cenas nem forçar lembranças. O Mapa dos 5 Traumas foi escrito para organizar perguntas, e você pode pular, parar e voltar depois.</p>
+          <p>São 10 a 15 minutos por dia, um capítulo por vez, com exercício curto no fim. Se o seu caso for grave, o material orienta procurar terapia ou psiquiatria, e continua funcionando como aliado.</p>
+        </article>
+        <article class="card reveal">
+          <h3>4. Não tive uma infância ruim, então isso não é para mim.</h3>
+          <p>Se seus pais deram tudo, é natural achar que está exagerando. Ferida, aqui, não significa tragédia: significa a regra que você aprendeu para ser aceita, como não incomodar, engolir sentimento ou achar que pedir é abuso.</p>
+          <p>Casa organizada também ensina. O Mapa mostra se existe um padrão para trabalhar. Se não fizer sentido, a garantia de 7 dias devolve o valor.</p>
         </article>
       </div>
     </div>
@@ -725,8 +791,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="wrap w-narrow" style="max-width:960px">
       <div data-od-id="stack-preco" class="oferta-stack reveal">
         <div class="oferta-head">
-          <h2>O pacote completo, somado item por item</h2>
-          <p>Guia + áudio + 4 bônus, tudo liberado no mesmo acesso</p>
+          <h2>Recapitulando tudo que você recebe com o Guia Acolhendo sua Criança Interior</h2>
+          <p>Guia + 4 bônus, com os PDFs liberados na hora e o áudio entregue após a compra</p>
         </div>
         <div class="oferta-grid">
           <div class="kit">
@@ -742,17 +808,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div>
             <ul class="precos">
               <li><span>Guia em PDF, 87 páginas</span><span class="val">R$ 97</span></li>
-              <li><span>Bônus 1, áudio de auto-hipnose (30 min)</span><span class="val">R$ 67</span></li>
+              <li><span>Bônus 1, áudio de auto-hipnose (30 min, entregue após a compra)</span><span class="val">R$ 67</span></li>
               <li><span>Bônus 2, Cartas de Cura</span><span class="val">R$ 47</span></li>
               <li><span>Bônus 3, mapa dos 5 traumas</span><span class="val">R$ 37</span></li>
               <li><span>Bônus 4, Comunidade no WhatsApp (só 100 primeiros)</span><span class="val">Exclusivo</span></li>
-              <li class="total"><span>Valor total</span><span class="val">R$ 248</span></li>
+              <li class="total"><span>Tudo isso deveria custar</span><span class="val">R$ 248</span></li>
             </ul>
             <div class="preco-box">
               <span class="label">Preço hoje</span>
               <div class="preco-linha"><span class="preco">R$ 47</span><span class="preco-nota">à vista</span></div>
-              <a href="https://pay.kiwify.com.br/GhPs2mQ" data-od-id="oferta-cta" class="cta">Quero meu guia e meu áudio agora<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-              <span class="fine">Compra segura · Download imediato · Garantia de 7 dias</span>
+              <a href="https://pay.kiwify.com.br/GhPs2mQ" data-od-id="oferta-cta" class="cta">Quero meu guia agora<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+              <span class="fine">Compra segura · Acesso imediato ao PDF · Garantia de 7 dias</span>
             </div>
           </div>
         </div>
@@ -775,12 +841,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p><strong>Garantia incondicional de 7 dias.</strong> Você baixa, lê, ouve e aplica. Se em qualquer momento dentro dos 7 primeiros dias decidir que não é para você, devolvemos 100% do valor pago. Sem pergunta, sem formulário, sem burocracia.</p>
         </article>
         <article data-od-id="autor-card" class="card autor-card reveal">
-          <span class="rotulo">Autor</span>
+          <span class="rotulo">Quem criou</span>
           <h3>Quem organizou esse caminho</h3>
           <div class="autor-flex">
             <img class="foto-autor" src="assets/eu.jpg" alt="Sergio Lima, autor do guia" width="132" height="132" loading="lazy">
             <div>
-              <p><strong>Sergio Lima</strong> é o autor do Guia Definitivo Para Curar Sua Criança Interior e estruturou o Método Fios Invisíveis em etapas aplicáveis: 5 exercícios de conexão, 8 passos de reeducação, 4 etapas de perdão e 6 passos de reescrita. Cada técnica do guia vem com instrução de aplicação, não só teoria.</p>
+              <p><strong>Sergio Lima</strong> escreveu o Guia Definitivo Para Curar Sua Criança Interior e estruturou o Método Fios Invisíveis em etapas aplicáveis: 5 exercícios de conexão, 8 passos de reeducação, 4 etapas de perdão e 6 passos de reescrita. Cada técnica do guia vem com instrução de aplicação, não só teoria.</p>
               <p>Você não estará sozinho, qualquer dúvida envie um e-mail ou whatsapp para nosso suporte</p>
             </div>
           </div>
@@ -794,7 +860,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="wrap w-narrow">
       <div class="section-head">
         <span class="kicker reveal">FAQ</span>
-        <h2 class="reveal">Dúvidas antes de começar</h2>
+        <h2 class="reveal">O que você ainda quer saber antes de baixar o guia</h2>
       </div>
       <div class="faq" style="display:flex;flex-direction:column;gap:10px">
         <details data-od-id="faq-1" open class="reveal">
@@ -807,7 +873,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </details>
         <details data-od-id="faq-3" class="reveal">
           <summary>Nunca fiz terapia e não entendo nada de psicologia.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
-          <div class="resposta"><p>O guia foi escrito sem jargão, com instrução passo a passo e um áudio que conduz pela mão. O único pré-requisito é saber ler e reservar 15 minutos.</p></div>
+          <div class="resposta"><p>O guia foi escrito sem jargão, com instrução passo a passo. O áudio de auto-hipnose, entregue após a compra, conduz pela mão na primeira experiência. O único pré-requisito é saber ler e reservar 15 minutos.</p></div>
         </details>
         <details data-od-id="faq-4" class="reveal">
           <summary>E se eu comprar e não servir para o meu caso.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
@@ -829,38 +895,38 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- OFERTA FINAL -->
 <footer id="oferta-final" class="fim" data-od-id="fechamento">
   <div class="wrap">
-    <h2 class="reveal">Oferta final</h2>
-    <p class="lista-final reveal">Guia em PDF com 87 páginas e exercícios aplicados · Áudio de auto-hipnose de 30 minutos · Bônus Cartas de Cura · Bônus mapa dos 5 traumas · Bônus exclusivo: Comunidade no WhatsApp (100 primeiros)</p>
+    <h2 class="reveal">Comece hoje a responder diferente</h2>
+    <p class="lista-final reveal">Guia em PDF com 87 páginas e exercícios aplicados · Bônus 1: áudio de auto-hipnose de 30 minutos, entregue após a compra · Bônus 2: Cartas de Cura · Bônus 3: mapa dos 5 traumas · Bônus 4: Comunidade no WhatsApp (100 primeiros)</p>
     <div class="preco-final reveal">
-      <span class="de">De <s>R$ 248</s> por</span>
+      <span class="de">Valor dos itens: <s>R$ 248</s></span>
+      <span class="de">Hoje por</span>
       <span class="preco">R$47</span>
       <span class="de">à vista</span>
     </div>
-    <a href="https://pay.kiwify.com.br/GhPs2mQ" data-od-id="fechamento-cta" class="cta reveal">Quero meu guia e meu áudio agora<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-    <p class="fine reveal">Download imediato · Garantia de 7 dias · Ao continuar, você concorda com os termos de uso e a política de privacidade.</p>
+    <a href="https://pay.kiwify.com.br/GhPs2mQ" data-od-id="fechamento-cta" class="cta reveal">Quero meu guia agora<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    <p class="fine reveal">Acesso imediato ao guia · Garantia de 7 dias · Ao continuar, você concorda com os termos de uso e a política de privacidade.</p>
   </div>
 </footer>
 
 <div id="barra-fixa" data-od-id="barra-fixa">
   <div class="info">
-    <strong>Guia + áudio + 4 bônus</strong>
-    <small>De R$ 248 por <strong>R$47</strong></small>
+    <strong>Guia + 4 bônus</strong>
+    <small>Valor dos itens: R$ 248 · Hoje: <strong>R$47</strong></small>
   </div>
-  <a href="https://wa.me/5585994157371?text=Duvidas%20sobre%20o%20ebook%20Acolhendo%20sua%20Crian%C3%A7a%20Interior%3F" target="_blank" rel="noopener" aria-label="Tirar dúvidas no WhatsApp" class="btn-zap" data-od-id="barra-whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
   <a href="https://pay.kiwify.com.br/GhPs2mQ" class="cta small"><span class="lbl-full">Quero meu guia</span><span class="lbl-curta">Comprar</span></a>
 </div>
 
 <script>
 (function(){
-  var barra=document.getElementById('barra-fixa'),prog=document.getElementById('progresso'),hero=document.getElementById('hero');
+  var barra=document.getElementById('barra-fixa'),prog=document.getElementById('progresso'),depo=document.getElementById('depoimentos');
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function onScroll(){
     var h=document.documentElement;
     var p=h.scrollTop/(h.scrollHeight-h.clientHeight);
     prog.style.width=(p*100)+'%';
-    var heroFim=hero.getBoundingClientRect().bottom;
+    var depoFim=depo?depo.getBoundingClientRect().bottom:0;
     var fimCta=document.getElementById('oferta-final').getBoundingClientRect().top<h.clientHeight*0.7;
-    barra.classList.toggle('on',heroFim<0&&!fimCta);
+    barra.classList.toggle('on',depoFim<0&&!fimCta);
   }
   addEventListener('scroll',onScroll,{passive:true});onScroll();
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
