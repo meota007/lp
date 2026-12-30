@@ -19,17 +19,18 @@ Repo: `github.com/meota007/lp-27-padroes-infancia`, branch `master`.
 - **R$ 47** à vista, ou **10x de R$ 5,65** no cartão, com juros.
 - Ancoragem: valores dos 4 materiais riscados com `<s>` (R$ 97 guia, R$ 37 checklist, R$ 27 áudio, R$ 47 desafio) e total `<s>R$ 208</s>` — o rótulo "Tudo isso deveria custar:" fica **limpo** em negrito (só o valor é riscado).
 - Selo de economia: "São R$ 208 em materiais por R$ 47".
-- Garantia de 7 dias: "devolvemos os R$ 47".
+- Garantia de 7 dias: "devolvemos os R$ 47"; canal de suporte `suporte@rise2go.com.br` com link `mailto:` na seção `garantia` e no rodapé.
 - Checklist obrigatório ao mudar preço (grep): hero pill ("R$ 47 · acesso imediato"), oferta (ancoragem, preço, parcelado, `price-answer`), seção `garantia`, sub do CTA final, micro da oferta, meta description. Valores antigos (R$ 67, R$ 141, "Pagamento único") não devem sobrar.
 - Checkout: `CHECKOUT_URL` e `href` de `btnOferta`/`btnFinal` = `https://pay.kiwify.com.br/dN2rxLV` (JS aplica `target="_blank"` e `rel="noopener"`). O preço exibido precisa bater com o configurado no produto Kiwify.
 
-## Bônus Comunidade WhatsApp (os 100 primeiros)
+## Bônus Comunidade WhatsApp (incluído no pacote)
 
-- Seção própria `data-od-id="bonus"`, com H2 "Você não precisa atravessar esse processo por conta própria" e card `.bonus-destaque` com `data-od-id="bonus-comunidade"`.
-- Eyebrow "Bônus exclusivo · Só para os 100 primeiros" na seção; ícone WhatsApp em bloco bordo no card.
+- Seção própria `data-od-id="bonus"`, com H2 "Você não vai atravessar esse processo por conta própria", sub "A Comunidade 27 Padrões no WhatsApp é o apoio que continua depois da compra." e card `.bonus-destaque` com `data-od-id="bonus-comunidade"`.
+- Eyebrow "Bônus incluído no pacote" na seção; ícone WhatsApp em bloco bordo no card.
 - Título neutro (página também fala com homens): "Comunidade 27 Padrões no WhatsApp: atravessar junto transforma".
-- Lead + 3 bullets (troca de experiências, encontros online ao vivo, interação direta com Sergio) + caixa de urgência tracejada citando o limite de 100 vagas. (Pendente confirmar com o Sergio o limite e os itens "encontros ao vivo" e "interação direta".)
-- Na oferta, linha sem preço: "Bônus: Comunidade 27 Padrões no WhatsApp" / "Exclusivo" — não altera total nem economia.
+- Lead + 3 bullets (troca de experiências, encontros online ao vivo, interação direta com Sergio). Confirmado em 30/12/2026: encontros online ao vivo e interação direta com Sergio são reais. O limite de 100 primeiros acessos foi removido porque era apenas gatilho de urgência, não era real.
+- A caixa tracejada informa que a comunidade está incluída no pacote e continua depois da compra; não usar escassez falsa.
+- Na oferta, linha sem preço: "Bônus: Comunidade 27 Padrões no WhatsApp" / "Incluído" — não altera total nem economia.
 
 ## Imagens, pesos e tokens visuais
 
@@ -50,6 +51,7 @@ Repo: `github.com/meota007/lp-27-padroes-infancia`, branch `master`.
 ## Copy, tracking e integrações
 
 - PT-BR, tom acolhedor e direto; evitar gênero marcado ("meninas"/"meninos") — página fala com homens e mulheres. Desafio = "Desafio 21 Dias Fora do Automático" (não "plano" nem "Desafio 21 dias").
+- Suporte: `suporte@rise2go.com.br` (link `mailto:` na garantia e no rodapé).
 - GTM `GTM-TD6R7HW`: script o mais cedo possível no `<head>` e `<noscript><iframe>` logo no início do `<body>`. O warning de Meta Pixel duplicado no console (`803049070732781`) é externo/esperado.
 - Personalização de link de checkout via JS (`CHECKOUT_URL`) deve manter fallback no `href` do HTML.
 
