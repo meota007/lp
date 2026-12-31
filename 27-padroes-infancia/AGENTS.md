@@ -35,6 +35,7 @@ Repo: `github.com/meota007/lp-27-padroes-infancia`, branch `master`.
 ## Imagens, pesos e tokens visuais
 
 - `furadeira.webp` (1152x864, ~56 KB) substitui `furadeira.png` no `index.html`, com `width="1152" height="864"`, `loading="lazy"` e `decoding="async"`. O `furadeira.png` continua na pasta porque `index-anterior.html` ainda aponta para ele e nunca deve ser editado.
+- `hero-mesa-manha.webp` (1200x800, ~65 KB, gerada por OpenAI `gpt-image-2`) fica em `.hero-photo-frame`, como faixa inferior dentro do `.visual .frame` do checklist (no desktop) e bloco em fluxo no mobile, sem substituir o checklist interativo.
 - `contexto-conversa-noturna.webp` (800x1000, foto gerada por IA via OpenAI `gpt-image-2`) ficou sem uso na página após a remoção da seção `dialogo-negativo`; o arquivo foi mantido na pasta.
 - `mockup-produto.webp` (1440x972, composto a partir das páginas reais `ebook-27-padroes-A4-FINAL.html`, `checklist-27-padroes-FINAL.html` e `desafio-21-dias-FINAL.html`, mais card do áudio) fica em `.product-mock`, antes de `.rec-grid` na seção `recebe`.
 - Raio padrão: 16 px para cartões, 10 px para blocos internos, 999 px para pílulas, 12 px para botões. Sombra única de cartão: `--shadow-lift: 0 6px 20px rgba(43,33,27,.05)`. Sem a faixa girada "ACESSO IMEDIATO" na oferta (removida por duplicar o eyebrow).
